@@ -33,6 +33,8 @@ These programs were written for the re-check, without reading the author's progr
 | `k2_farkas.py`, `k2_farkas2.py` | exact rational Farkas certificates for the 14 LPs of `k2_lp.py` (the second for the 2 cases where rounding failed) | theorem_u.md, §6.5 | `k2_farkas.log`, `k2_farkas2.log` |
 | `k2_bessel.py` | the Bessel inequality and the convolution identities for the same 14 cases | theorem_u.md, §6.5 | `k2_bessel.log` |
 | `control_coherent.py` | control: a coherent group 4-net of order 12 (Z_3 × Z_2²); dimensions, (F1), (F2), (R), supports, T, and constancy of the components on T | theorem_u.md, §6.5 | `control_coherent.log` |
+| `valuation_check.py p m [limit]` | all h : F_p → Z_{≥0} with Σh = pm, h mod p of degree ≤ k − 1, ĥ(c) ≠ 0, \|ĥ(c)\|² invariant under ⟨H, −1⟩: v_π(ĥ(1)) computed exactly in Z[ζ], compared with p − k; E compared with (p − 1)p^{1−1/d}; every k \| p − 1 with p^k ≤ limit (default 10⁵) | theorem_d.md, Lemmas 7.2, 7.3 | `valuation_check.log` |
+| `linesum_check.py p m k` | all N on F_p² built from tuples (h_s)_{s∈H} (h_s mod p of degree ≤ k − 2, common G-invariant \|ĥ_s\|²) with N integer and 0 ≤ N ≤ m, up to translation; whether N is a sum of lines, the m_s | theorem_d.md, Prop. 7.5 | `linesum_check.log` |
 
 Results:
 
@@ -46,5 +48,7 @@ Results:
 - `ctrl25.log`: for κ_1 ≠ κ_2 assignments are found and verified to be 4-nets (`net ok`); κ_1 = κ_2 gives a contradiction.
 
 - Theorem U (theorem_u.md): `supp_enum_*.log`: 8, 192, 1142 solutions, 1, 3, 8 torus orbits (p = 3, 5, 7), as the author's `supp4.py`. `lin_check.log`: every linear pattern has T = one line, onto every S_i. `proj_count.log`: 27 quadruples remain for (3, 4), all (2, 1, 1); 0 multisets for p = 3 and p = 5. `k23_check.log`: 0 of 378 flat h are permutations mod 7; Cauchy–Davenport: 0 of 49392 configurations; k = 2: 196 candidates = 49 crosses + 3 × 49 parallel pairs, of which 49 are flat. `k2_lp.log`: all 14 cases infeasible (LP) and `INFEASIBLE` (CP-SAT). `k2_farkas.log` + `k2_farkas2.log`: an exact certificate for every case (in `k2_farkas.log` the rounded certificate fails for `cross 0` and `pair 5`; `k2_farkas2.log` gives those two). `control_coherent.log`: span of the t_j is 2 (coherent), (F1), (F2), (R) hold, and on T all components are constant.
+
+- Theorem D (theorem_d.md): `valuation_check.log` (p = 7, 11 with m = 2, 3, 4; p = 13 with m = 2, 4; p = 17 with m = 2): no violation of Lemma 7.2 or 7.3; the valuation bound is attained at p = 7, k = 2. `linesum_check.log` (runs of `linesum_check.py` for (p, m, k) = (7, 4, 2), (7, 4, 3), (11, 4, 2), (13, 4, 2), (13, 4, 3), (13, 4, 4), (11, 4, 5), (7, 3, 3), (13, 3, 3), (7, 3, 2), (7, 2, 2), (13, 2, 2), (13, 6, 2), (13, 6, 3)): every N found has h_s constant mod p and is a sum of lines with Σm_s = m; no N for k ∤ m. These p do not satisfy p > 8m⁴; the checks only test the intermediate statements.
 
 `chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.

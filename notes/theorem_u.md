@@ -2,7 +2,7 @@
 
 Lemma X (Theorem 3.7, [`lemma_x.md`](lemma_x.md)) assumes two things about a 4-net: its four 3-subnets are special, and dim N = 6. In the plane both came from (E), i.e. from Hypothesis M. Here we remove the assumption dim N = 6 for n = 12, 20, 28 (§6.1–§6.5). As a consequence, for these three orders the hypothesis is needed only in one case, |K| = n − 1, and inside a plane that case says exactly that every 3-subnet is special (§6.6, Theorem C).
 
-We do **not** extend Theorem U to all orders 4p in this repository. The working notes contain an argument for p ≥ 11, but it is not complete to the standard of the rest; nothing here depends on it.
+We do **not** extend Theorem U to all orders 4p in this repository. [`theorem_d.md`](theorem_d.md) proves it for every m ≥ 2 and p > max(m⁵, 8m⁴, 7^{m−1}) (6^{m−1} for m ≤ 6), which for m = 4 means p > 2048. The primes 11 ≤ p ≤ 2048 remain open; an earlier argument for them in the working notes assumed flatness and is not used.
 
 Setting throughout: a 4-net with classes 1, 2, 3, 4 of order n = pm, p an odd prime, p ∤ m, m ≥ 2, whose four 3-subnets are special over F_p. No assumption on dim N. Notation as in [`nets.md`](nets.md) and [`lemma_x.md`](lemma_x.md). For (n, p): (12, 3), (20, 5), (28, 7), so m = 4.
 

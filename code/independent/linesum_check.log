@@ -1,0 +1,43 @@
+p=7 m=4 k=2 H=[1, 6]: shapes=47 groups=29
+  N (mod translation) found: 4
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 2) count 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 4) count 3
+p=7 m=4 k=3 H=[1, 2, 4]: shapes=8 groups=5
+  N (mod translation) found: 0
+p=11 m=4 k=2 H=[1, 10]: shapes=124 groups=79
+  N (mod translation) found: 6
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 2) count 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 4) count 5
+p=13 m=4 k=2 H=[1, 12]: shapes=183 groups=112
+  N (mod translation) found: 7
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 2) count 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2]', 4) count 6
+p=13 m=4 k=3 H=[1, 3, 9]: shapes=12 groups=7
+  N (mod translation) found: 0
+p=13 m=4 k=4 H=[1, 5, 8, 12]: shapes=17 groups=11
+  N (mod translation) found: 169
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[1, 1, 1, 1]', 4) count 169
+p=11 m=4 k=5 H=[1, 3, 4, 5, 9]: shapes=4 groups=4
+  N (mod translation) found: 0
+p=7 m=3 k=3 H=[1, 2, 4]: shapes=5 groups=4
+  N (mod translation) found: 7
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[1, 1, 1]', 3) count 7
+p=13 m=3 k=3 H=[1, 3, 9]: shapes=7 groups=5
+  N (mod translation) found: 13
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[1, 1, 1]', 3) count 13
+p=7 m=3 k=2 H=[1, 6]: shapes=17 groups=13
+  N (mod translation) found: 0
+p=7 m=2 k=2 H=[1, 6]: shapes=5 groups=5
+  N (mod translation) found: 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[1, 1]', 2) count 1
+p=13 m=2 k=2 H=[1, 12]: shapes=8 groups=8
+  N (mod translation) found: 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[1, 1]', 2) count 1
+p=13 m=6 k=2 H=[1, 12]: shapes=2087 groups=1112
+  N (mod translation) found: 63
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[3, 3]', 2) count 1
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[3, 3]', 4) count 24
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[3, 3]', 6) count 38
+p=13 m=6 k=3 H=[1, 3, 9]: shapes=32 groups=17
+  N (mod translation) found: 13
+   residues/const, linesum, m_s, #distinct lines: ('const', True, '[2, 2, 2]', 3) count 13
