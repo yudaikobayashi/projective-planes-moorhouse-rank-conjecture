@@ -2,7 +2,7 @@
 
 Lemma X (Theorem 3.7, [`lemma_x.md`](lemma_x.md)) assumes two things about a 4-net: its four 3-subnets are special, and dim N = 6. In the plane both came from (E), i.e. from Hypothesis M. Here we remove the assumption dim N = 6 for n = 12, 20, 28 (§6.1–§6.5). As a consequence, for these three orders the hypothesis is needed only in one case, |K| = n − 1, and inside a plane that case says exactly that every 3-subnet is special (§6.6, Theorem C).
 
-We do **not** extend Theorem U to all orders 4p in this repository. [`theorem_d.md`](theorem_d.md) proves it for every m ≥ 2 and p > max(m⁵, 8m⁴, 7^{m−1}) (6^{m−1} for m ≤ 6), which for m = 4 means p > 2048. The primes 11 ≤ p ≤ 2048 remain open; an earlier argument for them in the working notes assumed flatness and is not used.
+This note treats p = 3, 5, 7. Theorem U for all other orders 4p (p ≥ 11) is proved in [`theorem_u_4p.md`](theorem_u_4p.md) (§8, Theorem 8.4) by a different argument that uses neither the support patterns nor flatness, and Theorem C is extended there to every odd p. [`theorem_d.md`](theorem_d.md) proves Theorem U for every m ≥ 2 and p > max(m⁵, 8m⁴, 7^{m−1}) (6^{m−1} for m ≤ 6). An earlier argument for p ≥ 11 in the working notes assumed flatness; it is replaced by §8.
 
 Setting throughout: a 4-net with classes 1, 2, 3, 4 of order n = pm, p an odd prime, p ∤ m, m ≥ 2, whose four 3-subnets are special over F_p. No assumption on dim N. Notation as in [`nets.md`](nets.md) and [`lemma_x.md`](lemma_x.md). For (n, p): (12, 3), (20, 5), (28, 7), so m = 4.
 
@@ -135,9 +135,11 @@ using δ(K^c) = δ(K) (Theorem 1.3). For a 3-net d(K) ∈ {2, 3} (the loop has a
 
 For comparison, the case |K| = 3 of the conjecture, which Moorhouse proved, reads n + 1 − d(K) ≥ n − 2, i.e. d(K) ≤ 3: an upper bound. Specialness is the matching lower bound, and by the duality it is equivalent to the case |K| = n − 1.
 
-**Theorem C.** Let (n, p) ∈ {(12, 3), (20, 5), (28, 7)}. If M_{n−1}(𝒜) holds for every affine plane 𝒜 of order n — that is, only the case |K| = n − 1 of Hypothesis M(n, p) — then there is no projective plane of order n.
+**Theorem C (n = 12, 20, 28).** Let (n, p) ∈ {(12, 3), (20, 5), (28, 7)}. If M_{n−1}(𝒜) holds for every affine plane 𝒜 of order n — that is, only the case |K| = n − 1 of Hypothesis M(n, p) — then there is no projective plane of order n.
 
 *Proof.* Otherwise remove a line from such a plane. By Proposition 6.7 every 3-subnet of the affine plane is special, and any 6 of its n + 1 classes (5 for n = 12) contradict Corollary 6.6. ∎
+
+Theorem 8.4 ([`theorem_u_4p.md`](theorem_u_4p.md)) extends Theorem U, and with it this proof, to every n = 4p; that is the form of Theorem C stated in the README.
 
 **Corollary 6.8 (unconditional counts).** Let Π be a projective plane of order n ∈ {12, 20, 28} and ℓ a line of Π. Call a triple of points of ℓ special if the corresponding 3-subnet of Π ∖ ℓ is special. Then at least 58 of the C(13, 3) = 286 triples (n = 12), 133 of the C(21, 3) = 1330 triples (n = 20), 366 of the C(29, 3) = 3654 triples (n = 28) are not special. Applied to the dual plane, the same holds for the triples of lines through any point.
 

@@ -31,15 +31,15 @@ The chain uses only p ∥ n and m ≥ 2. It does not need p ≥ 5: the remark on
 
 Theorem B goes beyond Moorhouse's own consequence exactly when m is not squarefree and m ≢ 2 (mod 4) ([`order_4p.md`](order_4p.md), §5.4).
 
-**Theorem C (weaker hypothesis, n = 12, 20, 28).** Let (n, p) ∈ {(12, 3), (20, 5), (28, 7)}. If, for every affine plane of order n, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2 (only the case |K| = n − 1 of Hypothesis M(n, p)), then there is no projective plane of order n.
+**Theorem C (weaker hypothesis, every order 4p).** Let p be an odd prime and n = 4p. If, for every affine plane of order n, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2 (only the case |K| = n − 1 of Hypothesis M(n, p)), then there is no projective plane of order n.
 
-*Proof.* See [`theorem_u.md`](theorem_u.md), §6.6. Inside a plane the case |K| = n − 1 is equivalent, by the duality, to "every 3-subnet is special" (Proposition 6.7), so the chain above runs without the cases |K| ≤ n − 2 that gave dim N = 6. What replaces them is Theorem U (Theorem 6.5): for these three orders, Lemma X holds without the assumption dim N = 6. ∎
+*Proof.* See [`theorem_u.md`](theorem_u.md), §6.6 (n = 12, 20, 28), and [`theorem_u_4p.md`](theorem_u_4p.md), §8.5 (every 4p). Inside a plane the case |K| = n − 1 is equivalent, by the duality, to "every 3-subnet is special" (Proposition 6.7), so the chain above runs without the cases |K| ≤ n − 2 that gave dim N = 6. What replaces them is Theorem U (Theorem 6.5 for p = 3, 5, 7, Theorem 8.4 for every odd p): Lemma X holds without the assumption dim N = 6. ∎
 
 **Theorem D (weaker hypothesis, p large).** Let m ≥ 2 and let p be a prime with p > max(m⁵, 8m⁴, 7^{m−1}), or p > max(m⁵, 8m⁴, 6^{m−1}) if m ≤ 6 (m = 4: p > 2048; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}). If, for every affine plane of order n = pm, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2, then there is no projective plane of order pm.
 
 *Proof.* See [`theorem_d.md`](theorem_d.md), §7.6. As for Theorem C, with Theorem 7.9 (Theorem U for every m in this range) in place of Theorem 6.5. ∎
 
-For the other orders 4p, that is 11 ≤ p ≤ 2048 (44, 52, …, 8156), only Theorem A, with the full hypothesis, is available here: Theorem U is not proved for them in this repository.
+For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theorem D (p > 2048).
 
 ## 4.2 What is proved how
 
@@ -67,8 +67,13 @@ For the other orders 4p, that is 11 ≤ p ≤ 2048 (44, 52, …, 8156), only The
 | Prop. 7.5 | sum-of-lines shape for p > 8m⁴ | by hand; checked by computer for p ≤ 13 | |
 | Prop. 7.6, Lemma 7.7, Thm. 7.8 | k ≥ 2 excluded for p > m⁵; the independent type gives (*) | by hand | 95% |
 | Thm. 7.9, Cor. 7.10 | Theorem U and the net statement for every m, p > max(m⁵, 8m⁴, 7^{m−1}) | by hand | 90% |
+| §8.1 | m = 4, p ≥ 11: the case k_l = 1 gives (*), excluded by Theorem 5.4 | by hand | |
+| Lemma 8.1 | degree of h_s mod p is 0 or k/2 (0 if k is odd or k = 2) | by hand; checked by computer for p ≤ 17 | 97% |
+| Prop. 8.2 | degree k/2 impossible (leading coefficients ±a, DFT on H) | by hand; ±1 system checked for 11 ≤ p < 400, k ≤ 18 | 96% |
+| Prop. 8.3 | constant case: shapes X, Π, IV, excluded by a count | by hand; k = 2 shapes enumerated without flatness for p = 11, 13 | 93% |
+| Thm. 8.4, Cor. 8.5 | Theorem U and the net statement for every order 4p | by hand | 92% (p ≥ 11) |
 
-**Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C: 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
+**Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
 
 **Known results.** Whether planes of order 12, 20, 28, 44, … exist is open. Theorem A is conditional on the hypothesis, so it does not conflict with any known result. The hypothesis is consistent with the examples we computed: the product net of order 12 and group nets of order 20 (§2.5, §3.6).
 
@@ -76,7 +81,7 @@ For the other orders 4p, that is 11 ≤ p ≤ 2048 (44, 52, …, 8156), only The
 
 The method applies to n = pm with p an odd prime, p ∥ n and m ≥ 2. Lemma X is then a finite computation: the LP of §3.3, followed by a search as in §3.4–3.6 if shapes of g remain. For fixed m, Theorem 5.3 settles all p > 7^{m−1}.
 
-- m = 4: done for all odd p (Theorem A). With only the case |K| = n − 1 of the hypothesis: p = 3, 5, 7 (Theorem C) and p > 2048 (Theorem D); 11 ≤ p ≤ 2048 not done.
+- m = 4: done for all odd p (Theorem A), and also with only the case |K| = n − 1 of the hypothesis, for all odd p (Theorem C).
 - Every m ≥ 2: with only the case |K| = n − 1, p > max(m⁵, 8m⁴, 7^{m−1}) (Theorem D).
 - Squarefree orders (15, 21, 35, …): the LP also leaves no shape for (5, 3), (7, 3), (7, 5). The author did all three; the independent check, with certificates, covers (5, 3) and (7, 3). Moorhouse's own consequence already covers these orders, so they are only a side remark (logs `qlp_*.log`, [`qcheck_small.log`](../code/independent/qcheck_small.log)).
 - Not done: the orders not covered by Moorhouse's consequence with m ≠ 4, for example 24 (p = 3, m = 8), 40 (5, 8), 45 (5, 9), 48 (3, 16), and m = 8, 9 with p ≤ 7^{m−1}. When m ≥ p the shapes of g multiply. The author's search for n = 24 did not finish.
@@ -85,7 +90,7 @@ A guess suggested by the LP data (p = 3, 5, 7 and several m): q exists only when
 
 ## 4.4 Numbering
 
-The working notes behind this repository used other labels ("theory3" to "theory6" are the derivations; reviews A–G are the independent re-checks). Correspondence:
+The working notes behind this repository used other labels ("theory3" to "theory7" are the derivations; reviews A–I are the independent re-checks). Correspondence:
 
 | here | working notes |
 |---|---|
@@ -110,7 +115,7 @@ The working notes behind this repository used other labels ("theory3" to "theory
 | §6.2, Prop. 6.2 | theory5 §1, §2 |
 | Prop. 6.3 | theory5 §3 |
 | §6.5 | theory5 §4, §5, with review F's correction (flatness only for ⟨H, −1⟩ = F_p^*; k = 2 redone without it, parallel pairs excluded by LP) |
-| Theorem 6.5, Cor. 6.6, Theorem C | theory5 §0, §4 (Theorem U, corollaries 1, 2) |
+| Theorem 6.5, Cor. 6.6, Theorem C (n = 12, 20, 28) | theory5 §0, §4 (Theorem U, corollaries 1, 2) |
 | Cor. 6.8 | theory5 §4, improved in review F (67 → 133 for n = 20) |
 | §7.1 | theory6 §1 (replaces the flatness assumption of theory5 §1.1) |
 | Lemmas 7.1–7.3, Prop. 7.4 | theory6 §2 (Lemmas 6.1–6.3, Prop. 6.4), with review G's sharper bound k < 2.74m² |
@@ -118,3 +123,9 @@ The working notes behind this repository used other labels ("theory3" to "theory
 | Prop. 7.6 | theory6 §4 |
 | Lemma 7.7 | theory5 §7.0 (Lemma Z) |
 | Thm. 7.8, 7.9, Cor. 7.10, Theorem D | theory6 §5 (Theorem 6, Theorem U for general m, corollary) |
+| §8.1 | theory5 §7.1 (the case k = 1), with review H |
+| Lemma 8.1 | theory7 §1 (Lemma 7.1), with review I's remark that integrality gives j ≤ k − 2, so k = 2 gives j = 0 |
+| Prop. 8.2 | theory7 §5, from review H's correction of theory5 §7.2 (flatness only for ⟨H, −1⟩ = F_p^*; the degree argument and the DFT on H) |
+| Prop. 8.3 | theory7 §2 (generalising theory5 §7.3 to the parallel pair), with review I's completion of the case (11, 5) and simplification of the count for Π; it replaces review H's Bessel inequality and LP for the parallel pair |
+| Thm. 8.4, Cor. 8.5, Theorem C (every 4p) | theory7 §0, theory5 §7.4 |
+| §8.6 | theory7 §3–§4 (one-direction sieve; Lemma 7.3 there), with review I's two corrections |

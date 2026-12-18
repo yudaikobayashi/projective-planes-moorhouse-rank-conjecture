@@ -1,0 +1,23 @@
+p 13 k 2 H [1, 12] status OPTIMAL raw sols (N(0,0)>=1) 6201
+shapes mod translation passing filters: 7
+ support size 25 values [0, 2, 4] flat True
+   s 1 h_s (28, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+   s 12 h_s (2, 2, 2, 2, 2, 2, 28, 2, 2, 2, 2, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (15, 15, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+   s 12 h_s (2, 15, 15, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (2, 15, 2, 2, 2, 2, 2, 2, 2, 15, 2, 2, 2) residues [2]
+   s 12 h_s (15, 2, 2, 2, 2, 2, 2, 2, 15, 2, 2, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (15, 2, 2, 2, 2, 2, 2, 2, 2, 2, 15, 2, 2) residues [2]
+   s 12 h_s (2, 2, 2, 2, 2, 2, 2, 15, 2, 2, 15, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (15, 2, 2, 2, 2, 2, 2, 2, 2, 15, 2, 2, 2) residues [2]
+   s 12 h_s (2, 2, 15, 2, 2, 2, 15, 2, 2, 2, 2, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (15, 2, 2, 2, 2, 2, 2, 15, 2, 2, 2, 2, 2) residues [2]
+   s 12 h_s (2, 2, 15, 2, 2, 2, 2, 2, 15, 2, 2, 2, 2) residues [2]
+ support size 48 values [0, 1, 2] flat False
+   s 1 h_s (2, 2, 15, 2, 15, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+   s 12 h_s (15, 2, 15, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]

@@ -1,0 +1,20 @@
+p 11 k 2 H [1, 10] status OPTIMAL raw sols (N(0,0)>=1) 3795
+shapes mod translation passing filters: 6
+ support size 21 values [0, 2, 4] flat True
+   s 1 h_s (24, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+   s 10 h_s (2, 2, 2, 2, 2, 2, 24, 2, 2, 2, 2) residues [2]
+ support size 40 values [0, 1, 2] flat False
+   s 1 h_s (13, 2, 2, 2, 13, 2, 2, 2, 2, 2, 2) residues [2]
+   s 10 h_s (2, 2, 2, 2, 2, 13, 2, 2, 2, 13, 2) residues [2]
+ support size 40 values [0, 1, 2] flat False
+   s 1 h_s (13, 2, 2, 2, 2, 2, 2, 2, 2, 2, 13) residues [2]
+   s 10 h_s (2, 13, 13, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+ support size 40 values [0, 1, 2] flat False
+   s 1 h_s (2, 2, 2, 13, 2, 13, 2, 2, 2, 2, 2) residues [2]
+   s 10 h_s (13, 2, 13, 2, 2, 2, 2, 2, 2, 2, 2) residues [2]
+ support size 40 values [0, 1, 2] flat False
+   s 1 h_s (13, 2, 2, 2, 2, 13, 2, 2, 2, 2, 2) residues [2]
+   s 10 h_s (2, 2, 13, 2, 2, 2, 2, 2, 13, 2, 2) residues [2]
+ support size 40 values [0, 1, 2] flat False
+   s 1 h_s (2, 2, 13, 2, 2, 2, 2, 2, 2, 2, 13) residues [2]
+   s 10 h_s (13, 2, 2, 13, 2, 2, 2, 2, 2, 2, 2) residues [2]

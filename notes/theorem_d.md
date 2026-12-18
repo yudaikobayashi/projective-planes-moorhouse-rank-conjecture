@@ -6,7 +6,7 @@ The argument uses neither the support patterns of Proposition 6.2 nor flatness: 
 
 Thresholds: m = 2: p > 128; m = 3: p > 648; **m = 4: p > 2048**; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}.
 
-For orders 4p this gives Theorem U, and hence the weaker hypothesis, only for p = 3, 5, 7 (Theorem C) and p > 2048 (Theorem D). **The primes 11 ≤ p ≤ 2048 are not done.** For them only Theorem A, with the full hypothesis, is available.
+For orders 4p this gives Theorem U only for p > 2048. The remaining primes 11 ≤ p ≤ 2048 are done in [`theorem_u_4p.md`](theorem_u_4p.md) (§8) by a different control of h_s mod p that does not need p > 8m⁴; so for m = 4 the weaker hypothesis is enough for every odd p (Theorem C), and Theorem D adds nothing there.
 
 ## 7.1 Setting
 
@@ -135,7 +135,7 @@ Put p_0(m) := max(m⁵, 8m⁴, 7^{m−1}), and p_0(m) := max(m⁵, 8m⁴, 6^{m�
 
 *Proof.* p > m, so p ∥ n. Remove a line from a plane of order n. By Proposition 6.7 every 3-subnet of the affine plane is special, and any m + 2 of its n + 1 classes contradict Corollary 7.10. ∎
 
-Theorem D weakens the hypothesis of Theorem B to the case |K| = n − 1, in a smaller range of p (Theorem B needs only p > 7^{m−1}, or 6^{m−1} for m ≤ 6). For m ≥ 7 the ranges coincide. For the orders 4p, the weaker hypothesis is now enough for p = 3, 5, 7 (Theorem C) and p > 2048 (Theorem D); for 11 ≤ p ≤ 2048 we have not proved it.
+Theorem D weakens the hypothesis of Theorem B to the case |K| = n − 1, in a smaller range of p (Theorem B needs only p > 7^{m−1}, or 6^{m−1} for m ≤ 6). For m ≥ 7 the ranges coincide. For the orders 4p, the weaker hypothesis is enough for every odd p (Theorem C, [`theorem_u_4p.md`](theorem_u_4p.md), §8.5), which contains the case m = 4 of Theorem D.
 
 ## 7.7 Checks and confidence
 

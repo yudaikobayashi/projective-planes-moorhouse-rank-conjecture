@@ -1,0 +1,26 @@
+p=11 k=2 d=5: h found 286
+  degree distribution {0: 286}  Lemma 8.1 allows: {0, 1}
+  j=0 F-types: Counter({(1, 1, 1, 1): 110, (1, 1, 1): 110, (1, 1): 55, (2,): 11})
+p=11 k=5 d=2: h found 11
+  degree distribution {0: 11}  Lemma 8.1 allows: {0}
+  j=0 F-types: Counter({(1,): 11})
+p=13 k=2 d=6: h found 195
+  degree distribution {0: 195}  Lemma 8.1 allows: {0, 1}
+  j=0 F-types: Counter({(1, 1): 78, (1, 1, 1, 1): 52, (1, 1, 1): 52, (2,): 13})
+p=13 k=3 d=4: h found 130
+  degree distribution {0: 130}  Lemma 8.1 allows: {0}
+  j=0 F-types: Counter({(1, 1, 1, 1): 52, (1, 1, 1): 52, (2,): 13, (1,): 13})
+p=13 k=4 d=3: h found 78
+  degree distribution {0: 78}  Lemma 8.1 allows: {0, 2}
+  j=0 F-types: Counter({(1, 1, 1, 1): 52, (2,): 13, (1,): 13})
+p=13 k=6 d=2: h found 377
+  degree distribution {3: 312, 0: 65}  Lemma 8.1 allows: {0, 3}
+  j=0 F-types: Counter({(1, 1, 1): 52, (1,): 13})
+  j=k/2: 312 h, relation failures 0, (i,M) set [(1, 1), (1, 3), (2, 9), (3, 27), (3, 29), (5, 81)]
+  top-degree test: autocorr classes 12, lead^2 values per class [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], tuples satisfying top-degree identity: 0
+p=17 k=2 d=8: h found 153
+  degree distribution {0: 153}  Lemma 8.1 allows: {0, 1}
+  j=0 F-types: Counter({(1, 1): 136, (2,): 17})
+p=17 k=4 d=4: h found 34
+  degree distribution {0: 34}  Lemma 8.1 allows: {0, 2}
+  j=0 F-types: Counter({(2,): 17, (1,): 17})

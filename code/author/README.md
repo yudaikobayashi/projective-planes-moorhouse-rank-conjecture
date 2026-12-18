@@ -1,6 +1,6 @@
 # Author's programs
 
-Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT). Run every command from this folder. Each run takes seconds to a few minutes on one core. The solver status names in the logs (`INFEASIBLE`, `OPTIMAL`) are those of the solvers: `INFEASIBLE` means that the constraints give a contradiction.
+Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT); `cand7.py` and `cand7b.py` also need `mpmath` and `sympy`. Run every command from this folder. Each run takes seconds to a few minutes on one core. The solver status names in the logs (`INFEASIBLE`, `OPTIMAL`) are those of the solvers: `INFEASIBLE` means that the constraints give a contradiction.
 
 | program | what it does | note | log |
 |---|---|---|---|
@@ -16,6 +16,9 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT). Ru
 | `supp4.py p` | independent type (dim V = 4): all support patterns (S_1, …, S_4) allowed by (F1), (F2), (R), torus fixed by three normalisations (CP-SAT); writes `supp4_p.txt` | theorem_u.md, Prop. 6.2 | `supp4_p.log`, `supp4_p.txt` |
 | `supp4_an.py p` | re-checks each pattern in `supp4_p.txt` by a plain loop over all δ; sizes, k on the coordinate lines, whether S_i is a line | theorem_u.md, Prop. 6.2 | appended to `supp4_p.log` |
 | `flat2d.py p m` | flat distributions on F_p² with Fourier support on k lines: all h with constant autocorrelation, then all k-tuples, integrality and N ≥ 0 | theorem_u.md, §6.5 (p = 7, k = 2, 3) | `flat2d_7_4.log` |
+| `sieve7.py` | m = 4, 11 ≤ p ≤ 2048: the pairs (p, k), k even, allowed for degree k/2 by k² ≤ 16(p − 1) and "each residue at most k/2 times" | theorem_u_4p.md, §8.6 (control) | `sieve7.log` |
+| `cand7.py` | for the pairs of `sieve7.py`: all (i, b, β) with r² = −pΣβ_jη_j positive in every conjugate and ≤ 16p²/3 (60 digits); writes `cand7.pkl` | theorem_u_4p.md, §8.6 (control) | `cand7.log` |
+| `cand7b.py` | reads `cand7.pkl` (run `cand7.py` first) and sorts the survivors by the factorisation of M | theorem_u_4p.md, §8.6 (control) | `cand7b.log` |
 
 Results:
 
@@ -27,5 +30,7 @@ Results:
 - Side remarks (assembly.md §4.3, not re-run): `qlp_5_3.log` (n = 15), `qlp_7_3.log` (n = 21), `qlp_7_5.log` (n = 35); `qlp_3_5.log`, `qlp_3_7.log`, `qlp_3_8.log`, `qlp_5_6.log`, `qlp_5_8.log` are LP data for the guess in assembly.md §4.3.
 
 - Theorem U (theorem_u.md): `supp4_3.log`, `supp4_5.log`, `supp4_7.log`: 1, 3, 8 patterns, all re-checked (`ok True`); for p = 7, 5 linear, 2 with |S_i| = 14 (k = 2), 1 with |S_i| = 18 (k = 3). `flat2d_7_4.log`: k = 3: no N; k = 2: 49 N, all twice a cross. This program assumes flatness, which is justified only for k = 3 (theorem_u.md, Lemma 6.4); k = 2 without flatness is in the independent `k23_check.py` and `k2_lp.py`. `supp4_11.*` (p = 11: 9 linear patterns, 1 with k = 5) is a side computation, not used.
+
+- Theorem U for every 4p (theorem_u_4p.md, §8.6, control only): `sieve7.log`: 32 pairs; `cand7.log`: survivors in 17 pairs, none for p ≥ 79 and none for d = 4 with p ≥ 73; `cand7b.log`: the same survivors sorted by M. The proof of §8 does not use these programs.
 
 `starg_run.log` and `star20_run.log` are the console output of the runs.
