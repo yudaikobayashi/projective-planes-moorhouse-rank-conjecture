@@ -6,6 +6,8 @@ The argument uses neither the support patterns of Proposition 6.2 nor flatness: 
 
 Thresholds: m = 2: p > 128; m = 3: p > 648; **m = 4: p > 2048**; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}.
 
+**These thresholds are lowered in [`thresholds.md`](thresholds.md) (§9)** to p > max(5m³/4, W(m)), for example m = 8: p > 3845.9 and m = 9: p > 11602.4. There the independent type is reduced to (*) for p > 5m³/4 (Theorem 9.4, replacing Propositions 7.4–7.6), and (*) is excluded for p > W(m) by a lattice argument (Theorem 9.5, replacing Theorem G'). The final form of Theorem D is stated in §9.5. This note is kept as it was proved.
+
 For orders 4p this gives Theorem U only for p > 2048. The remaining primes 11 ≤ p ≤ 2048 are done in [`theorem_u_4p.md`](theorem_u_4p.md) (§8) by a different control of h_s mod p that does not need p > 8m⁴; so for m = 4 the weaker hypothesis is enough for every odd p (Theorem C), and Theorem D adds nothing there.
 
 ## 7.1 Setting
@@ -131,11 +133,11 @@ Put p_0(m) := max(m⁵, 8m⁴, 7^{m−1}), and p_0(m) := max(m⁵, 8m⁴, 6^{m�
 
 *Proof.* As Corollary 6.6: the further classes are pairwise coherent with respect to 1, 2 by Theorem 7.9 and Proposition 2.5(b), and Lemma 2.3 allows at most min(p, m) − 1 = m − 1 of them. ∎
 
-**Theorem D.** Let m ≥ 2 and let p be a prime with p > p_0(m), that is, p > max(m⁵, 8m⁴, 7^{m−1}), or p > max(m⁵, 8m⁴, 6^{m−1}) if m ≤ 6 (m = 4: p > 2048; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}). If M_{n−1}(𝒜) holds for every affine plane 𝒜 of order n = pm — that is, only the case |K| = n − 1 of Hypothesis M(n, p) — then there is no projective plane of order pm.
+**Theorem D (first form).** Let m ≥ 2 and let p be a prime with p > p_0(m), that is, p > max(m⁵, 8m⁴, 7^{m−1}), or p > max(m⁵, 8m⁴, 6^{m−1}) if m ≤ 6 (m = 4: p > 2048; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}). If M_{n−1}(𝒜) holds for every affine plane 𝒜 of order n = pm — that is, only the case |K| = n − 1 of Hypothesis M(n, p) — then there is no projective plane of order pm.
 
 *Proof.* p > m, so p ∥ n. Remove a line from a plane of order n. By Proposition 6.7 every 3-subnet of the affine plane is special, and any m + 2 of its n + 1 classes contradict Corollary 7.10. ∎
 
-Theorem D weakens the hypothesis of Theorem B to the case |K| = n − 1, in a smaller range of p (Theorem B needs only p > 7^{m−1}, or 6^{m−1} for m ≤ 6). For m ≥ 7 the ranges coincide. For the orders 4p, the weaker hypothesis is enough for every odd p (Theorem C, [`theorem_u_4p.md`](theorem_u_4p.md), §8.5), which contains the case m = 4 of Theorem D.
+[`thresholds.md`](thresholds.md), §9.5, extends this to p > max(5m³/4, W(m)). In the form above, Theorem D weakens the hypothesis of Theorem B to the case |K| = n − 1, in a smaller range of p (Theorem B needs only p > 7^{m−1}, or 6^{m−1} for m ≤ 6). For m ≥ 7 the ranges coincide. For the orders 4p, the weaker hypothesis is enough for every odd p (Theorem C, [`theorem_u_4p.md`](theorem_u_4p.md), §8.5), which contains the case m = 4 of Theorem D.
 
 ## 7.7 Checks and confidence
 

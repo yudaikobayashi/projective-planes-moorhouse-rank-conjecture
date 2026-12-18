@@ -1,0 +1,16 @@
+  certs {'rounded': 490}
+p 7 normalised 84 Bsurv_norm 38 Borbits 4 fullB 119 reps 4 quads 490 feasible 0 unverified 0 []
+  certs {'rounded': 1936}
+p 11 normalised 286 Bsurv_norm 78 Borbits 6 fullB 517 reps 6 quads 1936 feasible 0 unverified 0 []
+  certs {'rounded': 3211}
+p 13 normalised 455 Bsurv_norm 101 Borbits 7 fullB 871 reps 7 quads 3211 feasible 0 unverified 0 []
+  certs {'rounded': 6069}
+p 17 normalised 969 Bsurv_norm 140 Borbits 7 fullB 1904 reps 7 quads 6069 feasible 0 unverified 0 []
+  certs {'rounded': 6498}
+p 19 normalised 1330 Bsurv_norm 120 Borbits 6 fullB 2052 reps 6 quads 6498 feasible 0 unverified 0 []
+  certs {'rounded': 6348}
+p 23 normalised 2300 Bsurv_norm 80 Borbits 4 fullB 2024 reps 4 quads 6348 feasible 0 unverified 0 []
+  certs {'rounded': 2523}
+p 29 normalised 4495 Bsurv_norm 20 Borbits 1 fullB 812 reps 1 quads 2523 feasible 0 unverified 0 []
+  certs {'rounded': 2883}
+p 31 normalised 5456 Bsurv_norm 4 Borbits 1 fullB 186 reps 1 quads 2883 feasible 0 unverified 0 []

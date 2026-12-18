@@ -35,11 +35,13 @@ Theorem B goes beyond Moorhouse's own consequence exactly when m is not squarefr
 
 *Proof.* See [`theorem_u.md`](theorem_u.md), §6.6 (n = 12, 20, 28), and [`theorem_u_4p.md`](theorem_u_4p.md), §8.5 (every 4p). Inside a plane the case |K| = n − 1 is equivalent, by the duality, to "every 3-subnet is special" (Proposition 6.7), so the chain above runs without the cases |K| ≤ n − 2 that gave dim N = 6. What replaces them is Theorem U (Theorem 6.5 for p = 3, 5, 7, Theorem 8.4 for every odd p): Lemma X holds without the assumption dim N = 6. ∎
 
-**Theorem D (weaker hypothesis, p large).** Let m ≥ 2 and let p be a prime with p > max(m⁵, 8m⁴, 7^{m−1}), or p > max(m⁵, 8m⁴, 6^{m−1}) if m ≤ 6 (m = 4: p > 2048; m = 5: p > 5000; m = 6: p > 10368; m ≥ 7: p > 7^{m−1}). If, for every affine plane of order n = pm, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2, then there is no projective plane of order pm.
+**Theorem D (weaker hypothesis, p large).** Let m ≥ 2 and let p be a prime with p > max(5m³/4, W(m)), where W(m) is the threshold of [`thresholds.md`](thresholds.md), §9.4 (W(m) = 4.8, 18.0, 56.4, 174.5, 478.1, 1371.8, 3845.9, 11602.4 for m = 2, …, 9; the Minkowski value W_M(m) for 10 ≤ m ≤ 30; 7^{m−1} for m ≥ 31). For example m = 5: p > 174.5; m = 6: p > 478.1; m = 7: p > 1371.8; **m = 8: p > 3845.9; m = 9: p > 11602.4**. (Thresholds are real numbers: p > 174.5 means p ≥ 179.) If, for every affine plane of order n = pm, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2, then there is no projective plane of order pm.
 
-*Proof.* See [`theorem_d.md`](theorem_d.md), §7.6. As for Theorem C, with Theorem 7.9 (Theorem U for every m in this range) in place of Theorem 6.5. ∎
+*Proof.* See [`thresholds.md`](thresholds.md), §9.5 (a first form with p > max(m⁵, 8m⁴, 7^{m−1}) is in [`theorem_d.md`](theorem_d.md), §7.6). As for Theorem C, with Theorem 9.7 (Theorem U for every m in this range) in place of Theorem 6.5. ∎
 
-For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theorem D (p > 2048).
+Theorem 9.5 also lowers the threshold of Theorem B to p > W(m) (§9.5, remark); for m = 5, Lemma X holds for every prime p ≥ 7 (Proposition 9.9).
+
+For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theorem D (p > 80).
 
 ## 4.2 What is proved how
 
@@ -72,6 +74,11 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Prop. 8.2 | degree k/2 impossible (leading coefficients ±a, DFT on H) | by hand; ±1 system checked for 11 ≤ p < 400, k ≤ 18 | 96% |
 | Prop. 8.3 | constant case: shapes X, Π, IV, excluded by a count | by hand; k = 2 shapes enumerated without flatness for p = 11, 13 | 93% |
 | Thm. 8.4, Cor. 8.5 | Theorem U and the net statement for every order 4p | by hand | 92% (p ≥ 11) |
+| Lemma 9.1, Prop. 9.2 | h_s constant mod p for every m; sum-of-lines shape for p > m² | by hand | 95% |
+| Prop. 9.3, Thm. 9.4 | k ≥ 2 excluded (p ≤ m³/4 for k even, ≤ 11m³/9 for k odd); the independent type gives (*) for p > 5m³/4 | by hand | 94% |
+| Thm. 9.5 | (*) impossible for p > W(m) (shortest lattice vector; Hermite constants for r ≤ 8, or Minkowski only) | by hand; W(m) computed over all multiplicity types by two independent programs (m ≤ 20; one program up to m = 30) | 95% (m ≤ 9) |
+| Prop. 9.9 | m = 5: (*) impossible for every p ≥ 7 | 7 ≤ p ≤ 31: two scans, exact Farkas certificates (29,958 quadruples); 37 ≤ p ≤ 179: Lemma B alone; p ≥ 179: Thm. 9.5 | 97% |
+| Thm. 9.7, Cor. 9.8, Theorem D | Theorem U, the net statement and Theorem D for p > max(5m³/4, W(m)) | by hand | 90% |
 
 **Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
 
@@ -79,18 +86,19 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 
 ## 4.3 Other orders
 
-The method applies to n = pm with p an odd prime, p ∥ n and m ≥ 2. Lemma X is then a finite computation: the LP of §3.3, followed by a search as in §3.4–3.6 if shapes of g remain. For fixed m, Theorem 5.3 settles all p > 7^{m−1}.
+The method applies to n = pm with p an odd prime, p ∥ n and m ≥ 2. Lemma X is then a finite computation: the LP of §3.3, followed by a search as in §3.4–3.6 if shapes of g remain. For fixed m, Theorem 5.3 settles all p > 7^{m−1}, and Theorem 9.5 all p > W(m).
 
 - m = 4: done for all odd p (Theorem A), and also with only the case |K| = n − 1 of the hypothesis, for all odd p (Theorem C).
-- Every m ≥ 2: with only the case |K| = n − 1, p > max(m⁵, 8m⁴, 7^{m−1}) (Theorem D).
+- Every m ≥ 2: with only the case |K| = n − 1, p > max(5m³/4, W(m)) (Theorem D, §9.5); for m = 8: p > 3845.9, for m = 9: p > 11602.4. With the full hypothesis, p > W(m) (Theorem B with Theorem 9.5).
+- m = 5: (*) is impossible for every p ≥ 7 (Proposition 9.9); order 5p is squarefree, so this is a side remark.
 - Squarefree orders (15, 21, 35, …): the LP also leaves no shape for (5, 3), (7, 3), (7, 5). The author did all three; the independent check, with certificates, covers (5, 3) and (7, 3). Moorhouse's own consequence already covers these orders, so they are only a side remark (logs `qlp_*.log`, [`qcheck_small.log`](../code/independent/qcheck_small.log)).
-- Not done: the orders not covered by Moorhouse's consequence with m ≠ 4, for example 24 (p = 3, m = 8), 40 (5, 8), 45 (5, 9), 48 (3, 16), and m = 8, 9 with p ≤ 7^{m−1}. When m ≥ p the shapes of g multiply. The author's search for n = 24 did not finish.
+- Not done: the orders not covered by Moorhouse's consequence with m ≠ 4, for example 24 (p = 3, m = 8), 40 (5, 8), 45 (5, 9), 48 (3, 16), and m = 8, 9 with p ≤ W(m) (m = 8: 11 ≤ p ≤ 3845). A scan as in §5.3 does not reach that far for m = 8 (about p⁶/8! orbits), and Lemma B does not prune a search, since it is not inherited by subsets. When m ≥ p the shapes of g multiply. The author's search for n = 24 did not finish.
 
 A guess suggested by the LP data (p = 3, 5, 7 and several m): q exists only when g_i ≡ ±x^{u_i} modulo J, i.e. only when m ≡ ±1 (mod p). This is unproved.
 
 ## 4.4 Numbering
 
-The working notes behind this repository used other labels ("theory3" to "theory7" are the derivations; reviews A–I are the independent re-checks). Correspondence:
+The working notes behind this repository used other labels ("theory3" to "theory8" are the derivations; reviews A–J are the independent re-checks). Correspondence:
 
 | here | working notes |
 |---|---|
@@ -129,3 +137,8 @@ The working notes behind this repository used other labels ("theory3" to "theory
 | Prop. 8.3 | theory7 §2 (generalising theory5 §7.3 to the parallel pair), with review I's completion of the case (11, 5) and simplification of the count for Π; it replaces review H's Bessel inequality and LP for the parallel pair |
 | Thm. 8.4, Cor. 8.5, Theorem C (every 4p) | theory7 §0, theory5 §7.4 |
 | §8.6 | theory7 §3–§4 (one-direction sieve; Lemma 7.3 there), with review I's two corrections |
+| Lemma 9.1, Prop. 9.2 | theory8 §1 (using theory7 Lemma 7.1 and §5 for general m) |
+| Prop. 9.3, Thm. 9.4 | theory8 §2 (Theorem 8.1) |
+| Thm. 9.5, W(m) | theory8 §3 (Theorem 8.2), with review J's points: base point at the largest multiplicity, "the worst type is a set" only computed (m ≤ 30) |
+| Thm. 9.7, Cor. 9.8, Theorem D (§9.5) | theory8 §0, §4 |
+| Prop. 9.9 | theory8 §6 (m = 5 scan), re-done in review J with exact certificates |

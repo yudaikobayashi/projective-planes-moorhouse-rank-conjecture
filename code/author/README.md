@@ -12,12 +12,13 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT); `c
 | `star20.py [k1 k2 l1 l2]` | n = 20, g = J − x^0: CP-SAT search for F in the coordinates of §3.4; with no arguments runs all 192 tuples with k1 ≠ k2 (κ_1 = κ_2 is covered by `starg.py` and by the independent programs) | lemma_x.md, Prop. 3.5 | `star20_results.txt` |
 | `starg.py p g` | a second encoding for a general multiplicity g (state (c_3, e_3, e_4) per point); runs all (κ_1, κ_2, λ_1, λ_2) ∈ (F_p^*)⁴ | lemma_x.md, Prop. 3.5; assembly.md §4.3 | `starg_p_g.txt` |
 | `star_gen.py p S fams k1 k2 l1 l2 [tl] [check]` | `star20.py` with a chosen value set S of ψ and a chosen subset of the constraint families; used for controls (order 25 with S = 01234, and R + C only) | lemma_x.md, §3.5 controls | `star_gen_controls.log` |
-| `mscan.py m p_from p_to [--nofilter]` | order pm, scan over primes: g_1 up to AGL(1, p), Lemma B prefilter, homometric g_2..g_4, convolution identities, small LP | order_4p.md, §5.3 | `mscan_4.txt`, `mscan_4_nofilter.txt` |
+| `mscan.py m p_from p_to [--nofilter]` | order pm, scan over primes: g_1 up to AGL(1, p), Lemma B prefilter, homometric g_2..g_4, convolution identities, small LP | order_4p.md, §5.3; thresholds.md, Prop. 9.9 (m = 5) | `mscan_4.txt`, `mscan_4_nofilter.txt`, `mscan_5.txt` |
 | `supp4.py p` | independent type (dim V = 4): all support patterns (S_1, …, S_4) allowed by (F1), (F2), (R), torus fixed by three normalisations (CP-SAT); writes `supp4_p.txt` | theorem_u.md, Prop. 6.2 | `supp4_p.log`, `supp4_p.txt` |
 | `supp4_an.py p` | re-checks each pattern in `supp4_p.txt` by a plain loop over all δ; sizes, k on the coordinate lines, whether S_i is a line | theorem_u.md, Prop. 6.2 | appended to `supp4_p.log` |
 | `flat2d.py p m` | flat distributions on F_p² with Fourier support on k lines: all h with constant autocorrelation, then all k-tuples, integrality and N ≥ 0 | theorem_u.md, §6.5 (p = 7, k = 2, 3) | `flat2d_7_4.log` |
 | `sieve7.py` | m = 4, 11 ≤ p ≤ 2048: the pairs (p, k), k even, allowed for degree k/2 by k² ≤ 16(p − 1) and "each residue at most k/2 times" | theorem_u_4p.md, §8.6 (control) | `sieve7.log` |
 | `cand7.py` | for the pairs of `sieve7.py`: all (i, b, β) with r² = −pΣβ_jη_j positive in every conjugate and ≤ 16p²/3 (60 digits); writes `cand7.pkl` | theorem_u_4p.md, §8.6 (control) | `cand7.log` |
+| `thresholds.py` | thresholds of §9: for m = 2..20, the bounds (H) (Hermite) and (Mk) (Minkowski) of Theorem 9.5 maximised over all multiplicity types (base point at the largest multiplicity), and p_ind(m) of Theorem 9.4 | thresholds.md, §9.3, §9.4 | `thresholds.txt` |
 | `cand7b.py` | reads `cand7.pkl` (run `cand7.py` first) and sorts the survivors by the factorisation of M | theorem_u_4p.md, §8.6 (control) | `cand7b.log` |
 
 Results:
@@ -30,6 +31,8 @@ Results:
 - Side remarks (assembly.md §4.3, not re-run): `qlp_5_3.log` (n = 15), `qlp_7_3.log` (n = 21), `qlp_7_5.log` (n = 35); `qlp_3_5.log`, `qlp_3_7.log`, `qlp_3_8.log`, `qlp_5_6.log`, `qlp_5_8.log` are LP data for the guess in assembly.md §4.3.
 
 - Theorem U (theorem_u.md): `supp4_3.log`, `supp4_5.log`, `supp4_7.log`: 1, 3, 8 patterns, all re-checked (`ok True`); for p = 7, 5 linear, 2 with |S_i| = 14 (k = 2), 1 with |S_i| = 18 (k = 3). `flat2d_7_4.log`: k = 3: no N; k = 2: 49 N, all twice a cross. This program assumes flatness, which is justified only for k = 3 (theorem_u.md, Lemma 6.4); k = 2 without flatness is in the independent `k23_check.py` and `k2_lp.py`. `supp4_11.*` (p = 11: 9 linear patterns, 1 with k = 5) is a side computation, not used.
+
+- Thresholds (thresholds.md): `thresholds.txt`: columns `Mink(sets)`, `Mink(max,shape)` = W_M(m) and the maximising type, `Herm(sets)`, `Herm(max,shape)` = W_H(m) (for m ≥ 10 with Blichfeldt's upper bound for γ_r, not used in any statement), `indep` = p_ind(m), and 7^{m−1}. For every m ≤ 20 the maximum is attained by a set. `mscan_5.txt` (`python mscan.py 5 7 179`): no solvable case for 7 ≤ p ≤ 179; orbits passing Lemma B: 4, 6, 7, 7, 6, 4, 1, 1 for p = 7, …, 31 and 0 for p ≥ 37.
 
 - Theorem U for every 4p (theorem_u_4p.md, §8.6, control only): `sieve7.log`: 32 pairs; `cand7.log`: survivors in 17 pairs, none for p ≥ 79 and none for d = 4 with p ≥ 73; `cand7b.log`: the same survivors sorted by M. The proof of §8 does not use these programs.
 
