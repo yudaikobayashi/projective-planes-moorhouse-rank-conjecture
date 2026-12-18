@@ -141,9 +141,11 @@ For comparison, the case |K| = 3 of the conjecture, which Moorhouse proved, read
 
 Theorem 8.4 ([`theorem_u_4p.md`](theorem_u_4p.md)) extends Theorem U, and with it this proof, to every n = 4p; that is the form of Theorem C stated in the README.
 
-**Corollary 6.8 (unconditional counts).** Let Π be a projective plane of order n ∈ {12, 20, 28} and ℓ a line of Π. Call a triple of points of ℓ special if the corresponding 3-subnet of Π ∖ ℓ is special. Then at least 58 of the C(13, 3) = 286 triples (n = 12), 133 of the C(21, 3) = 1330 triples (n = 20), 366 of the C(29, 3) = 3654 triples (n = 28) are not special. Applied to the dual plane, the same holds for the triples of lines through any point.
+**Corollary 6.8 (unconditional counts).** Let Π be a projective plane of order n ∈ {12, 20, 28} and ℓ a line of Π. Call a triple of points of ℓ special if the corresponding 3-subnet of Π ∖ ℓ is special. Then at least 78 of the C(13, 3) = 286 triples (n = 12), 374 of the C(21, 3) = 1330 triples (n = 20), 1083 of the C(29, 3) = 3654 triples (n = 28) are not special. Applied to the dual plane, the same holds for the triples of lines through any point.
 
-*Proof.* Let n = 20. Every set W of 6 points of ℓ contains at least 2 non-special triples: if it contained at most one, T, choose two points of W ∖ T as the classes 1, 2; then all 16 triples of W containing 1 or 2 are special, contradicting Corollary 6.6. Each triple lies in C(18, 3) sets W, so the number of non-special triples is at least 2·C(21, 6)/C(18, 3) = 2·54264/816 = 133. For n = 12 (sets of 5): 2·C(13, 5)/C(10, 2) = 57.2, so 58. For n = 28: 2·C(29, 6)/C(26, 3) = 365.4, so 366. ∎
+*Proof.* This is Corollary 10.5 ([`counts.md`](counts.md)): a double count of pairs of classes and 4-sets of classes, using only Theorem U (through Proposition 2.5(b)) and Lemma 2.3. ∎
+
+An earlier version of this corollary had 58, 133 and 366, from the observation that every 6 points of ℓ (5 for n = 12) contain at least 2 non-special triples, by Corollary 6.6. [`counts.md`](counts.md) replaces it by a global count; asymptotically at least one third of the triples are non-special. Whether the new bounds are sharp is open.
 
 ## 6.7 What is proved how
 
@@ -157,8 +159,9 @@ Theorem 8.4 ([`theorem_u_4p.md`](theorem_u_4p.md)) extends Theorem U, and with i
 | §6.5, n = 28, linear | no quadruple passes the LP | Prop. 3.3 (exact certificates) |
 | Lemma 6.4, k = 3 | flatness; Cauchy–Davenport | by hand; brute force by computer |
 | §6.5, k = 2 | 196 planar candidates; LP for crosses and parallel pairs | computer: enumeration, LP, CP-SAT, exact Farkas certificates; Bessel for the cross |
-| Cor. 6.6, Prop. 6.7, Cor. 6.8 | net statement; the case \|K\| = n − 1; counts | by hand |
+| Cor. 6.6, Prop. 6.7 | net statement; the case \|K\| = n − 1 | by hand |
+| Cor. 6.8 | counts (= Cor. 10.5) | by hand; numbers by exact computation, two independent programs ([`counts.md`](counts.md), §10.4) |
 
-**Confidence.** Theorem U: **93%** for n = 12 and 20, **90%** for n = 28. The logic of Corollary 6.6, Proposition 6.7 and Corollary 6.8: 95%. **Theorem C: 88%** (including the parts of §3 it uses: Proposition 3.2 and the computations of §3.3–§3.6). These are our own estimates after independent re-derivation and re-computation; not peer reviewed. The question about the wording of the 1991 conjecture (README) remains, in the restricted form: we use the inequality for every i ∈ K, i.e. for every (n − 2)-subnet of an (n − 1)-net.
+**Confidence.** Theorem U: **93%** for n = 12 and 20, **90%** for n = 28. The logic of Corollary 6.6 and Proposition 6.7: 95%; of Corollary 6.8 (§10): 95%. **Theorem C: 88%** (including the parts of §3 it uses: Proposition 3.2 and the computations of §3.3–§3.6). These are our own estimates after independent re-derivation and re-computation; not peer reviewed. The question about the wording of the 1991 conjecture (README) remains, in the restricted form: we use the inequality for every i ∈ K, i.e. for every (n − 2)-subnet of an (n − 1)-net.
 
-During the re-check one gap was found and closed: the working notes asserted that Φ is constant on the whole k lines (flatness) in all cases. Lemma 6.4 shows this only when ⟨H, −1⟩ = F_p^*. For k = 2 at p = 7 the argument was redone without flatness, which brought in the 147 parallel pairs; the LP gives a contradiction in every case. The re-check also improved the counts of Corollary 6.8 (the working notes had 67 for n = 20, from one non-special triple per 6 points).
+During the re-check one gap was found and closed: the working notes asserted that Φ is constant on the whole k lines (flatness) in all cases. Lemma 6.4 shows this only when ⟨H, −1⟩ = F_p^*. For k = 2 at p = 7 the argument was redone without flatness, which brought in the 147 parallel pairs; the LP gives a contradiction in every case. The re-check also improved the counts of Corollary 6.8 (the working notes had 67 for n = 20, from one non-special triple per 6 points); they were later replaced by §10.

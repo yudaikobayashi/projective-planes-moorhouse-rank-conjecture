@@ -1,0 +1,11 @@
+k 0 x {0} bound 0
+k 1 x {3} bound 3
+k 2 x {1} bound 4
+k 3 x {0} bound 3
+k 4 x {0} bound 0
+n 12 smax 208 mu>= 78 T 286 ratio 0.2727272727272727
+  first form mu>= 69
+n 20 smax 956 mu>= 374 T 1330 ratio 0.281203007518797
+  first form mu>= 321
+n 28 smax 2571 mu>= 1083 T 3654 ratio 0.2963875205254516
+  first form mu>= 911

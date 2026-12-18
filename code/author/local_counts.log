@@ -1,0 +1,10 @@
+t 5 c 2 status OPTIMAL max special 8.0 bound 8.0 triples 10 min nonspecial >= 2 found 2
+ non-special: [(0, 1, 4), (1, 2, 3)]
+t 6 c 2 status OPTIMAL max special 16.0 bound 16.0 triples 20 min nonspecial >= 4 found 4
+ non-special: [(0, 2, 3), (0, 4, 5), (1, 2, 5), (1, 3, 4)]
+t 6 c 3 status OPTIMAL max special 16.0 bound 16.0 triples 20 min nonspecial >= 4 found 4
+ non-special: [(0, 2, 3), (0, 3, 5), (1, 3, 4), (2, 3, 5)]
+t 7 c 2 status OPTIMAL max special 28.0 bound 28.0 triples 35 min nonspecial >= 7 found 7
+ non-special: [(0, 1, 2), (0, 3, 5), (0, 4, 6), (1, 3, 6), (1, 4, 5), (2, 3, 4), (2, 5, 6)]
+t 7 c 3 status OPTIMAL max special 28.0 bound 28.0 triples 35 min nonspecial >= 7 found 7
+ non-special: [(0, 1, 6), (0, 2, 3), (0, 4, 5), (1, 2, 4), (1, 3, 5), (2, 5, 6), (3, 4, 6)]

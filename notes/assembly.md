@@ -64,7 +64,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Prop. 6.3, §6.5 | linear patterns ⇒ (*) in every direction; contradiction for n = 12, 20, 28 | by hand; multisets enumerated; Prop. 3.3 for n = 28 | |
 | §6.5, n = 28 | patterns with k = 3 (flat; Cauchy–Davenport) and k = 2 (49 crosses, 147 parallel pairs) | by hand; enumeration, LP, CP-SAT, exact Farkas certificates | |
 | Theorem 6.5 (U) | four special 3-subnets ⇒ coherent, n = 12, 20, 28 | | 93% (n = 12, 20), 90% (n = 28) |
-| Cor. 6.6, Prop. 6.7, Cor. 6.8 | net statement; the case \|K\| = n − 1 ⇔ all 3-subnets special; counts | by hand | 95% |
+| Cor. 6.6, Prop. 6.7 | net statement; the case \|K\| = n − 1 ⇔ all 3-subnets special | by hand | 95% |
 | Lemmas 7.1–7.3, Prop. 7.4 | moments, valuation, lower bound for E; k < 2.74m² for p > 8m⁴ | by hand; Lemmas 7.2, 7.3 checked by computer for p ≤ 17 | |
 | Prop. 7.5 | sum-of-lines shape for p > 8m⁴ | by hand; checked by computer for p ≤ 13 | |
 | Prop. 7.6, Lemma 7.7, Thm. 7.8 | k ≥ 2 excluded for p > m⁵; the independent type gives (*) | by hand | 95% |
@@ -79,6 +79,8 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Thm. 9.5 | (*) impossible for p > W(m) (shortest lattice vector; Hermite constants for r ≤ 8, or Minkowski only) | by hand; W(m) computed over all multiplicity types by two independent programs (m ≤ 20; one program up to m = 30) | 95% (m ≤ 9) |
 | Prop. 9.9 | m = 5: (*) impossible for every p ≥ 7 | 7 ≤ p ≤ 31: two scans, exact Farkas certificates (29,958 quadruples); 37 ≤ p ≤ 179: Lemma B alone; p ≥ 179: Thm. 9.5 | 97% |
 | Thm. 9.7, Cor. 9.8, Theorem D | Theorem U, the net statement and Theorem D for p > max(5m³/4, W(m)) | by hand | 90% |
+| Lemma 10.1, Prop. 10.2 | (F1)–(F4); every 6 classes contain ≥ 4 non-special triples, every 7 classes ≥ 7 | by hand; minima and attainment by computer, two independent programs | 96% |
+| Thm. 10.3, Cor. 10.5 (= Cor. 6.8) | a plane of order 12, 20, 28 has ≥ 78, 374, 1083 non-special triples on every line (unconditional; sharpness open) | by hand; exact computation, two independent programs | 95% (given Theorem U) |
 
 **Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
 
@@ -98,7 +100,7 @@ A guess suggested by the LP data (p = 3, 5, 7 and several m): q exists only when
 
 ## 4.4 Numbering
 
-The working notes behind this repository used other labels ("theory3" to "theory8" are the derivations; reviews A–J are the independent re-checks). Correspondence:
+The working notes behind this repository used other labels ("theory3" to "theory9" are the derivations; reviews A–L are the independent re-checks). Correspondence:
 
 | here | working notes |
 |---|---|
@@ -124,7 +126,7 @@ The working notes behind this repository used other labels ("theory3" to "theory
 | Prop. 6.3 | theory5 §3 |
 | §6.5 | theory5 §4, §5, with review F's correction (flatness only for ⟨H, −1⟩ = F_p^*; k = 2 redone without it, parallel pairs excluded by LP) |
 | Theorem 6.5, Cor. 6.6, Theorem C (n = 12, 20, 28) | theory5 §0, §4 (Theorem U, corollaries 1, 2) |
-| Cor. 6.8 | theory5 §4, improved in review F (67 → 133 for n = 20) |
+| Cor. 6.8 | theory5 §4, improved in review F (67 → 133 for n = 20); replaced by Cor. 10.5 |
 | §7.1 | theory6 §1 (replaces the flatness assumption of theory5 §1.1) |
 | Lemmas 7.1–7.3, Prop. 7.4 | theory6 §2 (Lemmas 6.1–6.3, Prop. 6.4), with review G's sharper bound k < 2.74m² |
 | Prop. 7.5 | theory6 §3, with review G's remark that p > 2m suffices for k \| m |
@@ -142,3 +144,5 @@ The working notes behind this repository used other labels ("theory3" to "theory
 | Thm. 9.5, W(m) | theory8 §3 (Theorem 8.2), with review J's points: base point at the largest multiplicity, "the worst type is a set" only computed (m ≤ 30) |
 | Thm. 9.7, Cor. 9.8, Theorem D (§9.5) | theory8 §0, §4 |
 | Prop. 9.9 | theory8 §6 (m = 5 scan), re-done in review J with exact certificates |
+| Lemma 10.1, Prop. 10.2 | theory9 §2 ((F1)–(F4), Prop. 9.1), re-checked in review K |
+| Thm. 10.3, Cor. 10.5 | review K's improvement of theory9 §2 (Prop. 9.4, which gave 69 / 321 / 911; here Remark 10.4), re-checked in review L |

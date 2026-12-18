@@ -20,6 +20,8 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT); `c
 | `cand7.py` | for the pairs of `sieve7.py`: all (i, b, β) with r² = −pΣβ_jη_j positive in every conjugate and ≤ 16p²/3 (60 digits); writes `cand7.pkl` | theorem_u_4p.md, §8.6 (control) | `cand7.log` |
 | `thresholds.py` | thresholds of §9: for m = 2..20, the bounds (H) (Hermite) and (Mk) (Minkowski) of Theorem 9.5 maximised over all multiplicity types (base point at the largest multiplicity), and p_ind(m) of Theorem 9.4 | thresholds.md, §9.3, §9.4 | `thresholds.txt` |
 | `cand7b.py` | reads `cand7.pkl` (run `cand7.py` first) and sorts the survivors by the factorisation of M | theorem_u_4p.md, §8.6 (control) | `cand7b.log` |
+| `count_bound.py` | the first form of the counting bound (exact rationals): largest number of special triples, n = 12, 20, 28 | counts.md, Remark 10.4 | `count_bound.log` |
+| `local_counts.py t c [tl]` | the least number of non-special triples among t classes under the closure rules (a), (b) (CP-SAT) | counts.md, Prop. 10.2 | `local_counts.log` |
 
 Results:
 
@@ -35,5 +37,7 @@ Results:
 - Thresholds (thresholds.md): `thresholds.txt`: columns `Mink(sets)`, `Mink(max,shape)` = W_M(m) and the maximising type, `Herm(sets)`, `Herm(max,shape)` = W_H(m) (for m ≥ 10 with Blichfeldt's upper bound for γ_r, not used in any statement), `indep` = p_ind(m), and 7^{m−1}. For every m ≤ 20 the maximum is attained by a set. `mscan_5.txt` (`python mscan.py 5 7 179`): no solvable case for 7 ≤ p ≤ 179; orbits passing Lemma B: 4, 6, 7, 7, 6, 4, 1, 1 for p = 7, …, 31 and 0 for p ≥ 37.
 
 - Theorem U for every 4p (theorem_u_4p.md, §8.6, control only): `sieve7.log`: 32 pairs; `cand7.log`: survivors in 17 pairs, none for p ≥ 79 and none for d = 4 with p ≥ 73; `cand7b.log`: the same survivors sorted by M. The proof of §8 does not use these programs.
+
+- Counts (counts.md): `count_bound.log`: at least 69, 321, 911 non-special triples (first form). `local_counts.log` (runs `5 2`, `6 2`, `6 3`, `7 2`, `7 3`): minima 2, 4, 4, 7, 7, all `OPTIMAL`; for t = 7 the non-special triples of the optimum are the lines of a Fano plane. (t = 8 did not finish in 900 s and is not used.)
 
 `starg_run.log` and `star20_run.log` are the console output of the runs.
