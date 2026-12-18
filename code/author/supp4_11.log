@@ -1,0 +1,13 @@
+p 11 status OPTIMAL solutions 10
+((12, 12, 12, 12), 8) 9
+((40, 40, 40, 40), 0) 1
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [40, 40, 40, 40] k on coord lines [[5, 5, 5], [5, 5, 5], [5, 5, 5], [5, 5, 5]] line [False, False, False, False]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [12, 12, 12, 12] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]

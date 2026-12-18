@@ -13,6 +13,9 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT). Ru
 | `starg.py p g` | a second encoding for a general multiplicity g (state (c_3, e_3, e_4) per point); runs all (κ_1, κ_2, λ_1, λ_2) ∈ (F_p^*)⁴ | lemma_x.md, Prop. 3.5; assembly.md §4.3 | `starg_p_g.txt` |
 | `star_gen.py p S fams k1 k2 l1 l2 [tl] [check]` | `star20.py` with a chosen value set S of ψ and a chosen subset of the constraint families; used for controls (order 25 with S = 01234, and R + C only) | lemma_x.md, §3.5 controls | `star_gen_controls.log` |
 | `mscan.py m p_from p_to [--nofilter]` | order pm, scan over primes: g_1 up to AGL(1, p), Lemma B prefilter, homometric g_2..g_4, convolution identities, small LP | order_4p.md, §5.3 | `mscan_4.txt`, `mscan_4_nofilter.txt` |
+| `supp4.py p` | independent type (dim V = 4): all support patterns (S_1, …, S_4) allowed by (F1), (F2), (R), torus fixed by three normalisations (CP-SAT); writes `supp4_p.txt` | theorem_u.md, Prop. 6.2 | `supp4_p.log`, `supp4_p.txt` |
+| `supp4_an.py p` | re-checks each pattern in `supp4_p.txt` by a plain loop over all δ; sizes, k on the coordinate lines, whether S_i is a line | theorem_u.md, Prop. 6.2 | appended to `supp4_p.log` |
+| `flat2d.py p m` | flat distributions on F_p² with Fourier support on k lines: all h with constant autocorrelation, then all k-tuples, integrality and N ≥ 0 | theorem_u.md, §6.5 (p = 7, k = 2, 3) | `flat2d_7_4.log` |
 
 Results:
 
@@ -22,5 +25,7 @@ Results:
 - n = 28: `qlp_7_4.log`: none of the 1135 classes remains.
 - m = 4: `mscan_4.txt` (5 ≤ p ≤ 223): no solvable case for p ≥ 7; for p ≥ 23 no orbit passes Lemma B. `mscan_4_nofilter.txt`: the same without the Lemma B prefilter (5 ≤ p ≤ 17). These were not re-run for this repository.
 - Side remarks (assembly.md §4.3, not re-run): `qlp_5_3.log` (n = 15), `qlp_7_3.log` (n = 21), `qlp_7_5.log` (n = 35); `qlp_3_5.log`, `qlp_3_7.log`, `qlp_3_8.log`, `qlp_5_6.log`, `qlp_5_8.log` are LP data for the guess in assembly.md §4.3.
+
+- Theorem U (theorem_u.md): `supp4_3.log`, `supp4_5.log`, `supp4_7.log`: 1, 3, 8 patterns, all re-checked (`ok True`); for p = 7, 5 linear, 2 with |S_i| = 14 (k = 2), 1 with |S_i| = 18 (k = 3). `flat2d_7_4.log`: k = 3: no N; k = 2: 49 N, all twice a cross. This program assumes flatness, which is justified only for k = 3 (theorem_u.md, Lemma 6.4); k = 2 without flatness is in the independent `k23_check.py` and `k2_lp.py`. `supp4_11.*` (p = 11: 9 linear patterns, 1 with k = 5) is a side computation, not used.
 
 `starg_run.log` and `star20_run.log` are the console output of the runs.

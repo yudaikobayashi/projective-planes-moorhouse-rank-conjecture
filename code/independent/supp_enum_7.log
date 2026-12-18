@@ -1,0 +1,11 @@
+status OPTIMAL raw solutions 1142
+torus orbits 8 sizes [216, 216, 27, 27, 216, 216, 8, 216]
+orbit size 216 |S_i| [8, 8, 8, 8] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 216 |S_i| [8, 8, 8, 8] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 27 |S_i| [14, 14, 14, 14] lines [False, False, False, False] |T cap {d_l=0}| [4, 4, 4, 4]
+orbit size 27 |S_i| [14, 14, 14, 14] lines [False, False, False, False] |T cap {d_l=0}| [4, 4, 4, 4]
+orbit size 216 |S_i| [8, 8, 8, 8] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 216 |S_i| [8, 8, 8, 8] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 8 |S_i| [18, 18, 18, 18] lines [False, False, False, False] |T cap {d_l=0}| [9, 9, 9, 9]
+orbit size 216 |S_i| [8, 8, 8, 8] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbits under torus x S4: 4

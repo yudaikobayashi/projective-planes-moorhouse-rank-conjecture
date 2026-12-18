@@ -1,0 +1,9 @@
+all h: 1344904
+flat nonconstant h (sum 28): 378
+  of which h mod 7 is a bijection (affine nonconstant): 0
+  of which h mod 7 constant: 56 [(0, 98), (0, 784), (1, 98), (1, 441), (2, 196), (3, 49)]
+k=3: configs 49392 with N>=0 everywhere: 0
+h with constant residue: 330
+k=2 planar candidates (h_a,h_-a): 196
+  shapes (sorted h_a, |d|) -> count: {((2, 2, 2, 2, 2, 2, 16), 0): 49, ((2, 2, 2, 2, 2, 9, 9), 1): 49, ((2, 2, 2, 2, 2, 9, 9), 2): 49, ((2, 2, 2, 2, 2, 9, 9), 3): 49}
+  of which flat: 49

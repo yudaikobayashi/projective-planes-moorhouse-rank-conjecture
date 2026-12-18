@@ -4,7 +4,11 @@
 
 **Theorem B.** Let m ≥ 2 and let p be a prime with p > 7^{m−1}, or p > 6^{m−1} if m ≤ 6. If the conjecture holds for p and order pm, in the same form, then there is no projective plane of order pm.
 
-> **Status.** **Not peer reviewed.** All confidence figures are our own estimates after independent re-derivation and re-computation. Confidence in Theorem A: **88%**. For the orders computed in detail it is **n = 12: 88%, n = 20: 90%, n = 28: 90%**. Confidence in Theorem B: **88%**. Every finite step was done by computer with at least two independent implementations that agree; everything else is by hand.
+**Theorem C** (a weaker hypothesis for n = 12, 20, 28). Let (n, p) ∈ {(12, 3), (20, 5), (28, 7)}. Suppose that for every affine plane of order n, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2. Then there is no projective plane of order n.
+
+The assumption of Theorem C is only the case k = n − 1 of the hypothesis of Theorem A. Inside a plane it is equivalent, by a duality, to "every 3-subnet is special" (its F_p-relation space has dimension 3). The case k = 3, which Moorhouse proved, gives only the upper bound dim ≤ 3. Unconditionally, a plane of order 20, if it exists, has on every line at least 133 non-special triples of points (n = 12: 58, n = 28: 366). For the other orders 4p (44, 52, …) we have only Theorem A: the key step of Theorem C (Theorem U below) is not done for them.
+
+> **Status.** **Not peer reviewed.** All confidence figures are our own estimates after independent re-derivation and re-computation. Confidence in Theorem A: **88%**. For the orders computed in detail it is **n = 12: 88%, n = 20: 90%, n = 28: 90%**. Confidence in Theorem B: **88%**. Confidence in Theorem C: **88%** (its new step, Theorem U: n = 12, 20: 93%, n = 28: 90%). Every finite step was done by computer with at least two independent implementations that agree, except the LP for the k = 2 patterns in Theorem U (one implementation, with exact Farkas certificates and an integer re-check); everything else is by hand.
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
 Moorhouse's own consequence of his conjecture covers planes of squarefree order and of order n ≡ 2 (mod 4). No order 4p is of either kind. Theorem B gives orders outside that consequence exactly when m is not squarefree and m ≢ 2 (mod 4) (m = 4, 8, 9, 12, 16, …). As far as we know these results are not covered by that consequence. We have not read every paper on the subject, so we do not claim that they are new.
@@ -35,6 +39,8 @@ Let Π be a projective plane of order n = pm, with p an odd prime, p ∥ n and m
 
 The chain needs only p ∥ n and m ≥ 2. It does not need p ≥ 5.
 
+**Theorem C** ([`notes/theorem_u.md`](notes/theorem_u.md)). The hypothesis was used to get two facts: every 3-subnet is special, and every 4-subnet has dim N = 6. For n = 12, 20, 28 the second is not needed. **Theorem U:** a 4-net of order 12, 20 or 28 whose four 3-subnets are special is of coherent type, whatever dim N is. Besides types I and II (handled as in step 3) there is only one more type, where the four 3-net relations are independent (dim N ≥ 7). Fourier supports force either a "linear" pattern, which yields (*) in every direction at once and is impossible, or, for n = 28 only, two patterns that are excluded by Cauchy–Davenport and by an LP with exact certificates. Then, with only "every 3-subnet is special", step 4 goes through. This is an unconditional statement about nets: no net of order 20 or 28 has classes 1, 2 and four more classes such that all 16 of its 3-subnets containing 1 or 2 are special (order 12: three more classes, 9 subnets).
+
 ## Confidence
 
 | part | method | confidence |
@@ -47,6 +53,9 @@ The chain needs only p ∥ n and m ≥ 2. It does not need p ≥ 5.
 | m = 4, 11 ≤ p ≤ 211 | computer, two implementations; exact certificates | 95% |
 | **Theorem A** (all 4p) | | **88%** (n = 12: 88%, 20: 90%, 28: 90%) |
 | **Theorem B** | | **88%** |
+| Theorem U: the independent type (support patterns, linear patterns, n = 28 patterns with k = 2, 3) | by hand; support patterns by two independent programs; LP, CP-SAT and exact Farkas certificates | n = 12, 20: 93%; n = 28: 90% |
+| the case k = n − 1 ⇔ all 3-subnets special; net statement; counts | by hand | 95% |
+| **Theorem C** (n = 12, 20, 28, case k = n − 1 only) | | **88%** |
 
 The main uncertainty, the same in all cases, is the exact wording of the 1991 conjecture. We handle it by stating Hypothesis M explicitly. Details are in [`notes/assembly.md`](notes/assembly.md), §4.2.
 
@@ -56,7 +65,8 @@ The main uncertainty, the same in all cases, is the exact wording of the 1991 co
 - [`notes/nets.md`](notes/nets.md): relations of 3-nets (Lemma 2.1), orthogonality inside a plane (Lemma 2.2, not needed for the main theorems), coherent classes (Lemma 2.3), types of 4-nets (Prop. 2.5), models.
 - [`notes/lemma_x.md`](notes/lemma_x.md): Moorhouse's Lemma 3.5 for any order (Lemma 3.1), structure (*) (Prop. 3.2), the computations for n = 12, 20, 28 (Props. 3.3–3.6), Lemma X for these orders (Theorem 3.7).
 - [`notes/order_4p.md`](notes/order_4p.md): homometry (Lemma 5.1), Lemma B (5.2), Theorem G' (5.3), Lemma X for all 4p (Theorem 5.4), Theorems A and B.
-- [`notes/assembly.md`](notes/assembly.md): the chain (Theorem 4.1), Theorems A and B, a table of methods and confidence, other orders, numbering.
+- [`notes/theorem_u.md`](notes/theorem_u.md): the three types without dim N = 6 (Lemma 6.1), support patterns of the independent type (Prop. 6.2), linear patterns (Prop. 6.3), n = 28 (Lemma 6.4), Theorem U (6.5), the net statement (Cor. 6.6), the case k = n − 1 (Prop. 6.7), Theorem C, unconditional counts (Cor. 6.8).
+- [`notes/assembly.md`](notes/assembly.md): the chain (Theorem 4.1), Theorems A, B and C, a table of methods and confidence, other orders, numbering.
 - [`code/author/`](code/author/): the author's programs and logs.
 - [`code/independent/`](code/independent/): the independent re-implementations and checks.
 

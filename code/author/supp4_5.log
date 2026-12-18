@@ -1,0 +1,5 @@
+p 5 status OPTIMAL solutions 3
+((6, 6, 6, 6), 2) 3
+ok True sizes [6, 6, 6, 6] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [6, 6, 6, 6] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [6, 6, 6, 6] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]

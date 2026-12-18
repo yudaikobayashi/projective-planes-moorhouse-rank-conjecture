@@ -152,6 +152,8 @@ There are four programs, two of them written independently of the author's:
 
 *Proof.* Otherwise it is of type I or II_v. Proposition 3.2 gives (*). For n = 28, Proposition 3.3 shows that (*) is impossible. For n = 20 and 12, Proposition 3.3 gives g_i = J ∓ x^{u_i} with u_i = 0, Proposition 3.4 gives an assignment, and Propositions 3.5 and 3.6 show that none exists. ∎
 
+For n = 12, 20, 28 the assumption dim N = 6 can be dropped: see Theorem U in [`theorem_u.md`](theorem_u.md).
+
 Status: Lemma 3.1, Proposition 3.2 and §3.4 are by hand and were re-derived independently. Propositions 3.3, 3.5 and 3.6 are by computer, each with at least two independent implementations that agree. For n = 28 and n = 12 the independent LP results come with exact Farkas certificates.
 
 **Not used: a hand proof for m = p − 1.** The author's notes contain a hand argument for the case λ_1 = λ_2 when m = p − 1 (a box argument with (F_p^*)²). It was only partly re-checked: the key combinatorial claim was confirmed by computer for p = 3, 5, 7. We do not include it, and nothing above depends on it. A general hand proof of Proposition 3.5 is incomplete.

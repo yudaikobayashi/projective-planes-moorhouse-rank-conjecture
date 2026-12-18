@@ -1,0 +1,4 @@
+cross homometric class size 7 members up to shift: [(2, 2, 2, 2, 2, 2, 16)]
+cross tuples 7 LP feasible 0 CP statuses {'INFEASIBLE': 7}
+pair d=1 homometric class size 7 members up to shift: [(2, 2, 2, 2, 2, 9, 9)]
+pair d=1 tuples 7 LP feasible 0 CP statuses {'INFEASIBLE': 7}

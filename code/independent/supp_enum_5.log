@@ -1,0 +1,6 @@
+status OPTIMAL raw solutions 192
+torus orbits 3 sizes [64, 64, 64]
+orbit size 64 |S_i| [6, 6, 6, 6] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 64 |S_i| [6, 6, 6, 6] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbit size 64 |S_i| [6, 6, 6, 6] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbits under torus x S4: 1

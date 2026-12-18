@@ -1,0 +1,15 @@
+dim N (4-net): 6
+3-net without class 1 dim N = 3
+3-net without class 2 dim N = 3
+3-net without class 3 dim N = 3
+3-net without class 4 dim N = 3
+rank(constants)= 4  rank(constants+t)= 6 -> span of t mod const = 2
+|S_i|: [4, 4, 4, 4]
+F1 ok: True
+F2 ok: True
+supports are lines: [True, True, True, True]
+R ok: True T (projective) = [(0, 1, 2, 2), (1, 0, 2, 1), (1, 1, 1, 0), (1, 2, 0, 2)]
+  delta (0, 1, 2, 2) components constant on every class: True
+  delta (1, 0, 2, 1) components constant on every class: True
+  delta (1, 1, 1, 0) components constant on every class: True
+  delta (1, 2, 0, 2) components constant on every class: True

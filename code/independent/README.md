@@ -25,6 +25,14 @@ These programs were written for the re-check, without reading the author's progr
 | `scan4p.py B\|noB\|full p…` | m = 4 (order 4p): g_1 up to AGL(1, p), g_2..g_4 over the whole homometric class, convolution identities, LP with exact Farkas certificates; with (B) or without (noB) the Lemma B prefilter; `full` = no normalisation at all (controls p = 3, 5, 7) | order_4p.md, §5.3 | `scanB.log`, `scan_ctrl.log` |
 | `bonly.py p_from p_to` | for each prime, the minimum over multisets {0, 1, a, b} of max_{t≠0} \|ĝ(ζ^t)\|², compared with 16/3 (Lemma B) | order_4p.md, §5.3 | `bonly.log` |
 | `dfs_check.py`, `dfs_all.py` | the same model as `net_sat.py` with a hand-written DFS with forward checking (no SAT solver); all 256 tuples, and the order-25 control | lemma_x.md, Prop. 3.5 | `dfs_check.log`, `dfs_all.log` |
+| `supp_enum.py p` | independent type: all support patterns satisfying (F1), (F2), (R), without normalisation; orbits under the torus and under torus × S_4; writes `supp_orbits_p.json` | theorem_u.md, Prop. 6.2 | `supp_enum_p.log`, `supp_orbits_p.json` |
+| `lin_check.py` | for every linear pattern (p = 3, 5, 7): T is one projective line and δ ↦ [δ^{(i)}] maps T onto S_i; also the counts of Cor. 6.8 | theorem_u.md, Prop. 6.3, Cor. 6.8 | `lin_check.log` |
+| `proj_count.py` | the LP for (3, 4) again (all ordered quadruples); multisets of 4 points of F_p² whose projections in all p + 1 directions have the shape allowed by the LP (p = 3, 5) | theorem_u.md, §6.5 | `proj_count.log` |
+| `k23_check.py` | p = 7, m = 4: flat h (sum 28) that are permutations mod 7; flat h constant mod 7; Cauchy–Davenport by brute force (k = 3); all planar candidates for k = 2 without assuming flatness | theorem_u.md, §6.5 | `k23_check.log` |
+| `k2_lp.py` | k = 2: the four components of a word of T for the cross and the parallel pair, all 7 alignments each: LP and integer CP-SAT | theorem_u.md, §6.5 | `k2_lp.log` |
+| `k2_farkas.py`, `k2_farkas2.py` | exact rational Farkas certificates for the 14 LPs of `k2_lp.py` (the second for the 2 cases where rounding failed) | theorem_u.md, §6.5 | `k2_farkas.log`, `k2_farkas2.log` |
+| `k2_bessel.py` | the Bessel inequality and the convolution identities for the same 14 cases | theorem_u.md, §6.5 | `k2_bessel.log` |
+| `control_coherent.py` | control: a coherent group 4-net of order 12 (Z_3 × Z_2²); dimensions, (F1), (F2), (R), supports, T, and constancy of the components on T | theorem_u.md, §6.5 | `control_coherent.log` |
 
 Results:
 
@@ -36,5 +44,7 @@ Results:
 - `net12_main.log`, `net12_sat.log`: contradiction in all cases for n = 12; the order-9 control finds 4-nets in 12 of 16 cases. `prodnet.log`: four special 3-subnets, dim N = 6, coherent type.
 - `scanB.log`, `scan_ctrl.log`: no solvable quadruple for p = 7, 11, 13, 17, 19, 23, with or without the Lemma B prefilter; all certificates exact. Controls: 27 (p = 3), 125 (p = 5), 0 (p = 7). `bonly.log`: no multiset passes Lemma B for 23 ≤ p ≤ 223 (minimum 6.713 > 5.333).
 - `ctrl25.log`: for κ_1 ≠ κ_2 assignments are found and verified to be 4-nets (`net ok`); κ_1 = κ_2 gives a contradiction.
+
+- Theorem U (theorem_u.md): `supp_enum_*.log`: 8, 192, 1142 solutions, 1, 3, 8 torus orbits (p = 3, 5, 7), as the author's `supp4.py`. `lin_check.log`: every linear pattern has T = one line, onto every S_i. `proj_count.log`: 27 quadruples remain for (3, 4), all (2, 1, 1); 0 multisets for p = 3 and p = 5. `k23_check.log`: 0 of 378 flat h are permutations mod 7; Cauchy–Davenport: 0 of 49392 configurations; k = 2: 196 candidates = 49 crosses + 3 × 49 parallel pairs, of which 49 are flat. `k2_lp.log`: all 14 cases infeasible (LP) and `INFEASIBLE` (CP-SAT). `k2_farkas.log` + `k2_farkas2.log`: an exact certificate for every case (in `k2_farkas.log` the rounded certificate fails for `cross 0` and `pair 5`; `k2_farkas2.log` gives those two). `control_coherent.log`: span of the t_j is 2 (coherent), (F1), (F2), (R) hold, and on T all components are constant.
 
 `chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.

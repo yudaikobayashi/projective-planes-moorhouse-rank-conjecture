@@ -1,0 +1,4 @@
+status OPTIMAL raw solutions 8
+torus orbits 1 sizes [8]
+orbit size 8 |S_i| [4, 4, 4, 4] lines [True, True, True, True] |T cap {d_l=0}| [1, 1, 1, 1]
+orbits under torus x S4: 1

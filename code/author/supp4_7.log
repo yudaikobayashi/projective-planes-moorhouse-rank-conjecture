@@ -1,0 +1,12 @@
+p 7 status OPTIMAL solutions 8
+((8, 8, 8, 8), 4) 5
+((14, 14, 14, 14), 8) 2
+((18, 18, 18, 18), 0) 1
+ok True sizes [8, 8, 8, 8] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [14, 14, 14, 14] k on coord lines [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]] line [False, False, False, False]
+ok True sizes [8, 8, 8, 8] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [18, 18, 18, 18] k on coord lines [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]] line [False, False, False, False]
+ok True sizes [8, 8, 8, 8] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [14, 14, 14, 14] k on coord lines [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]] line [False, False, False, False]
+ok True sizes [8, 8, 8, 8] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]
+ok True sizes [8, 8, 8, 8] k on coord lines [[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]] line [True, True, True, True]

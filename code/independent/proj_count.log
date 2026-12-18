@@ -1,0 +1,3 @@
+p=3 m=4 feasible ordered tuples: 27 {((2, 1, 1), (2, 1, 1), (2, 1, 1), (2, 1, 1)): 27}
+p=3: multisets of 4 points with every projection of allowed type: 0
+p=5: multisets of 4 points with every projection of allowed type: 0
