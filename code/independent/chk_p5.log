@@ -1,0 +1,16 @@
+random 0 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 1 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 2 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 3 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 4 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 5 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 6 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 7 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 8 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+random 9 (5, [True, False, True, True], [True, True, True], None) pi-affine False
+pi-affine 0 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')
+pi-affine 1 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')
+pi-affine 2 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')
+pi-affine 3 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')
+pi-affine 4 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')
+pi-affine 5 ortho True (6, [True, True, True, True], [True, True, True, True], 'coherent')

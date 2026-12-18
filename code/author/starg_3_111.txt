@@ -1,0 +1,16 @@
+1 1 1 1 | contradiction | 0.0s
+1 1 1 2 | FOUND | 0.1s
+1 1 2 1 | FOUND | 0.1s
+1 1 2 2 | contradiction | 0.0s
+1 2 1 1 | FOUND | 0.1s
+1 2 1 2 | FOUND | 0.1s
+1 2 2 1 | FOUND | 0.1s
+1 2 2 2 | FOUND | 0.1s
+2 1 1 1 | FOUND | 0.0s
+2 1 1 2 | FOUND | 0.1s
+2 1 2 1 | FOUND | 0.1s
+2 1 2 2 | FOUND | 0.1s
+2 2 1 1 | contradiction | 0.0s
+2 2 1 2 | FOUND | 0.0s
+2 2 2 1 | FOUND | 0.1s
+2 2 2 2 | contradiction | 0.0s

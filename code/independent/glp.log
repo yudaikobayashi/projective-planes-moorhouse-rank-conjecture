@@ -1,0 +1,22 @@
+p m 5 4 number of g 65
+after convolution filter 3625
+feasible quadruples 125
+shape (g - min, sorted values per class) ((0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1)) count 125
+quadruples of form J -/+ x^u: 125 of 125
+p m 5 2 number of g 10
+after convolution filter 250
+feasible quadruples 0
+quadruples of form J -/+ x^u: 0 of 0
+p m 5 3 number of g 30
+after convolution filter 1750
+feasible quadruples 0
+quadruples of form J -/+ x^u: 0 of 0
+p m 3 4 number of g 12
+after convolution filter 216
+feasible quadruples 27
+shape (g - min, sorted values per class) ((0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)) count 27
+quadruples of form J -/+ x^u: 27 of 27
+p m 7 3 number of g 77
+after convolution filter 9261
+feasible quadruples 0
+quadruples of form J -/+ x^u: 0 of 0

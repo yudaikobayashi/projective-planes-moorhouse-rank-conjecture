@@ -1,0 +1,4 @@
+3 I dirs [4, 4, 4, 4] free [1, 1, 1, 1] combos 1 solutions 0 sizes []
+3 II dirs [4, 4, 4, 4] free [2, 2, 2, 1] combos 27 solutions 2 sizes [(1, 1, 1, 1)]
+5 I dirs [6, 6, 6, 6] free [3, 3, 3, 3] combos 2401 solutions 6 sizes [(1, 1, 1, 1)]
+5 II dirs [6, 6, 6, 6] free [4, 4, 4, 3] combos 23625 solutions 12 sizes [(1, 1, 1, 1)]

@@ -1,0 +1,12 @@
+p m 5 3 #g 30 #quads 1750
+LP infeasible 1750 feasible 0 infeasible without exact certificate 0
+feasible shapes {}
+sum of u over feasible (J +- x^u forms): set()
+p m 7 3 #g 77 #quads 9261
+LP infeasible 9261 feasible 0 infeasible without exact certificate 0
+feasible shapes {}
+sum of u over feasible (J +- x^u forms): set()
+p m 5 4 #g 65 #quads 3625
+LP infeasible 3500 feasible 125 infeasible without exact certificate 0
+feasible shapes {((0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1)): 125}
+sum of u over feasible (J +- x^u forms): {0}

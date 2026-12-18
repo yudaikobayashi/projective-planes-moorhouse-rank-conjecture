@@ -1,0 +1,3 @@
+starg_5_01111.txt Counter({'contradiction': 256})
+starg_3_211.txt Counter({'contradiction': 16})
+starg_3_111.txt Counter({'FOUND': 12, 'contradiction': 4})

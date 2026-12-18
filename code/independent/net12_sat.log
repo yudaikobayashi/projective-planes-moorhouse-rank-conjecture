@@ -1,0 +1,17 @@
+(1, 1, 1, 1) n12 UNSAT | n9 UNSAT
+(1, 1, 1, 2) n12 UNSAT | n9 SAT
+(1, 1, 2, 1) n12 UNSAT | n9 SAT
+(1, 1, 2, 2) n12 UNSAT | n9 UNSAT
+(1, 2, 1, 1) n12 UNSAT | n9 SAT
+(1, 2, 1, 2) n12 UNSAT | n9 SAT
+(1, 2, 2, 1) n12 UNSAT | n9 SAT
+(1, 2, 2, 2) n12 UNSAT | n9 SAT
+(2, 1, 1, 1) n12 UNSAT | n9 SAT
+(2, 1, 1, 2) n12 UNSAT | n9 SAT
+(2, 1, 2, 1) n12 UNSAT | n9 SAT
+(2, 1, 2, 2) n12 UNSAT | n9 SAT
+(2, 2, 1, 1) n12 UNSAT | n9 UNSAT
+(2, 2, 1, 2) n12 UNSAT | n9 SAT
+(2, 2, 2, 1) n12 UNSAT | n9 SAT
+(2, 2, 2, 2) n12 UNSAT | n9 UNSAT
+{('n12', False): 16, ('n9', False, False): 4, ('n9', True, True): 12}

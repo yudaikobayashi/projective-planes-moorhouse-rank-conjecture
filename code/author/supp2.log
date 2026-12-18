@@ -1,0 +1,3 @@
+p 3 patterns 2 all singletons: True
+p 5 patterns 12 all singletons: True
+p 7 patterns 30 all singletons: True

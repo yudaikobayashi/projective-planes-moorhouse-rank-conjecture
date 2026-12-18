@@ -1,0 +1,9 @@
+3-net (0,1,2) dim 3
+3-net (0,1,3) dim 3
+3-net (0,1,4) dim 3
+coherent 2 3 True
+coherent 2 4 True
+coherent 3 4 True
+dim W_0({2,3,4}) = 3  a^2 in W: True
+dim W_0({2,3}) = 2  a^2 in W: False
+5-net dim N = 10  C(5,2)=10

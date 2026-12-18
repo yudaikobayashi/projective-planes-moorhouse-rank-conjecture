@@ -1,0 +1,74 @@
+# Moorhouse's rank conjecture implies that there is no projective plane of order 4p
+
+**Theorem A.** Let p be an odd prime. If Moorhouse's p-rank conjecture for nets holds for p and order 4p, in the form stated below, then there is no projective plane of order 4p (12, 20, 28, 44, 52, 68, 76, 92, …).
+
+**Theorem B.** Let m ≥ 2 and let p be a prime with p > 7^{m−1}, or p > 6^{m−1} if m ≤ 6. If the conjecture holds for p and order pm, in the same form, then there is no projective plane of order pm.
+
+> **Status.** **Not peer reviewed.** All confidence figures are our own estimates after independent re-derivation and re-computation. Confidence in Theorem A: **88%**. For the orders computed in detail it is **n = 12: 88%, n = 20: 90%, n = 28: 90%**. Confidence in Theorem B: **88%**. Every finite step was done by computer with at least two independent implementations that agree; everything else is by hand.
+> Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
+
+Moorhouse's own consequence of his conjecture covers planes of squarefree order and of order n ≡ 2 (mod 4). No order 4p is of either kind. Theorem B gives orders outside that consequence exactly when m is not squarefree and m ≢ 2 (mod 4) (m = 4, 8, 9, 12, 16, …). As far as we know these results are not covered by that consequence. We have not read every paper on the subject, so we do not claim that they are new.
+
+## The hypothesis
+
+Moorhouse's conjecture (1991), as stated in his slides *p-Ranks of Nets*:
+
+> If p ∥ n then rank_p N_k − rank_p N_{k−1} ≥ n − k + 1.
+
+Here N_k is a k-net of order n, N_{k−1} is a (k−1)-subnet, and rank_p is the F_p-rank of the point–line incidence matrix. The prime-order version (Moorhouse 2010, Conjecture 1.3) says explicitly that N_{k−1} is *any* (k−1)-subnet. The slides do not say so for the p ∥ n version, and we have not been able to read the 1991 paper. So we state exactly what we assume:
+
+> **Hypothesis M(n, p).** For every affine plane of order n, every set K of its parallel classes with 2 ≤ |K| ≤ n, and every i ∈ K:
+> rank_p(K) − rank_p(K ∖ {i}) ≥ n − |K| + 1.
+
+This is the conjecture for p and n, used only for nets inside an affine plane of order n, with any (k−1)-subnet, and only for k ≤ n.
+
+## How the proof goes
+
+Let Π be a projective plane of order n = pm, with p an odd prime, p ∥ n and m ≥ 2. Let 𝒜 be the affine plane obtained by removing a line. Each set of parallel classes of 𝒜 forms a net. N_K is the space of F_p-relations of the net K: functions on its lines whose sum over the lines through each point is 0. So rank_p(K) = n|K| − dim N_K.
+
+1. **Codes and duality** ([`notes/codes.md`](notes/codes.md)). Since p ∥ n, H = C^⊥ ⊂ C and dim H = n(n + 1)/2. From this we get a duality, dim N_{K^c} − dim N_K = n(n + 1 − 2k)/2 (Theorem 1.3). So dim N_K = C(n, 2) when K has n classes, with no assumption. The hypothesis bounds each increment by k − 1, and these bounds add up to exactly C(n, 2). So every increment equals its bound, and **dim N_K = C(|K|, 2) for all |K| ≤ n** (Proposition 1.5).
+2. **Special 3-nets and types of 4-nets** ([`notes/nets.md`](notes/nets.md)). Every 3-subnet then has a nonconstant relation (its loop maps onto Z_p), and every 4-subnet has dim N = 6. The four 3-net relations of a 4-subnet either span a plane (*coherent type*) or a 3-space (*types I and II*). By Lemma 2.3, two fixed classes have at most min(p, m) − 1 further classes that are pairwise coherent. The proof restricts the net to a "box" that is a net of order m.
+3. **Lemma X: every 4-subnet is of coherent type.**
+   - [`notes/lemma_x.md`](notes/lemma_x.md): Moorhouse's lemma on exponential sums of 4-net relations (2010, Lemma 3.5) holds for every order. In types I and II it forces a rigid structure (*) (Proposition 3.2, by hand). For n = 12, 20 and 28, a linear program and an explicit search rule out (*).
+   - [`notes/order_4p.md`](notes/order_4p.md): a Bessel-inequality bound, Lemma B (|ĝ_i(ζ^t)|² ≤ m²/3), and a pigeonhole argument, Theorem G', exclude (*) for every p > 7^{m−1}. For m = 4 this leaves p ≤ 211. Of these, p ≥ 23 fail Lemma B outright, and p = 11, 13, 17, 19 are settled by a scan with exact LP certificates.
+4. **Assembly** ([`notes/assembly.md`](notes/assembly.md)). Fix two classes. By Lemma X all n − 1 other classes are pairwise coherent, but Lemma 2.3 allows at most min(p, m) − 1 of them. This is a contradiction.
+
+The chain needs only p ∥ n and m ≥ 2. It does not need p ≥ 5.
+
+## Confidence
+
+| part | method | confidence |
+|---|---|---|
+| codes, duality, hypothesis ⇒ dim N_K = C(k, 2) | by hand; duality also checked on PG(2, q), q ≤ 9, and on the Hall plane of order 9 and its dual | 97–99% |
+| special 3-nets, types, coherent classes | by hand | 97% |
+| Moorhouse's Lemma 3.5 for any order; structure (*) | by hand; support patterns enumerated by three programs (two independent) | 95–99% |
+| n = 12, 20, 28: shapes of the multiplicities (LP), coordinates and search | computer, at least two independent implementations; exact Farkas certificates for 12 and 28; CP-SAT, CaDiCaL and a separate DFS; controls of orders 25 and 9 find genuine 4-nets | 95–99% |
+| Lemma B, Theorem G' | by hand | 95% |
+| m = 4, 11 ≤ p ≤ 211 | computer, two implementations; exact certificates | 95% |
+| **Theorem A** (all 4p) | | **88%** (n = 12: 88%, 20: 90%, 28: 90%) |
+| **Theorem B** | | **88%** |
+
+The main uncertainty, the same in all cases, is the exact wording of the 1991 conjecture. We handle it by stating Hypothesis M explicitly. Details are in [`notes/assembly.md`](notes/assembly.md), §4.2.
+
+## Contents
+
+- [`notes/codes.md`](notes/codes.md): the code of the plane (Prop. 1.1), relation spaces of nets (Lemma 1.2), the duality (Theorem 1.3), the hypothesis and (E) (Prop. 1.5).
+- [`notes/nets.md`](notes/nets.md): relations of 3-nets (Lemma 2.1), orthogonality inside a plane (Lemma 2.2, not needed for the main theorems), coherent classes (Lemma 2.3), types of 4-nets (Prop. 2.5), models.
+- [`notes/lemma_x.md`](notes/lemma_x.md): Moorhouse's Lemma 3.5 for any order (Lemma 3.1), structure (*) (Prop. 3.2), the computations for n = 12, 20, 28 (Props. 3.3–3.6), Lemma X for these orders (Theorem 3.7).
+- [`notes/order_4p.md`](notes/order_4p.md): homometry (Lemma 5.1), Lemma B (5.2), Theorem G' (5.3), Lemma X for all 4p (Theorem 5.4), Theorems A and B.
+- [`notes/assembly.md`](notes/assembly.md): the chain (Theorem 4.1), Theorems A and B, a table of methods and confidence, other orders, numbering.
+- [`code/author/`](code/author/): the author's programs and logs.
+- [`code/independent/`](code/independent/): the independent re-implementations and checks.
+
+## Literature: what we read
+
+- **G. E. Moorhouse**, *p-Ranks of Nets* (slides), [ericmoorhouse.org/slides/quasigp.pdf](https://ericmoorhouse.org/slides/quasigp.pdf). **Read.** We take from it the statement of the conjecture, its consequence for squarefree n and n ≡ 2 (mod 4), and the cases where it is known.
+- **G. E. Moorhouse**, *Codes of nets and projective planes*, Contemp. Math. 523 (2010), [ericmoorhouse.org/pub/4nets.pdf](https://ericmoorhouse.org/pub/4nets.pdf). **Read.** It treats only nets of prime order. We use its Lemma 3.5, after checking that the proof works for any order, and quote its Conjecture 1.3 for the word "any".
+- **G. E. Moorhouse**, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991) 7–29. **Not read.** It is the source of the conjecture; we know it only through the slides.
+- **E. F. Assmus Jr., J. D. Key**, *Designs and their Codes*, Cambridge Univ. Press, 1992, Ch. 6. **Not read.** The facts we need (Prop. 1.1) are proved in [`notes/codes.md`](notes/codes.md) without it.
+
+No PDF of these works is included in this repository.
+
+## License
+
+Text: CC BY 4.0. Code: MIT. See [`LICENSE`](LICENSE) and [`code/LICENSE`](code/LICENSE).

@@ -1,0 +1,4 @@
+5 [0, 1, 2, 3, 4] RCrcO 1 2 1 1 OPTIMAL 0.3s
+net check True
+5 [1, 2, 3, 4] RC 1 2 1 1 OPTIMAL 0.1s
+5 [1, 2, 3, 4] RCrcO 1 2 1 1 INFEASIBLE 0.0s

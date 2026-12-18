@@ -1,0 +1,7 @@
+p 3 m 4 g count 12 quadruples passing convolution test (g1[0]>0): 153
+feasible ((1, 1, 2), (1, 1, 2), (1, 1, 2), (2, 1, 1))
+feasible ((1, 1, 2), (1, 1, 2), (1, 2, 1), (1, 2, 1))
+feasible ((1, 1, 2), (1, 2, 1), (2, 1, 1), (2, 1, 1))
+feasible ((1, 2, 1), (1, 2, 1), (1, 2, 1), (2, 1, 1))
+feasible ((2, 1, 1), (2, 1, 1), (2, 1, 1), (2, 1, 1))
+classes (up to permutation of the four) 20 feasible 5

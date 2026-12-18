@@ -1,0 +1,6 @@
+3 I free dirs [1, 1, 1, 1] combos 1 solutions 0 size patterns []
+3 II free dirs [2, 2, 2, 1] combos 27 solutions 2 size patterns [(1, 1, 1, 1)]
+5 I free dirs [3, 3, 3, 3] combos 2401 solutions 6 size patterns [(1, 1, 1, 1)]
+5 II free dirs [4, 4, 4, 3] combos 23625 solutions 12 size patterns [(1, 1, 1, 1)]
+7 I free dirs [5, 5, 5, 5] combos 923521 solutions 20 size patterns [(1, 1, 1, 1)]
+7 II free dirs [6, 6, 6, 5] combos 7751457 solutions 30 size patterns [(1, 1, 1, 1)]

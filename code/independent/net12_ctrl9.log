@@ -1,0 +1,17 @@
+order 9 g=J (1, 1, 1, 1) INFEASIBLE 0.006 
+order 9 g=J (1, 1, 1, 2) OPTIMAL 0.08 net ok
+order 9 g=J (1, 1, 2, 1) OPTIMAL 0.033 net ok
+order 9 g=J (1, 1, 2, 2) INFEASIBLE 0.004 
+order 9 g=J (1, 2, 1, 1) OPTIMAL 0.02 net ok
+order 9 g=J (1, 2, 1, 2) OPTIMAL 0.032 net ok
+order 9 g=J (1, 2, 2, 1) OPTIMAL 0.043 net ok
+order 9 g=J (1, 2, 2, 2) OPTIMAL 0.024 net ok
+order 9 g=J (2, 1, 1, 1) OPTIMAL 0.064 net ok
+order 9 g=J (2, 1, 1, 2) OPTIMAL 0.039 net ok
+order 9 g=J (2, 1, 2, 1) OPTIMAL 0.053 net ok
+order 9 g=J (2, 1, 2, 2) OPTIMAL 0.033 net ok
+order 9 g=J (2, 2, 1, 1) INFEASIBLE 0.004 
+order 9 g=J (2, 2, 1, 2) OPTIMAL 0.036 net ok
+order 9 g=J (2, 2, 2, 1) OPTIMAL 0.057 net ok
+order 9 g=J (2, 2, 2, 2) INFEASIBLE 0.004 
+summary {('INFEASIBLE', False): 4, ('OPTIMAL', True): 12}

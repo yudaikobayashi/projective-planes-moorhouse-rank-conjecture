@@ -1,0 +1,6 @@
+B {'p': 7, 'nms': 203, 'nB': 35, 'reps': 2, 'quads': 196, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}
+B {'p': 11, 'nms': 990, 'nB': 110, 'reps': 1, 'quads': 363, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}
+B {'p': 13, 'nms': 1807, 'nB': 52, 'reps': 1, 'quads': 1521, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}
+B {'p': 17, 'nms': 4828, 'nB': 0, 'reps': 0, 'quads': 0, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}
+B {'p': 19, 'nms': 7296, 'nB': 114, 'reps': 1, 'quads': 1083, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}
+B {'p': 23, 'nms': 14927, 'nB': 0, 'reps': 0, 'quads': 0, 'feas': 0, 'uncert': 0, 'feas_list': [], 'uncert_list': []}

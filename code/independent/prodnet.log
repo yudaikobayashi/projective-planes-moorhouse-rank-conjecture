@@ -1,0 +1,6 @@
+3-subnet (0, 1, 2) dim N = 3
+3-subnet (0, 1, 3) dim N = 3
+3-subnet (0, 2, 3) dim N = 3
+3-subnet (1, 2, 3) dim N = 3
+4-net dim N = 6
+dim span(t_1..t_4) mod constants = 2 (2 means coherent type)

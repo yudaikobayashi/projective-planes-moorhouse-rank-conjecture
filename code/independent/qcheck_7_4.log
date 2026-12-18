@@ -1,0 +1,4 @@
+p m 7 4 #g 203 #quads 23667
+LP infeasible 23667 feasible 0 infeasible without exact certificate 2
+feasible shapes {}
+sum of u over feasible (J +- x^u forms): set()

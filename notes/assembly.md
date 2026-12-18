@@ -1,0 +1,87 @@
+# 4. Assembly of the proof
+
+## 4.1 The theorems
+
+**Hypothesis M(n, p)** ([`codes.md`](codes.md), §1.4). For every affine plane of order n, every set K of parallel classes with 2 ≤ |K| ≤ n and every i ∈ K,
+rank_p(K) − rank_p(K ∖ {i}) ≥ n − |K| + 1,
+where rank_p is the F_p-rank of the point–line incidence matrix of the net formed by the classes in K.
+
+This is Moorhouse's conjecture for p ∥ n, restricted to nets inside an affine plane of order n, with N_{k−1} any (k−1)-subnet and k ≤ n.
+
+**Theorem 4.1 (the chain).** Let n = pm with p an odd prime, p ∥ n and m ≥ 2. Suppose Lemma X holds for (p, m), that is: every 4-net of order n whose four 3-subnets are special over F_p and which has dim N = 6 is of coherent type. If Hypothesis M(n, p) holds, then there is no projective plane of order n.
+
+*Proof.* Suppose Π is a projective plane of order n. Remove a line and let 𝒜 be the affine plane, with n + 1 parallel classes.
+
+1. By Proposition 1.5 ([`codes.md`](codes.md)), (E) holds: dim N_K = C(|K|, 2) for all K with 1 ≤ |K| ≤ n. This uses the duality Theorem 1.3 for |K| = n, which needs the whole plane and p ∥ n.
+2. In particular every 3-subnet of 𝒜 is special, and every 4-subnet has dim N = 6 ([`nets.md`](nets.md), §2.1, §2.4).
+3. Fix two classes 1, 2 and a third class j_0. For every other class j, the 4-subnet {1, 2, j_0, j} is of coherent type by Lemma X. By Proposition 2.5(b), the classes j_0 and j are then coherent with respect to 1, 2.
+4. Coherence is an equivalence relation, so all n − 1 classes other than 1, 2 are pairwise coherent with respect to 1, 2. Lemma 2.3 ([`nets.md`](nets.md)) gives n − 1 ≤ min(p, m) − 1. This is false, because n − 1 = pm − 1 ≥ 2p − 1 > p − 1. ∎
+
+Step 4 would already work with min(p, m) + 1 classes besides 1 and 2. The whole plane is needed only to obtain (E) for 3 and 4 classes.
+
+The chain uses only p ∥ n and m ≥ 2. It does not need p ≥ 5: the remark on isotropy after Lemma 2.2 and the generalized Hadamard model in §2.5 do need p ≥ 5, but they are not part of the chain.
+
+**Theorem A.** Let p be an odd prime. If Hypothesis M(4p, p) holds, then there is no projective plane of order 4p (12, 20, 28, 44, 52, 68, 76, 92, …).
+
+*Proof.* Lemma X holds for (p, 4): for p = 3, 5, 7 by Theorem 3.7 ([`lemma_x.md`](lemma_x.md)), and for all odd p by Theorem 5.4 ([`order_4p.md`](order_4p.md)). Apply Theorem 4.1. ∎
+
+**Theorem B.** Let m ≥ 2 and let p be a prime with p > 7^{m−1}, or p > 6^{m−1} if m ≤ 6. If Hypothesis M(pm, p) holds, then there is no projective plane of order pm.
+
+*Proof.* Here p > m, so p ∥ pm and p is odd. Lemma X holds by Theorem 5.3. Apply Theorem 4.1. ∎
+
+Theorem B goes beyond Moorhouse's own consequence exactly when m is not squarefree and m ≢ 2 (mod 4) ([`order_4p.md`](order_4p.md), §5.4).
+
+## 4.2 What is proved how
+
+| step | statement | method | confidence |
+|---|---|---|---|
+| Prop. 1.1 | dim C, H = C^⊥, H ⊂ H^⊥ | by hand (Smith normal form) | 99% |
+| Lemma 1.2, Thm. 1.3 | class sums vanish; duality δ(K) = δ(K^c) | by hand; checked on PG(2, q), q ≤ 9, and on the Hall plane of order 9 and its dual | 98% |
+| Prop. 1.5 | M(n, p) ⇒ (E) | by hand | 97% (given the wording of M) |
+| Lemma 2.1, Prop. 2.5 | balanced components; types coherent / I / II_v | by hand | 97% |
+| Lemma 2.3 | pairwise coherent classes ≤ min(p, m) − 1 | by hand; the bound is attained for n = 20 and n = 12 | 97% |
+| Lemma 3.1 | Moorhouse's Lemma 3.5 for any order | by hand, compared with the paper | 99% |
+| Prop. 3.2 | types I, II ⇒ structure (*); no type I for p = 3 | by hand; support patterns enumerated by three programs (two independent) for p = 3, 5, 7 | 95% |
+| Prop. 3.3 | shapes of g: J − x^u (n = 20), J + x^u (n = 12), none (n = 28) | computer: LP and integer versions, two independent implementations; exact Farkas certificates for n = 12 and 28 | 97–99% |
+| Props. 3.4–3.6 | coordinates; contradiction in every case (256 for n = 20, 16 for n = 12) | coordinates by hand; search by several encodings (two independent per order), CP-SAT, CaDiCaL and a DFS without SAT solver; controls of order 25 and 9 find genuine 4-nets | 95–97% |
+| Lemma 5.1, 5.2, Thm. 5.3 | homometry, Lemma B, Theorem G' | by hand | 95% |
+| Thm. 5.4 | Lemma X for m = 4, all odd p | 11 ≤ p ≤ 19: two scans (independent one without normalisation of g_2..g_4, exact Farkas certificates); 23 ≤ p ≤ 211: Lemma B alone; p ≥ 223: Theorem G' | 95% |
+| Theorem 4.1 | assembly | by hand | 97% |
+
+**Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
+
+**Known results.** Whether planes of order 12, 20, 28, 44, … exist is open. Theorem A is conditional on the hypothesis, so it does not conflict with any known result. The hypothesis is consistent with the examples we computed: the product net of order 12 and group nets of order 20 (§2.5, §3.6).
+
+## 4.3 Other orders
+
+The method applies to n = pm with p an odd prime, p ∥ n and m ≥ 2. Lemma X is then a finite computation: the LP of §3.3, followed by a search as in §3.4–3.6 if shapes of g remain. For fixed m, Theorem 5.3 settles all p > 7^{m−1}.
+
+- m = 4: done for all odd p (Theorem A).
+- Squarefree orders (15, 21, 35, …): the LP also leaves no shape for (5, 3), (7, 3), (7, 5). The author did all three; the independent check, with certificates, covers (5, 3) and (7, 3). Moorhouse's own consequence already covers these orders, so they are only a side remark (logs `qlp_*.log`, [`qcheck_small.log`](../code/independent/qcheck_small.log)).
+- Not done: the orders not covered by Moorhouse's consequence with m ≠ 4, for example 24 (p = 3, m = 8), 40 (5, 8), 45 (5, 9), 48 (3, 16), and m = 8, 9 with p ≤ 7^{m−1}. When m ≥ p the shapes of g multiply. The author's search for n = 24 did not finish.
+
+A guess suggested by the LP data (p = 3, 5, 7 and several m): q exists only when g_i ≡ ±x^{u_i} modulo J, i.e. only when m ≡ ±1 (mod p). This is unproved.
+
+## 4.4 Numbering
+
+The working notes behind this repository used other labels ("theory3", "theory4" are the derivations; reviews A–E are the independent re-checks). Correspondence:
+
+| here | working notes |
+|---|---|
+| Prop. 1.1 | theory3 §1 and review A (Smith normal form proof) |
+| Lemma 1.2 | review A, "hole 1" (ε_K = 0 for K ≠ I); the working notes' "k ≢ 1 (mod 5)" is not needed |
+| Theorem 1.3, Cor. 1.4 | theory3 §4.2 (duality) |
+| Prop. 1.5 | theory3 §4.3 (the increment was written there as ≤ \|K\|; corrected to k − 1) |
+| Lemma 2.1 | theory3 §6.1 (each value m times), review of theory4 §3 |
+| Lemma 2.2 | theory3 §6.1 |
+| Lemma 2.3, Remark 2.4 | theory3 §6.2 (Lemma 6.2) |
+| Prop. 2.5 | theory3 §6.3 and review B, hole 1 |
+| §2.5 | theory3 §6.4 |
+| Lemma 3.1 | theory4 §1 (Moorhouse 2010, Lemma 3.5) |
+| Prop. 3.2 | theory4 §2 (structure (*)), with review C's completion of "A_4 is one point" and review D's proof that type I does not occur for p = 3 |
+| Prop. 3.3 | theory4 §4.1 and §5 |
+| Props. 3.4–3.6 | theory4 §4.2–4.3 and §5 |
+| Theorem 3.7 | theory4 §4.4 and §5 (Lemma X) |
+| Lemma 5.1, 5.2, Thm. 5.3 | theory4 §5b–5c (homometry, Lemma B, Theorem G'), with review E's two completions (ρ² ≥ 1 branch; ĝ_i(ζ^t) ≠ 0 when p ∤ m) |
+| Thm. 5.4 | theory4 §5c (order 4p) |
+| Theorem 4.1, A, B | theory4 §4.4, §5, §5c |

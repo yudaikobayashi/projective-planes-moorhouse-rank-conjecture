@@ -1,0 +1,4 @@
+p m 3 4 #g 12 #quads 20736
+LP infeasible 20709 feasible 27 infeasible without exact certificate 0
+feasible shapes {((0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)): 27}
+sum of u over feasible (J +- x^u forms): {0}

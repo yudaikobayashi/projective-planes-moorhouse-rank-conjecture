@@ -1,0 +1,40 @@
+# Independent re-implementations
+
+These programs were written for the re-check, without reading the author's programs. They start from the definitions (nets, relation spaces, incidence matrices). Python 3, `numpy`, `scipy`, `ortools`; `net12_sat.py` also needs `python-sat`. Run every command from this folder.
+
+| program | what it checks | note | log |
+|---|---|---|---|
+| `duality_check.py` | from incidence matrices of PG(2, q), q = 2, 3, 4, 5, 7, 8, 9, the Hall plane of order 9 and its dual: d(K), d'(K), dim N_K; the general duality d'(K^c) − d(K) = (n+1−k)n − dim H; N_K = d'(K) for k ≤ n; for p ∥ n the formula of Theorem 1.3 | codes.md, Lemma 1.2, Thm. 1.3 | `duality_check.log` |
+| `chk_ag.py` | W_i(J^c) = W_i(J)^⊥ and dim W_i(J) = \|J\| in AG(2, 5), AG(2, 7) | nets.md, Lemma 2.2 | `chk_ag.log` |
+| `chk.py p seed N1 N2` | group nets (x, y, x+y, x+θ(y)) over Z_p × Z_2²: dimensions, special 3-subnets, balancedness, type | nets.md, §2.5 | `chk_p5.log` |
+| `chk2.py` | Z_5 × F_4: three pairwise coherent classes (the bound of Lemma 2.3 is attained), a² ∈ W_0(J), dim N of the 5-net = 10 | nets.md, Lemma 2.3, Remark 2.4 | `chk2.log` |
+| `supp_check.py` | rule (R): all support patterns for types I and II, p = 3, 5, 7, built from the quotient maps F_p³ → F_p³/⟨t_i⟩ | lemma_x.md, Prop. 3.2 | `supp_check.log` |
+| `glp.py p m` | the LP of §3.3 without any normalisation (all quadruples passing the convolution filter) | lemma_x.md, Prop. 3.3 | `glp.log` |
+| `gint.py` | the 3625 quadruples of `glp.py 5 4` again with integer q (CP-SAT) | lemma_x.md, Prop. 3.3 | `gint.log` |
+| `net_sat.py main` | n = 20: the four line labels of §3.4, "every pair of labels at most once" for all six pairs, all 256 parameter tuples (CP-SAT) | lemma_x.md, Prop. 3.5 | `main.log` |
+| `net_sat.py ctrl25` | control: order 25 (ψ in all of F_5); found assignments are verified to be 4-nets | lemma_x.md, §3.5 | `ctrl25.log` |
+| `net_sat.py ctrldrop` | control: order 20 with one pair condition (or two) removed | lemma_x.md, §3.5 | `ctrldrop.log` |
+| `drop2.py` | control: more conditions removed, also the condition ψ_4 ≠ 0 | lemma_x.md, §3.5 | `drop2.log` |
+| `supp3.py` | rule (R) again, written differently (directions as classes w ∼ cw + st_i), p = 3, 5; also checks that w* is unique | lemma_x.md, Prop. 3.2 | `supp3.log` |
+| `qcheck.py p m [nofilter]` | the LP of §3.3 with an exact rational Farkas certificate for every infeasible quadruple; `3 4 nofilter` (all 20736 quadruples), `7 4`, and `5 3`, `7 3`, `5 4` | lemma_x.md, Prop. 3.3 | `qcheck_3_4_nf.log`, `qcheck_7_4.log`, `qcheck_small.log`, `qcheck_*.json` |
+| `qfix.py 7 4` | the 2 quadruples of `qcheck.py 7 4` whose rounded certificate failed: integer CP-SAT and a certificate with larger denominators | lemma_x.md, Prop. 3.3 | `qfix_7_4.log` |
+| `net12.py main` | n = 12: labels (a, c, e), 144 points, every pair of labels at most once, all 16 parameter tuples (and u_4 = 1, 2: 48 in all), CP-SAT | lemma_x.md, Prop. 3.6 | `net12_main.log` |
+| `net12.py ctrl9`, `net12.py ctrldrop` | controls: order 9 with g = J (found assignments verified as 4-nets); order 12 with pair conditions removed | lemma_x.md, §3.6 | `net12_ctrl9.log`, `net12_ctrldrop.log` |
+| `net12_sat.py` | the n = 12 model and the order-9 control with hand-written clauses, CaDiCaL (needs `python-sat`) | lemma_x.md, Prop. 3.6 | `net12_sat.log` |
+| `prodnet.py` | the product of 4 classes of AG(2, 4) and 4 classes of AG(2, 3) (order 12): dimensions over F_3 and the type | lemma_x.md, §3.6 | `prodnet.log` |
+| `scan4p.py B\|noB\|full p…` | m = 4 (order 4p): g_1 up to AGL(1, p), g_2..g_4 over the whole homometric class, convolution identities, LP with exact Farkas certificates; with (B) or without (noB) the Lemma B prefilter; `full` = no normalisation at all (controls p = 3, 5, 7) | order_4p.md, §5.3 | `scanB.log`, `scan_ctrl.log` |
+| `bonly.py p_from p_to` | for each prime, the minimum over multisets {0, 1, a, b} of max_{t≠0} \|ĝ(ζ^t)\|², compared with 16/3 (Lemma B) | order_4p.md, §5.3 | `bonly.log` |
+| `dfs_check.py`, `dfs_all.py` | the same model as `net_sat.py` with a hand-written DFS with forward checking (no SAT solver); all 256 tuples, and the order-25 control | lemma_x.md, Prop. 3.5 | `dfs_check.log`, `dfs_all.log` |
+
+Results:
+
+- `duality_check.log`: failures 0 for all planes.
+- `supp_check.log`: every pattern has one direction per class; type I: 0, 6, 20 patterns, type II: 2, 12, 30 (p = 3, 5, 7).
+- `glp.log`, `gint.log`: for (5, 4), 125 of 3625 quadruples remain, all g_i = J − x^{u_i} with Σ u_i ≡ 0; LP and integer versions agree.
+- `main.log`: contradiction in all 256 cases. `dfs_all.log`: contradiction in all 256 cases (`(κ_1 = κ_2, found?)` counts).
+- `qcheck_3_4_nf.log`: 27 quadruples remain, all J + x^u with Σu ≡ 0; 0 infeasible quadruples without exact certificate. `qcheck_7_4.log` + `qfix_7_4.log`: no quadruple remains; all 23667 have exact certificates.
+- `net12_main.log`, `net12_sat.log`: contradiction in all cases for n = 12; the order-9 control finds 4-nets in 12 of 16 cases. `prodnet.log`: four special 3-subnets, dim N = 6, coherent type.
+- `scanB.log`, `scan_ctrl.log`: no solvable quadruple for p = 7, 11, 13, 17, 19, 23, with or without the Lemma B prefilter; all certificates exact. Controls: 27 (p = 3), 125 (p = 5), 0 (p = 7). `bonly.log`: no multiset passes Lemma B for 23 ≤ p ≤ 223 (minimum 6.713 > 5.333).
+- `ctrl25.log`: for κ_1 ≠ κ_2 assignments are found and verified to be 4-nets (`net ok`); κ_1 = κ_2 gives a contradiction.
+
+`chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.

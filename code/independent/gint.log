@@ -1,0 +1,3 @@
+p m 5 4 number of g 65
+after convolution filter 3625
+Counter({(False, 'INFEASIBLE'): 3500, (True, 'OPTIMAL'): 125})
