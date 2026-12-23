@@ -1,6 +1,6 @@
 # 11. Homology groups of order n − 1 give non-special 3-nets
 
-**Proposition 11.1.** Let Π be a projective plane of order n, let p be a prime with p ∥ n, and let H be a group of homologies with centre C and axis a, |H| = n − 1, such that every homomorphism H → F_p^* is trivial (for example gcd(n − 1, p − 1) = 1). Let 𝒜 = Π ∖ a. Then for any three points y_1, y_2, y_3 of a, the 3-net of 𝒜 with these parallel classes is not special: its F_p-relation space is 2-dimensional (only the constant relations).
+**Proposition 11.1.** Let Π be a projective plane of order n > 2, let p be a prime with p ∥ n, and let H be a group of homologies with centre C and axis a, |H| = n − 1, such that every homomorphism H → F_p^* is trivial (for example gcd(n − 1, p − 1) = 1). Let 𝒜 = Π ∖ a. Then for any three points y_1, y_2, y_3 of a, the 3-net of 𝒜 with these parallel classes is not special: its F_p-relation space is 2-dimensional (only the constant relations).
 
 *Proof.* Let R be the relation space and T ⊂ R the constant relations (constant c_i on class i, c_1 + c_2 + c_3 = 0), dim T = 2. H fixes every point of a, so it acts on the 3-net and on R, and it fixes T pointwise. By Lemma 11.0 below dim R ≤ 3, so H acts on R/T by a homomorphism H → F_p^*, which is trivial. Since p ∤ n − 1 = |H|, R = T ⊕ R' with R' an H-submodule isomorphic to R/T, so H fixes every element of R.
 
@@ -14,10 +14,12 @@ The proof of 11.1 needs dim R ≤ 3: otherwise H could act on R/T through a non-
 
 **Check** ([`code/author/homology_3net_check.py`](../code/author/homology_3net_check.py), log next to it). In PG(2, p), p = 3, 5, 7, 11 (where Hom(H, F_p^*) ≠ 1, so 11.1 does not apply): dim R = 3, and the H-invariant relations are exactly the constant ones (dimension 2), as the orbit computation in the proof says; the non-constant relation is the linear one, on which H acts by a non-trivial character. dim R = 2 + dim Hom(L, F_p) for Z_n (n ≤ 18, p | n) and Z_3 × Z_3 (dim R = 4, allowed since 9 | n).
 
+**Lean.** Lemma 11.0 (`ThreeNet.finrank_relations_le_three`, for p² ∤ n) and Proposition 11.1 (`prop_11_1`, for n > 2; for n = 2 it fails, AG(2, 2) has the relation x + y + (x + y) = 0) are formalised in [`lean/`](../lean/README.md).
+
 **Corollary 11.2.** If the assumption of Theorem C (all 3-subnets special, the case k = n − 1) holds for n and p, then no plane of order n with p ∥ n has a homology group of order n − 1 with all homomorphisms to F_p^* trivial. In particular, for (n, p) = (24, 3): **a projective plane of order 24 with a homology of order 23 would be a counterexample to the case k = n − 1 of Moorhouse's conjecture for p = 3.**
 
 For n = 12, 20, 28, … (n = 4p) Theorem C already excludes the whole plane under the same assumption, so the corollary is new only for other orders, such as n = 24 (p = 3, m = 8, outside Theorems B and D). It does not say anything unconditionally. The desarguesian planes PG(2, p) are not affected: there H → F_p^* is an isomorphism, and its non-trivial character carries the non-constant relation.
 
 For n = 24 the plane, if it exists, has Aut Π = ⟨ψ⟩ ≅ Z_23 ([projective-plane-order-24-collineation-group](https://github.com/yudaikobayashi/projective-plane-order-24-collineation-group)).
 
-Confidence: Proposition 11.1 with Lemma 11.0: 99% (by hand, elementary; checks above). Corollary 11.2 in the form "some 3-subnet is not special": 99%. In the form "the rank inequality fails for some |K| = n − 1" it uses Proposition 6.7 and Theorem 1.3 (duality, checked by computer on PG(2, p)): 98%. What remains open is only the wording of Moorhouse's 1991 conjecture (README), not the proof.
+Confidence: Proposition 11.1 with Lemma 11.0: machine-checked (Lean). Corollary 11.2 in the form "some 3-subnet is not special": 99%. In the form "the rank inequality fails for some |K| = n − 1" it uses Proposition 6.7 and Theorem 1.3 (duality, checked by computer on PG(2, p)): 98%. What remains open is only the wording of Moorhouse's 1991 conjecture (README), not the proof.
