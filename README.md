@@ -92,6 +92,7 @@ The main uncertainty, the same in all cases, is the exact wording of the 1991 co
 - [`notes/theorem_d.md`](notes/theorem_d.md): the independent type for large p: a bound on k (Lemmas 7.1–7.3, Prop. 7.4), the sum-of-lines shape (Prop. 7.5), k ≥ 2 excluded (Prop. 7.6), reduction to (*) (Lemma 7.7, Thm. 7.8), Theorem U for every m (7.9), the net statement (Cor. 7.10), the first form of Theorem D.
 - [`notes/thresholds.md`](notes/thresholds.md): lower thresholds: h_s constant mod p for every m (Lemma 9.1), the sum-of-lines shape for p > m² (Prop. 9.2), k ≥ 2 excluded (Prop. 9.3), the independent type gives (*) for p > 5m³/4 (Thm. 9.4), (*) impossible for p > W(m) (Thm. 9.5), Theorem U and the net statement in the new range (Thm. 9.7, Cor. 9.8), Theorem D, m = 5 for every p ≥ 7 (Prop. 9.9).
 - [`notes/counts.md`](notes/counts.md): counting non-special triples: (F1)–(F4) (Lemma 10.1), a local count (Prop. 10.2), the global count (Thm. 10.3), 78 / 374 / 1083 (Cor. 10.5), asymptotics and sharpness.
+- [`notes/homologies.md`](notes/homologies.md): a homology group of order n − 1 makes the 3-nets on its axis non-special (Prop. 11.1); so a plane of order 24 with a homology of order 23 would contradict the assumption of Theorem C for p = 3 (Cor. 11.2).
 - [`notes/assembly.md`](notes/assembly.md): the chain (Theorem 4.1), Theorems A, B, C and D, a table of methods and confidence, other orders, numbering.
 - [`code/author/`](code/author/): the author's programs and logs.
 - [`code/independent/`](code/independent/): the independent re-implementations and checks.
