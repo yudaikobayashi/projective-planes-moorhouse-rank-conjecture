@@ -1,0 +1,26 @@
+PG(2,3): dim R = 3 (expect 3), dim R^H = 2 (expect 2), linear relation ok = True
+PG(2,5): dim R = 3 (expect 3), dim R^H = 2 (expect 2), linear relation ok = True
+PG(2,7): dim R = 3 (expect 3), dim R^H = 2 (expect 2), linear relation ok = True
+PG(2,11): dim R = 3 (expect 3), dim R^H = 2 (expect 2), linear relation ok = True
+Z_2, p=2: dim R = 3, 2 + dim Hom = 3
+Z_3, p=3: dim R = 3, 2 + dim Hom = 3
+Z_4, p=2: dim R = 3, 2 + dim Hom = 3
+Z_5, p=5: dim R = 3, 2 + dim Hom = 3
+Z_6, p=2: dim R = 3, 2 + dim Hom = 3
+Z_6, p=3: dim R = 3, 2 + dim Hom = 3
+Z_7, p=7: dim R = 3, 2 + dim Hom = 3
+Z_8, p=2: dim R = 3, 2 + dim Hom = 3
+Z_9, p=3: dim R = 3, 2 + dim Hom = 3
+Z_10, p=2: dim R = 3, 2 + dim Hom = 3
+Z_10, p=5: dim R = 3, 2 + dim Hom = 3
+Z_12, p=2: dim R = 3, 2 + dim Hom = 3
+Z_12, p=3: dim R = 3, 2 + dim Hom = 3
+Z_14, p=2: dim R = 3, 2 + dim Hom = 3
+Z_14, p=7: dim R = 3, 2 + dim Hom = 3
+Z_15, p=3: dim R = 3, 2 + dim Hom = 3
+Z_15, p=5: dim R = 3, 2 + dim Hom = 3
+Z_16, p=2: dim R = 3, 2 + dim Hom = 3
+Z_18, p=2: dim R = 3, 2 + dim Hom = 3
+Z_18, p=3: dim R = 3, 2 + dim Hom = 3
+Z_3 x Z_3, p=3: dim R = 4 (expect 4)
+ALL OK
