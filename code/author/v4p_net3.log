@@ -1,0 +1,6 @@
+order 12 cases 81 {'INFEASIBLE': 81} time 6.2
+order 12 vars 2340 clauses 195600 satisfiable: False time 2.0
+order 9 cases 27 {'SAT': 9, 'INFEASIBLE': 18} time 0.3
+SAT e-vectors: [(0, 0, 0), (0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 1, 1), (1, 2, 0), (2, 0, 1), (2, 1, 0), (2, 2, 2)]
+order 9 vars 999 clauses 38835 satisfiable: True time 0.0
+is 4-net: True

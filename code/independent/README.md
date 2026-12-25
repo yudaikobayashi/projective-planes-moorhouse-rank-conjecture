@@ -51,6 +51,10 @@ These programs were written for the re-check, without reading the author's progr
 | `theorem_v_ctrl.py` | controls: real nets of order 20, 25, 5, 7 satisfy the equations used, with dim V as stated | theorem_v.md, §12.4 | `theorem_v_ctrl.log` |
 | `theorem_v_local.py` | least number of non-special triples on 6, 7 (and 8) points under the two rules (CP-SAT) | theorem_v.md, Cor. 12.5, Remark 12.6 | `theorem_v_local.log` |
 | `theorem_v_ext8.cpp` | the same by exhaustive extension 6 → 7 → 8 points, no solver (C++17) | theorem_v.md, Cor. 12.5, Remark 12.6 | `theorem_v_ext8.log` |
+| `theorem_v4p_words.py x` | the word systems for p = 3 (all 20736), 5, 7 (k = 1, 2), and as a control the shapes X, Π, IV for p = 11, 13; exact Farkas certificate for every unsolvable system | theorem_v.md, §12.5 | `theorem_v4p_words.log` |
+| `theorem_v4p_net3.py label\|main [cp]\|ctrl9\|drop` | p = 3, order 12: the labels in integers (CP-SAT), the net on the level of lines (CaDiCaL, or CP-SAT with `cp`), controls: order 9, one pair condition removed. The log has the last line of each run | theorem_v.md, §12.5 | `theorem_v4p_net3.log` |
+| `theorem_v4p_misc.py` | the possible (k, (m_s)) for small p; p = 7, k = 3; group nets of order 12, 20, 28; AG(2, 9), AG(2, 25); the values of Cor. 12.11 | theorem_v.md, §12.5–12.7 | `theorem_v4p_misc.log` |
+| `theorem_v4p_local.py` | largest number of special triples on 5, 6, 7 points, c = 2, 3 (exhaustive for 5, 6; CP-SAT) | theorem_v.md, Cor. 12.11 | `theorem_v4p_local.log` |
 
 Results:
 
@@ -74,5 +78,6 @@ Results:
 - Counts (counts.md): `count_check.log`: first form 69, 321, 911; Theorem 10.3: s_max = 208, 956, 2571, so at least **78, 374, 1083** non-special triples (n = 12, 20, 28); Prop. 10.2: minima 2 (t = 5, c = 2), 4 (t = 6), 7 (t = 7), the last attained by the Fano plane, as the author's `local_counts.log`. `count_check2.log`: x(k) = 0, 3, 1, 0, 0 ≤ 3k − k(k − 1); the same s_max and bounds.
 
 - Theorem V (theorem_v.md): `theorem_v_lp.log`: k = 2: no solution in the 3 cases, exact certificates; k = 1: 1 of 345 quadruples remains and has no integer solution. `theorem_v_ctrl.log`: all real nets pass; dim V = 2 for orders 20, 5, 7, and dim V = 3 occurs for order 25. `theorem_v_local.log`, `theorem_v_ext8.log`: at most 14, 21, 31 special triples on 6, 7, 8 points.
+- Theorem V for every 4p (§12.5–12.7): `theorem_v4p_words.log`: 27 of 20736 quadruples for p = 3, one up to translation for p = 5, none for p = 7. The words of shape IV for p = 13 are solvable in one alignment, so that shape needs the count of Prop. 8.3. `theorem_v4p_net3.log`: no net for p = 3 (LP feasible, no integer solution); order 9 has solutions. `theorem_v4p_local.log`: 7, 12, 21 (c = 2) and 10, 14, 21 (c = 3).
 
 `chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.

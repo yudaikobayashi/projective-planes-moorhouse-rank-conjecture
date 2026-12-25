@@ -1,0 +1,23 @@
+k=1 p=3 m=4 no filter: 20736 quadruples, 20736 systems, solvable 27
+  all J+delta_u, sum u=0: True
+k=1 p=3 m=4 translations, homometry: 54 quadruples, 8 systems, solvable 1
+  up to translation: [((1, 1, 2), (1, 1, 2), (1, 1, 2), (2, 1, 1))]
+k=1 p=5 m=4 translations, homometry: 345 quadruples, 29 systems, solvable 1
+  p=5: [((0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1))]
+k=1 p=7 m=4 translations, homometry: 1183 quadruples, 69 systems, solvable 0
+control n=p^2 (m=p, all g=J, solvable expected): [True, True, True]
+k=1 p=3 m=3 translations, homometry: 49 quadruples, 9 systems, solvable 3
+control m=3,p=3: 3
+p=7 cross: 7 cases, solvable 0
+p=7 pair, spacing 1: 7 cases, solvable 0
+p=7 pair, spacing 2: 7 cases, solvable 0
+p=7 pair, spacing 3: 7 cases, solvable 0
+p=5 cross: 5 cases, solvable 0
+p=5 pair 1: 5 cases, solvable 0
+p=5 pair 2: 5 cases, solvable 0
+p=11 cross: 11 cases, solvable 0
+p=11 pair 1: 11 cases, solvable 0
+p=13 cross: 13 cases, solvable 0
+p=13 pair 1: 13 cases, solvable 0
+p=13 IV: 13 cases, solvable 1
+time 97

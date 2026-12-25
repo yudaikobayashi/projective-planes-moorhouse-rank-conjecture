@@ -1,0 +1,15 @@
+p = 3
+classes 4 special triples 3 of 4
+ 4-set (0, 1, 2, 3) special 3 dim V = 2 dim N = 5 OK
+diamonds in link graphs: 0
+special: [(0, 1, 2), (0, 1, 3), (1, 2, 3)]
+p = 5
+classes 4 special triples 3 of 4
+ 4-set (0, 1, 2, 3) special 3 dim V = 2 dim N = 5 OK
+diamonds in link graphs: 0
+special: [(0, 1, 2), (0, 1, 3), (1, 2, 3)]
+p = 7
+classes 4 special triples 3 of 4
+ 4-set (0, 1, 2, 3) special 3 dim V = 2 dim N = 5 OK
+diamonds in link graphs: 0
+special: [(0, 1, 2), (0, 1, 3), (1, 2, 3)]

@@ -147,7 +147,7 @@ Theorem 8.4 ([`theorem_u_4p.md`](theorem_u_4p.md)) extends Theorem U, and with i
 
 *Proof.* This is Corollary 10.5 ([`counts.md`](counts.md)): a double count of pairs of classes and 4-sets of classes, using only Theorem U (through Proposition 2.5(b)) and Lemma 2.3. ∎
 
-An earlier version of this corollary had 58, 133 and 366, from the observation that every 6 points of ℓ (5 for n = 12) contain at least 2 non-special triples, by Corollary 6.6. [`counts.md`](counts.md) replaces it by a global count; asymptotically at least one third of the triples are non-special. For n = 20 the bound 374 is improved to 532 in [`theorem_v.md`](theorem_v.md) (Corollary 12.5); whether the bounds for n = 12 and 28 are sharp is open.
+An earlier version of this corollary had 58, 133 and 366, from the observation that every 6 points of ℓ (5 for n = 12) contain at least 2 non-special triples, by Corollary 6.6. [`counts.md`](counts.md) replaces it by a global count; asymptotically at least one third of the triples are non-special. The bounds 78, 374, 1083 are improved to 115, 532, 1462 in [`theorem_v.md`](theorem_v.md) (Corollaries 12.5 and 12.11).
 
 ## 6.7 What is proved how
 

@@ -1,0 +1,17 @@
+(1) k, multisets (m_s) with kN-integrality:
+  p 3 [(1, (1,)), (1, (4,))]
+  p 5 [(1, (4,)), (2, (2, 2))]
+  p 7 [(1, (4,)), (2, (2, 2)), (3, (3, 4, 4))]
+  p 11 [(1, (4,)), (2, (2, 2)), (5, (5, 3, 3))]
+  p 13 [(1, (4,)), (2, (2, 2)), (4, (1, 1, 1, 1))]
+  p 17 [(1, (4,)), (2, (2, 2)), (4, (1, 1, 1, 1))]
+  p 19 [(1, (4,)), (2, (2, 2))]
+  p 29 [(1, (4,)), (2, (2, 2)), (4, (1, 1, 1, 1))]
+  p 37 [(1, (4,)), (2, (2, 2)), (4, (1, 1, 1, 1))]
+(2) flat F sums 3,4: 21 21 configurations 98784 with N>=0: 0
+(3) order 12: (number of special 3-subnets, larger, dim V): count {(3, 0, 2): 12}
+(3) order 20: (number of special 3-subnets, larger, dim V): count {(3, 0, 2): 5}
+(3) order 28: (number of special 3-subnets, larger, dim V): count {(3, 0, 2): 2}
+(4) order 9 = p^2: 3-subnets with dim N > 3: 4 dim of the relations of the 3 subnets through class y, mod constants: 4
+(4) order 25 = p^2: 3-subnets with dim N > 3: 4 dim of the relations of the 3 subnets through class y, mod constants: 4
+(5) [(12, 286, 115), (20, 1330, 532), (28, 3654, 1462), (44, 14190, 5676), (52, 23426, 9371), (68, 52394, 20958)]

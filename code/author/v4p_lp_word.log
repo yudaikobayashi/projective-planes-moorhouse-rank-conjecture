@@ -1,0 +1,9 @@
+p=3: quadruples 20736 LP feasible 27
+ shapes: [((1, 1, 2), (1, 1, 2), (1, 1, 2), (1, 1, 2))]
+ positions of the value 2 sum to 0 in all: True
+p=7 k=1 m'=3: (7,4,2) sets 14 (7,3,1) sets 14
+  quadruples 38416 pass the convolution identities 0 LP feasible 0
+p=7 k=2 spacing 0 : quadruples 2401 pass convolution 343 LP feasible 0
+p=7 k=2 spacing 1 : quadruples 2401 pass convolution 343 LP feasible 0
+p=7 k=2 spacing 2 : quadruples 2401 pass convolution 343 LP feasible 0
+p=7 k=2 spacing 3 : quadruples 2401 pass convolution 343 LP feasible 0

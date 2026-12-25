@@ -100,6 +100,8 @@ Each contradicts p ≥ 11 (p ≥ 13 for IV). ∎
 
 The shape Π is the "parallel pair" that §6.5 needed an LP for at p = 7; there the count gives only p ≤ 8, which does not exclude 7. Without the common spacing ±Δ the constants could take 8 values and the count would give 12p ≤ 8p + 64, i.e. p ≤ 16, which would leave p = 11, 13; so step (4) is used.
 
+**Remark (one coordinate plane, three special 3-subnets).** For the independent type, §8.1–§8.4 stay in the coordinate plane δ_4 = 0. They use t_1, t_2, t_3, their independence modulo constants, and that the three 3-subnets containing class 4 are special; neither t_4 nor the special property of {1, 2, 3} is used. (In step (3), "the roles of the classes exchanged" permutes the classes 1, 2, 3 within this plane. "By symmetry l = 4" in §8.1 only names the plane.) So for p ≥ 11 the proof gives more: three special 3-subnets with a common class have dependent relations. This is Theorem 12.7 ([`theorem_v.md`](theorem_v.md), §12.5, with a table of what each step uses), proved there for every odd p.
+
 ## 8.5 Theorem U for every order 4p, and Theorem C
 
 **Theorem 8.4 (Theorem U for all orders 4p).** Let p be an odd prime. A 4-net of order 4p whose four 3-subnets are special over F_p is of coherent type. No assumption on dim N is needed.

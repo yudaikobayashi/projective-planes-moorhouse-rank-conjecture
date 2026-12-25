@@ -27,6 +27,10 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT); `c
 | `v_k1_sat.py [25]`, `v_k1_sat2.py [25]` | the last case k = 1: search in two encodings (CP-SAT; CaDiCaL, needs `python-sat`); 25: control of order 25 | theorem_v.md, Thm. 12.1 | `v_k1_sat.log` |
 | `v_ctrl_real.py` | control: group nets on Z_5 × Z_2² | theorem_v.md, §12.4 | `v_ctrl_real.log` |
 | `v_maxspecial.py m`, `v_aab_check.py` | largest number of special triples on m points under the two rules; the configuration with 657 | theorem_v.md, §12.3 | `v_counts.log` |
+| `v4p_lp_word.py 3`, `7`, `7 star` | Theorem V for p = 3, 7: LP for the words (all 20736 quadruples for p = 3; k = 2 and the difference-set case for p = 7; `7 star`: the structure (*), output not included: 735 of 12005 quadruples pass the convolution identities, none is solvable) | theorem_v.md, §12.5 | `v4p_lp_word.log` |
+| `v4p_net3.py [9]`, `v4p_net3b.py [9]` | p = 3: search for the net of order 12 in two encodings (CP-SAT; CaDiCaL, needs `python-sat`); 9: control of order 9 | theorem_v.md, §12.5 | `v4p_net3.log` |
+| `v4p_ctrl_real.py seed nth p` | control: group nets on Z_p × Z_2² | theorem_v.md, §12.7 | `v4p_ctrl_real.log` |
+| `v4p_maxspecial.py m c` | largest number of special triples on m points under the two rules, c = 2 or 3 | theorem_v.md, §12.6 | `v4p_maxspecial.log` |
 
 Results:
 

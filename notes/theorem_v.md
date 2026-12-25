@@ -1,8 +1,8 @@
-# 12. Theorem V: three special 3-subnets with a common class, n = 20
+# 12. Theorem V: three special 3-subnets with a common class
 
-Theorem U ([`theorem_u.md`](theorem_u.md)) describes the 4-nets whose four 3-subnets are all special. Here only three of them, those containing a fixed class, are assumed special. For n = 20 their relations are again dependent (Theorem 12.1). It follows that the special triples through a point satisfy a closure rule (Corollary 12.4), and the unconditional count for n = 20 rises from 374 to 532 (Corollary 12.5).
+Theorem U ([`theorem_u.md`](theorem_u.md)) describes the 4-nets whose four 3-subnets are all special. Here only three of them, those containing a fixed class, are assumed special. For n = 20 their relations are again dependent (Theorem 12.1); §12.5 proves the same for every order 4p, p an odd prime (Theorem 12.7). It follows that the special triples through a point satisfy a closure rule (Corollary 12.4), and the unconditional count for n = 20 rises from 374 to 532 (Corollary 12.5).
 
-Notation as in [`nets.md`](nets.md): n = 20, p = 5, m = 4, S(f) = Σ_x ζ^{f(x)}, ζ = e^{2πi/5}. The proof uses Lemma 2.1 (a non-constant relation of a 3-net has balanced components), Lemma 3.1 ([`lemma_x.md`](lemma_x.md): among the four sums S(f_i) of a relation of a 4-net, 0, 1 or 4 are non-zero, and if 4, they have the same absolute value), and a computation.
+In §12.1–§12.4, notation as in [`nets.md`](nets.md): n = 20, p = 5, m = 4, S(f) = Σ_x ζ^{f(x)}, ζ = e^{2πi/5}. The proof uses Lemma 2.1 (a non-constant relation of a 3-net has balanced components), Lemma 3.1 ([`lemma_x.md`](lemma_x.md): among the four sums S(f_i) of a relation of a 4-net, 0, 1 or 4 are non-zero, and if 4, they have the same absolute value), and a computation.
 
 ## 12.1 The theorem
 
@@ -62,7 +62,7 @@ Corollary 6.6 is needed: without it, all triples could be special.
 
 **What this does not give.** The bound says that many triples are not special. It does not bring the non-existence of a plane of order 20 closer: the situation in which *all* triples are non-special satisfies Theorem 12.1 and both corollaries trivially. The two rules alone cannot give more than 672: split the 21 points into A (14 points) and B (7 points), and let the special triples be those with two points in A and one in B, together with an optimal set of 21 triples inside B; this is a set of 658 triples that satisfies both rules (657, with an explicit set of 20 in B, are checked in `v_aab_check.py`). We do not know whether such a configuration comes from a net.
 
-The theorem is proved for n = 20 only. For n = 12, 28 and other orders 4p the counts of [`counts.md`](counts.md) stand.
+This section is about n = 20. For the other orders 4p see §12.6.
 
 ## 12.4 Checks, literature, confidence
 
@@ -85,3 +85,98 @@ The independent programs and derivation were made before reading the author's. T
 **Literature.** The prime-order counterpart is Moorhouse, *Codes of nets and projective planes* (2010), Theorem 1.6 and Theorems 3.7–3.9 (Remark 12.3); in particular his Theorem 3.7 (two cyclic 3-subnets force a third) is a closure statement for prime order. We looked for a statement about 4-nets of composite order with three special 3-subnets in: Moorhouse, *Bruck nets, codes, and characters of loops* (1991), *Codes of nets with translations* (1991), *On codes of Bruck nets and projective planes* (1993), *Ranks of nets* (2006; its Theorem 7.1 is Theorem 1.6 above), and the 2010 paper; Dougherty, *Planes, nets, and codes* (1996); Gill and Wanless, *Pairs of MOLS of order ten satisfying non-trivial relations* (2022, arXiv:2204.10996; F_2-relations of nets of order 10); and one web search. The last paper and the three 1991/1993 papers were searched by keyword, not read in full for this purpose. We did not find it. Dougherty's *Nets and their codes* (1993), Peeters (1995) and Howard's thesis (2009) were not available. So we do not claim that the statement is new.
 
 **Confidence** (our own estimates after an independent re-derivation and re-computation; not peer reviewed, not formalised in Lean): Theorem 12.1: **95%**. Corollary 12.4 given Theorem 12.1: 99%. Corollary 12.5: **93%** (it also uses Corollary 6.6).
+
+## 12.5 Theorem V for every order 4p
+
+**Theorem 12.7 (Theorem V for all orders 4p).** Let p be an odd prime, and let a 4-net of order 4p with classes 1, 2, 3, 4 be given in which {1, 2, 3}, {1, 2, 4}, {1, 3, 4} are special over F_p. Then their non-constant relations, extended by 0, are linearly dependent modulo constant relations.
+
+Nothing is assumed about {2, 3, 4}, and the net need not lie in a plane. For p = 5 this is Theorem 12.1. For p ≥ 11 no new argument is needed: the proof of Theorem 8.4 for the independent type ([`theorem_u_4p.md`](theorem_u_4p.md), §8.1–§8.4) already takes place in one coordinate plane.
+
+**Notation.** To quote §8 we use its numbering of the classes, in which **the common class is 4**. So t_1, t_2, t_3 are the relations of {2, 3, 4}, {1, 3, 4}, {1, 2, 4}, normalised to sum exactly 0, and {1, 2, 3} is not assumed special: there is no t_4. Suppose that t_1, t_2, t_3 are independent modulo constants. Then w_δ = δ_1t_1 + δ_2t_2 + δ_3t_3 is not a constant relation for δ ≠ 0; class 3 sees (δ_1, δ_2), class 2 sees (δ_1, δ_3), class 1 sees (δ_2, δ_3), and class 4 sees all of δ.
+
+**What each step uses.** We went through the proof line by line. "The three" means that {2, 3, 4}, {1, 3, 4}, {1, 2, 4} are special and t_1, t_2, t_3 are independent.
+
+| step | hypotheses | components used |
+|---|---|---|
+| a_ij balanced for j = 1, 2, 3 (Lemma 2.1) | the three | a_ij, j ≤ 3 |
+| supports aH, bH, (b/a)H of the classes 3, 2, 1 (closure under (R)) | the three | δ = (1, s, t) |
+| H ≠ F_p^*: A_3^{12} and A_4^{12} are disjoint and non-empty | the three | δ = (1, s, 0), classes 3 and 4 |
+| Lemma 6.4, (N1)–(N5) | the three | the pairs of class 1, 2, 3 |
+| Lemma 8.1, Proposition 8.2 | the three | h_s in one class |
+| Proposition 8.3 (1)–(3): (k, ν) and the shapes X, Π, IV | the three | the pairs of class 1, 2, 3 |
+| Proposition 8.3 (4), Lemma 7.7 | the three | the four components of w, w ∈ T |
+| Proposition 8.3 (5): normals (1, s, t) | the three, at a point | (a_41, a_42, a_43) |
+| Proposition 8.3 (6) | — | the distribution of ψ_4 |
+| k = 1: second half of the proof of Theorem 7.8 | the three | the four components of w |
+| (*) impossible: Lemmas 5.1, 5.2, Theorems 5.3, 5.4 (or §5.5) | only that ψ_1, …, ψ_4 are pairwise independent with distributions p·g_i, not constant, of sum 0 | — |
+
+The component a_{i4} and the special property of {1, 2, 3} do not occur. The parts of the repository that do use other coordinate planes are Proposition 6.2, Proposition 6.3 and step (1) of Proposition 7.6; §8 does not need them.
+
+**Lemma 12.8.** Let w ∈ T, and let the components ψ_1, ψ_2, ψ_3 have distributions μ + p·g_i with Σg_i = ν common, 1 ≤ ν ≤ 4, p ∤ ν. Then the distribution of ψ_4 is μ' + p·g_4 with integers μ' ≥ 0, g_4 ≥ 0, min g_4 = 0, and Σg_4 ≡ ν (mod p). For p ≥ 5, Σg_4 = ν. For p = 3 and ν = 4 the distribution of ψ_4 is 3g with g ≥ 0, Σg = 4.
+
+*Proof.* Let S_i = S(ψ_i) = p·ĝ_i(ζ) (i ≤ 3). S_1S_4 = conj(S_2S_3) gives S_4·ĝ_1(ζ) = p·conj(ĝ_2(ζ)ĝ_3(ζ)). Modulo λ = 1 − ζ every ĝ_i(ζ) is ν ≠ 0, so S_4 ∈ pZ[ζ] and Lemma 7.7 gives the form. Reducing S_4/p = ĝ_4(ζ) modulo λ gives Σg_4 ≡ ν. For p ≥ 5 both numbers lie in {0, …, 4}. For p = 3, ν = 4: μ' = 4 − Σg_4 ≡ 0, so all values are divisible by 3. ∎
+
+This replaces the Parseval step in 8.3 (4) and in Theorem 7.8, which gives only (Σg_4)² ≡ ν² (mod p) and for p = 7, ν = 4 would leave Σg_4 = 3.
+
+*Proof of Theorem 12.7.* As in the table, H ≠ F_p^*, so k = |H| is a proper divisor of p − 1.
+
+**p ≥ 11.** If k ≥ 2, Lemma 8.1 and Propositions 8.2, 8.3 give a contradiction. If k = 1, the word w has the marginals of (*), which Theorem 5.4 excludes (for p ≥ 17 also Theorem 5.8).
+
+**p = 7.** k ∈ {1, 2, 3}. Lemma 8.1 gives j = 0 for k = 2 and 3, so h_s = μ_s + 7F_s, m_s = ΣF_s ∈ {1, …, 4}, the m_s² agree mod 7, and 7 | 4 − Σm_s.
+- *k = 3.* The only solution is (m_s) = (3, 4, 4) up to order. Since ⟨H, −1⟩ = F_7^*, the F_s are flat (Lemma 6.4), and the Cauchy–Davenport argument of [`theorem_u.md`](theorem_u.md), §6.5 (k = 3), which only uses the pair (a_31, a_32), gives a point with N = −1.
+- *k = 2.* m_s = 2 for both s: a cross or a parallel pair. By (R) and Lemma 12.8 all four components of w are translates of 2 + 14δ_0 or of 2 + 7(δ_0 + δ_Δ). The LP for the pair marginals of w has no solution (28 cases: Δ = 0, 1, 2, 3 and 7 translations; exact Farkas certificates).
+- *k = 1.* By Lemma 12.8 all four components have distributions 7g_i, Σg_i = 4, so w has the marginals of (*). The LP is never solvable (Proposition 3.3).
+
+**p = 5.** k ∈ {1, 2}, with m_s = 2 for k = 2 and μ = 0 for k = 1. These are Steps 3 and 4 of Theorem 12.1; Step 2 there (k = 4) is the case H = F_p^* excluded above.
+
+**p = 3.** k = 1, since k is a proper divisor of 2. Rescale so that A_3^{12} = A_2^{13} = A_1^{23} = {1}. The pairs of the classes 1, 2, 3 have distributions g_i(x + y) with Σg_i = 4, and by Lemma 12.8 the component ψ_4 = a_41 + a_42 + a_43 has distribution 3g_4, Σg_4 = 4. So w has the marginals of (*), and by Proposition 3.3 each g_i is 1 everywhere except for one value 2. Adding constants to the t_j-components of the classes 1, 2, 3 (compensated on class 4) we may assume g_1 = g_2 = g_3 = (2, 1, 1). So the lines of the classes 1, 2, 3 have known labels l_1 = (a_12, a_13), l_2 = (a_21, a_23), l_3 = (a_31, a_32) in F_3², and the label of the line of class 4 through a point is −(a_21 + a_31, a_12 + a_32, a_13 + a_23). As in (12.2), let q(l_1, l_2, l_3) be the number of points with these labels and N_4 ≥ 0 the unknown distribution of the class-4 labels. The system #{l_i = x, l_j = y} = N_i(x)N_j(y) has rational solutions but no solution in integers q, N_4 ≥ 0 (computer). ∎
+
+For p = 3 there are two more searches on the level of lines (12 lines in each class, 144 points). One lists the 18 possible N_4 up to translation and looks for the points as a set of 4-tuples of lines; the other, by the author, starts from the support of class 4, which for p = 3 is the whole projective line δ_1 + δ_2 + δ_3 = 0. Each gives a contradiction with CP-SAT and with CaDiCaL.
+
+**Remark 12.9.** (a) As in Remark 12.2, Theorem 12.7 contains Theorem U for every order 4p. (b) The same scheme with m = 1 gives the prime-order statement of Remark 12.3: k = 1 makes w constant, and for k ≥ 2 integrality gives k ≡ 1 (mod p), which is impossible since k < p.
+
+## 12.6 Links and counts for every order 4p
+
+**Corollary 12.10.** Let p be an odd prime. In a net of order 4p no link G_u contains an induced diamond.
+
+*Proof.* The proof of Corollary 12.4, with Theorem 12.7 in place of Theorem 12.1. ∎
+
+**Corollary 12.11.** Let p be an odd prime. In a net of order 4p, any 7 classes contain at least 14 non-special triples. In a projective plane of order 4p, at least 2/5 of the triples of points of every line are not special, and dually for the lines through a point:
+
+| order | triples | non-special, at least | earlier bound (Theorem 10.3) |
+|---|---|---|---|
+| 12 | 286 | **115** | 78 |
+| 20 | 1330 | **532** (Corollary 12.5) | 374 |
+| 28 | 3654 | **1462** | 1083 |
+| 44 | 14190 | **5676** | 4400 |
+
+*Proof.* Two rules hold for the set of special triples: no induced diamond in a link, and no c + 3 classes with all triples special, c = min(p, 4) − 1 (Lemma 2.3 with Remark 12.9(a), as in Corollary 8.5). Under these rules the largest number of special triples on 5, 6, 7 points is 10, 14, 21 for c = 3 (p ≥ 5) and 7, 12, 21 for c = 2 (p = 3) (computer). So 7 classes contain at least 35 − 21 = 14 non-special triples for every p. Averaging over the 7-subsets of the 4p + 1 points gives (14/35)·C(4p + 1, 3), rounded up. ∎
+
+For p = 3 the stronger second rule does not improve the constant 2/5 on 7 points. The earlier asymptotic bound was 1/3 (§10.3).
+
+**What this does not give.** As in §12.3: these are lower bounds for the number of non-special triples. The situation in which all triples are non-special satisfies Theorem 12.7 and both corollaries, so nothing here brings the non-existence of a plane of order 4p closer. We do not know whether 2/5 is best possible.
+
+## 12.7 Checks and confidence for §12.5 and §12.6
+
+| step | author (`code/author`) | independent (`code/independent`) |
+|---|---|---|
+| §8 stays in one coordinate plane | by hand | by hand, line by line (table above), before reading the author's table; p ≥ 7 also in Lean, inside a plane (see below) |
+| words, p = 3 | `v4p_lp_word.py 3`: 27 of 20736 | `theorem_v4p_words.py`: 27 of 20736, each other case with an exact Farkas certificate |
+| words, p = 7, k = 1 and 2 | `v4p_lp_word.py 7`, `7 star`: none | `theorem_v4p_words.py`: none of 69 (after translations, homometry and the convolution identities) and none of 28, exact certificates |
+| p = 7, k = 3 | §6.5 | `theorem_v4p_misc.py`: 98784 configurations of flat F_s, none with N ≥ 0 |
+| net, p = 3 | `v4p_net3.py` (CP-SAT, 81 cases), `v4p_net3b.py` (CaDiCaL) | `theorem_v4p_net3.py`: labels in integers (CP-SAT), lines (CaDiCaL and CP-SAT, 18 cases) |
+| 5, 6, 7 points | `v4p_maxspecial.py` | `theorem_v4p_local.py`: exhaustive for 5 and 6 points, CP-SAT for 7 |
+
+The author treated p = 7, k = 1, Σg_4 = 3 by hand (difference sets (7, 3, 1) and (7, 4, 2)); Lemma 12.8 makes this case unnecessary. The integer searches for p = 3 have no separately checked proof certificate.
+
+*Controls: what exists is not excluded.*
+- Group nets on Z_p × Z_2² with random orthomorphisms, p = 3, 5, 7 (12, 5 and 2 nets): exactly three special 3-subnets, and their relations span dimension 2.
+- Order p², where p² | n: in the 4-nets of AG(2, 9) and AG(2, 25) that we tested the relations of the three 3-subnets through one class span more than dimension 2, so the assumption p² ∤ n is needed. The program for p = 3 with g = (1, 1, 1) finds nets of order 9, and the word systems with all g_i = 1 are solvable for p = 3, 5, 7.
+- Order 12 without the condition for the pair of classes (3, 4): the search finds assignments.
+- m = 1: Remark 12.9(b), in agreement with Moorhouse 2010, Theorems 1.6 and 3.9.
+
+**Lean.** For 4-nets inside a projective plane of order 4p, p ≥ 7, the statement of Theorem 12.7 was checked in Lean 4 in a private copy of [`lean-orders-4p/`](../lean-orders-4p/README.md): the lemmas `const_word`, `const_word_all`, `const_word_f` still compile, with the same proofs, when the structure `Net4p` no longer assumes that the fourth relation is balanced and that relation is set to 0. The conclusion there is that some t_i + s·t_j + u·t_k with s, u ≠ 0 is constant on every class. No `sorry`, no `native_decide`, only the standard axioms. This copy is not part of the repository; p = 3, 5 and nets outside a plane are not covered. So the percentages below, which are for arbitrary nets, do not rest on it alone.
+
+**Literature.** The range searched is the one of §12.4. We do not claim that Theorem 12.7 is new.
+
+**Confidence** (our own estimates after an independent re-derivation and re-computation; not peer reviewed): Theorem 12.7: p ≥ 11: **94%**; p = 7: **94%**; p = 5: 95% (Theorem 12.1); p = 3: **93%**. Corollary 12.10 given Theorem 12.7: 99%. Corollary 12.11: **92%**.
