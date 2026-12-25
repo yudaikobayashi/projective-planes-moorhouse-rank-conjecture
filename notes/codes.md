@@ -76,16 +76,20 @@ So the last step of Moorhouse's conjecture (below) holds inside any plane, witho
 
 ## 1.4 Moorhouse's conjecture and the hypothesis we use
 
-Moorhouse's conjecture, as stated in his slides *p-Ranks of Nets* (we read these):
+The original conjecture (Moorhouse, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991), [Conjecture 1.1](https://ericmoorhouse.org/pub/loop1.pdf)):
 
-> **Conjecture (1991).** If p ∥ n then rank_p N_k − rank_p N_{k−1} ≥ n − k + 1.
+> Let N_k be any k-net of order n, and let N_{k−1} be any (k − 1)-subnet thereof. If p is any prime such that p² ∤ n, then rank_p N_k − rank_p N_{k−1} ≥ n − k + 1.
 
-Here N_k is a k-net of order n and N_{k−1} a (k−1)-subnet. In the prime-order version (Moorhouse 2010, *Codes of nets and projective planes*, Conjecture 1.3, which we read) N_{k−1} is explicitly "any of its (k−1)-subnets". The slides do not say "any" for the p ∥ n version, and we have not been able to read the original paper (Moorhouse 1991, Des. Codes Cryptogr. 1). We therefore state exactly what we use:
+For arbitrary nets this is false for n = 10, p = 2, by the 4-net of Howard and Myrvold (2-rank 34, all 3-subnets of 2-rank 28; their paper not read; we rely on the author's web page and our own recomputation). The revised conjecture (nets completable to affine planes), from [Moorhouse's web page of December 2009](https://ericmoorhouse.org/pub/howard_myrvold.html), reads:
+
+> Let N be a k-net of order n, and assume p is a prime sharply dividing n (i.e. n is divisible by p but not by p²). Assume that N is completable to an (n+1)-net, i.e. an affine plane of order n. Then for every (k−1)-subnet N' of N, we have rank_p(N) − rank_p(N') <= n−k+1.
+
+The sign "<=" is quoted as printed; we read it as a misprint for ≥ (see Remark 1.6). We use:
 
 > **Hypothesis M(n, p).** For every affine plane 𝒜 of order n, every K ⊂ I with 2 ≤ |K| ≤ n and every i ∈ K,
 > rank_p(K) − rank_p(K ∖ {i}) ≥ n − |K| + 1.
 
-This is the conjecture for the nets that live inside an affine plane of order n, with "any (k−1)-subnet" and k ≤ n only. In terms of relation spaces, since rank_p(K) = kn − dim N_K, the inequality reads
+For p ∥ n this is equivalent to the revised conjecture for n and p: the cases k = 1 and k = n + 1, which it leaves out, are trivial. In terms of relation spaces, since rank_p(K) = kn − dim N_K, the inequality reads
 
 dim N_K − dim N_{K∖{i}} ≤ k − 1.
 
@@ -94,6 +98,8 @@ dim N_K − dim N_{K∖{i}} ≤ k − 1.
 **(E)**  dim N_K = C(k, 2) for every K ⊂ I with 1 ≤ k = |K| ≤ n.
 
 *Proof.* Choose a set J ⊃ K with |J| = n and a chain K_1 ⊂ K_2 ⊂ … ⊂ K_n = J with |K_j| = j and K = K_k. Summing the increments, dim N_J ≤ Σ_{j=2}^{n} (j − 1) = C(n, 2), and dim N_J = C(n, 2) by Corollary 1.4. So every increment is exactly j − 1 and dim N_{K_j} = C(j, 2) for every j. ∎
+
+**Remark 1.6 (the sign in the revised conjecture).** Suppose that p ∥ n and that the revised conjecture holds for n and p with the sign ≤ instead of ≥. Then Hypothesis M(n, p) still holds. Let K ⊂ I with 2 ≤ |K| ≤ n and i ∈ K, and choose a chain ∅ = K_0 ⊂ K_1 ⊂ … ⊂ K_n with |K_j| = j that contains K ∖ {i} and K. By Corollary 1.4, rank_p(K_n) = n² − C(n, 2) = n(n + 1)/2, and this is also Σ_{j=1}^{n} (n − j + 1). So the n differences rank_p(K_j) − rank_p(K_{j−1}) have the same sum as their bounds n − j + 1, and if every difference is on the same side of its bound, all are equal to it. For the sign ≥ this is the proof of Proposition 1.5. Moorhouse uses the same argument in the proof of his Theorem 5.1 (1991), with the known value n(n + 1)/2 of the p-rank of an affine plane of order n, p ∥ n, for which he cites Lander, *Symmetric Designs: an Algebraic Approach*, p. 57 (not read; here the value for K_n follows from Proposition 1.1 and Theorem 1.3).
 
 We use (E) only for |K| = 3 and |K| = 4, but proving it for those needs the whole chain up to n classes, i.e. the plane.
 
@@ -107,4 +113,4 @@ For |K| = 3, (E) says dim N_K = 3: besides the 2-dimensional space of constant r
 
 None of this alone gives a contradiction. The contradiction comes from 4-nets: see [`nets.md`](nets.md), [`lemma_x.md`](lemma_x.md) and [`assembly.md`](assembly.md).
 
-Relation with Moorhouse's own consequence: the slides state that if the conjecture holds, then every projective plane of squarefree order or of order n ≡ 2 (mod 4) is classical with n = p. The orders 12, 20 and 28 are neither squarefree nor ≡ 2 (mod 4), so they are not covered by that statement.
+Relation with Moorhouse's own consequence: by Theorem 5.1 of the 1991 paper, if the conjecture holds for n, then every projective plane of order n with n squarefree or n ≡ 2 (mod 4) is Desarguesian and n is prime. Its proof uses only nets inside the plane, so the revised conjecture is enough. The orders 12, 20 and 28 are neither squarefree nor ≡ 2 (mod 4), so they are not covered by that statement.

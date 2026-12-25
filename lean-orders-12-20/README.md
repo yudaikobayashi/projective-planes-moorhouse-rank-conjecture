@@ -7,8 +7,11 @@ No `sorry`, no `native_decide`, no new axioms (`#print axioms` shows only `prope
 `Classical.choice`, `Quot.sound`). Not peer reviewed.
 
 **What this is not.** The theorems are conditional. They say that no projective plane of order 12
-or 20, with a line `a`, satisfies the hypothesis `HypM` (or the weaker `HypMn1`) below. Moorhouse's
-conjecture itself is open, and it is not an axiom here. The non-existence of a projective plane of
+or 20, with a line `a`, satisfies the hypothesis `HypM` (or the weaker `HypMn1`) below. `HypM`
+follows from Moorhouse's revised conjecture (nets completable to affine planes,
+[web page of December 2009](https://ericmoorhouse.org/pub/howard_myrvold.html)). As far as we know the
+revised conjecture is open, and it is not an axiom here. (The original conjecture of 1991, for
+arbitrary nets, is false for n = 10, p = 2; see the main [README](../README.md).) The non-existence of a projective plane of
 order 12 or of order 20 is **not** proved.
 
 ## What is proved

@@ -1,8 +1,8 @@
-# Moorhouse's rank conjecture implies that there is no projective plane of order 4p
+# Moorhouse's revised rank conjecture implies that there is no projective plane of order 4p
 
-**Theorem A.** Let p be an odd prime. If Moorhouse's p-rank conjecture for nets holds for p and order 4p, in the form stated below, then there is no projective plane of order 4p (12, 20, 28, 44, 52, 68, 76, 92, …).
+**Theorem A.** Let p be an odd prime. If Moorhouse's revised p-rank conjecture (2009, for nets completable to affine planes; stated below) holds for p and order 4p, then there is no projective plane of order 4p (12, 20, 28, 44, 52, 68, 76, 92, …).
 
-**Theorem B.** Let m ≥ 2 and let p be a prime with p > 7^{m−1}, or p > 6^{m−1} if m ≤ 6. If the conjecture holds for p and order pm, in the same form, then there is no projective plane of order pm.
+**Theorem B.** Let m ≥ 2 and let p be a prime with p > 7^{m−1}, or p > 6^{m−1} if m ≤ 6. If the revised conjecture holds for p and order pm, then there is no projective plane of order pm.
 
 **Theorem C** (a weaker hypothesis for every order 4p). Let p be an odd prime and n = 4p. Suppose that for every affine plane of order n, every set K of n − 1 parallel classes and every i ∈ K, rank_p(K) − rank_p(K ∖ {i}) ≥ 2. Then there is no projective plane of order n.
 
@@ -18,24 +18,34 @@ The thresholds are real numbers: p > 174.5 means p ≥ 179; for order 8p, p ≥ 
 
 The assumption of Theorem C is only the case k = n − 1 of the hypothesis of Theorem A. Inside a plane it is equivalent, by a duality, to "every 3-subnet is special" (its F_p-relation space has dimension 3). The case k = 3, which Moorhouse proved, gives only the upper bound dim ≤ 3. For every order 4p this weaker assumption is enough (Theorem C). Unconditionally, a plane of order 20, if it exists, has on every line at least 374 non-special triples of points among 1330 (n = 12: 78 of 286, n = 28: 1083 of 3654); for order 4p the proportion is asymptotically at least 1/3 (Corollary 6.8 = Corollary 10.5). Whether these bounds are sharp is open. Theorem D has the same assumption and weakens the hypothesis of Theorem B in the same way for other m; for m = 4 (p > 80) it is contained in Theorem C. Orders 8p and 9p are outside Moorhouse's own consequence, and for them Theorem D needs p > 3845.9 and p > 11602.4.
 
-> **Status.** **Not peer reviewed.** All confidence figures are our own estimates after independent re-derivation and re-computation. Confidence in Theorem A: **88%**. For the orders computed in detail it is **n = 12: 88%, n = 20: 90%, n = 28: 90%**. Confidence in Theorem B: **88%**. Confidence in Theorem C: **88%** (its new step, Theorem U: n = 12, 20: 93%, n = 28: 90%, p ≥ 11: 92%). Confidence in Theorem D: **90%** (its new steps: the reduction of the independent type to (*) for p > 5m³/4: 94%; (*) impossible for p > W(m): 95%). Every finite step was done by computer with at least two independent implementations that agree, except the LP for the k = 2 patterns in Theorem U (one implementation, with exact Farkas certificates and an integer re-check); everything else is by hand. The proofs of Theorem D and of Theorem U for p ≥ 11 are by hand; their intermediate statements were checked by computer on small p, and the values W(m) were computed by two independent programs.
-> Confidence in the unconditional counts (Corollary 10.5: 78, 374, 1083): **95%** given Theorem U (which itself has 93% for n = 12, 20 and 90% for n = 28).
+> **Status.** **Not peer reviewed.** All confidence figures are our own estimates after independent re-derivation and re-computation. **Theorems A and C for n = 12 and n = 20 are machine-checked (Lean 4); the remaining trust is in the definitions listed in [`lean-orders-12-20/README.md`](lean-orders-12-20/README.md).** The other cases are proved by hand and by computer, as follows. Confidence in Theorem A for all orders 4p: **88%**; for n = 28, computed in detail: **90%**. Confidence in Theorem B: **88%**. Confidence in Theorem C: **88%** for all orders 4p (its new step, Theorem U: n = 12, 20: machine-checked (Lean 4) for 4-nets inside a projective plane; n = 28: 90%, p ≥ 11: 92%). Confidence in Theorem D: **90%** (its new steps: the reduction of the independent type to (*) for p > 5m³/4: 94%; (*) impossible for p > W(m): 95%). Every finite step was done by computer with at least two independent implementations that agree, except the LP for the k = 2 patterns in Theorem U (one implementation, with exact Farkas certificates and an integer re-check); everything else is by hand. The proofs of Theorem D and of Theorem U for p ≥ 11 are by hand; their intermediate statements were checked by computer on small p, and the values W(m) were computed by two independent programs.
+> Confidence in the unconditional counts (Corollary 10.5: 78, 374, 1083): **95%** given Theorem U (which is machine-checked (Lean 4) inside a plane for n = 12, 20 and has 90% for n = 28).
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
-Moorhouse's own consequence of his conjecture covers planes of squarefree order and of order n ≡ 2 (mod 4). No order 4p is of either kind. Theorem B gives orders outside that consequence exactly when m is not squarefree and m ≢ 2 (mod 4) (m = 4, 8, 9, 12, 16, …). As far as we know these results are not covered by that consequence. We have not read every paper on the subject, so we do not claim that they are new.
+Moorhouse's own consequence of his conjecture (1991, Theorem 5.1) covers planes of squarefree order and of order n ≡ 2 (mod 4). No order 4p is of either kind. Theorem B gives orders outside that consequence exactly when m is not squarefree and m ≢ 2 (mod 4) (m = 4, 8, 9, 12, 16, …). As far as we know these results are not covered by that consequence. We have not read every paper on the subject, so we do not claim that they are new.
 
 ## The hypothesis
 
-Moorhouse's conjecture (1991), as stated in his slides *p-Ranks of Nets*:
+**The original conjecture** (Moorhouse 1991, [Conjecture 1.1](https://ericmoorhouse.org/pub/loop1.pdf)):
 
-> If p ∥ n then rank_p N_k − rank_p N_{k−1} ≥ n − k + 1.
+> Let N_k be any k-net of order n, and let N_{k−1} be any (k − 1)-subnet thereof. If p is any prime such that p² ∤ n, then rank_p N_k − rank_p N_{k−1} ≥ n − k + 1.
 
-Here N_k is a k-net of order n, N_{k−1} is a (k−1)-subnet, and rank_p is the F_p-rank of the point–line incidence matrix. The prime-order version (Moorhouse 2010, Conjecture 1.3) says explicitly that N_{k−1} is *any* (k−1)-subnet. The slides do not say so for the p ∥ n version, and we have not been able to read the 1991 paper. So we state exactly what we assume:
+Here rank_p is the F_p-rank of the point–line incidence matrix. The paper notes that one may assume p ∥ n, and that the conjecture is posed for any net, completable to an affine plane or not. In this generality it is **false** for n = 10, p = 2: Howard and Myrvold found a 4-net of order 10 with 2-rank 34 whose 3-subnets have 2-rank 28, a difference of 6 instead of at least 7. We recomputed these ranks from the Latin squares on [Moorhouse's web page](https://ericmoorhouse.org/pub/howard_myrvold.html). According to that page this 4-net does not extend to a 5-net, so it does not lie in an affine plane.
+
+**The revised conjecture** (nets completable to affine planes), from [Moorhouse's web page of December 2009](https://ericmoorhouse.org/pub/howard_myrvold.html):
+
+> Let N be a k-net of order n, and assume p is a prime sharply dividing n (i.e. n is divisible by p but not by p²). Assume that N is completable to an (n+1)-net, i.e. an affine plane of order n. Then for every (k−1)-subnet N' of N, we have rank_p(N) − rank_p(N') <= n−k+1.
+
+We quote the sign "<=" as printed. We read it as a misprint for ≥, since the page calls the statement a special case of the original conjecture. The sign makes no difference here: with either sign, for all k, every difference is equal to n − k + 1 ([`notes/codes.md`](notes/codes.md), Remark 1.6). The Howard–Myrvold net is not a counterexample to the revised conjecture, and we know of none.
+
+What we use is:
 
 > **Hypothesis M(n, p).** For every affine plane of order n, every set K of its parallel classes with 2 ≤ |K| ≤ n, and every i ∈ K:
 > rank_p(K) − rank_p(K ∖ {i}) ≥ n − |K| + 1.
 
-This is the conjecture for p and n, used only for nets inside an affine plane of order n, with any (k−1)-subnet, and only for k ≤ n.
+For p ∥ n this is equivalent to the revised conjecture for p and n: the two cases left out, k = 1 and k = n + 1, are trivial (the difference is n, and is at least 0).
+
+**This is not an easier form of the existence problem.** By Theorem A, for (n, p) = (12, 3) and (20, 5) the revised conjecture is equivalent to the non-existence of a projective plane of order n: if there is no plane, it holds vacuously.
 
 ## How the proof goes
 
@@ -66,12 +76,12 @@ The chain needs only p ∥ n and m ≥ 2. It does not need p ≥ 5.
 | n = 12, 20, 28: shapes of the multiplicities (LP), coordinates and search | computer, at least two independent implementations; exact Farkas certificates for 12 and 28; CP-SAT, CaDiCaL and a separate DFS; controls of orders 25 and 9 find genuine 4-nets | 95–99% |
 | Lemma B, Theorem G' | by hand | 95% |
 | m = 4, 11 ≤ p ≤ 211 | computer, two implementations; exact certificates | 95% |
-| **Theorem A** (all 4p) | | **88%** (n = 12: 88%, 20: 90%, 28: 90%) |
+| **Theorem A** (all 4p) | | **88%** (n = 28: 90%); n = 12, 20: machine-checked (Lean 4) |
 | **Theorem B** | | **88%** |
-| Theorem U: the independent type (support patterns, linear patterns, n = 28 patterns with k = 2, 3) | by hand; support patterns by two independent programs; LP, CP-SAT and exact Farkas certificates | n = 12, 20: 93%; n = 28: 90% |
+| Theorem U: the independent type (support patterns, linear patterns, n = 28 patterns with k = 2, 3) | by hand; support patterns by two independent programs; LP, CP-SAT and exact Farkas certificates | n = 12, 20: machine-checked (Lean 4) inside a projective plane; n = 28: 90% |
 | the case k = n − 1 ⇔ all 3-subnets special; net statement; counts | by hand | 95% |
 | Theorem U for m = 4, p ≥ 11: degree of h_s mod p is 0 or k/2, degree k/2 impossible (DFT on H), shapes X, Π, IV excluded by a count | by hand; intermediate statements checked by computer for small p | 92% |
-| **Theorem C** (all n = 4p, case k = n − 1 only) | | **88%** |
+| **Theorem C** (all n = 4p, case k = n − 1 only) | | **88%**; n = 12, 20: machine-checked (Lean 4) |
 | independent type ⇒ (*) for p > max(m⁵, 8m⁴): bound on k, sum-of-lines shape, k ≥ 2 excluded, k = 1 reduced | by hand; valuation bound and sum-of-lines shape checked by computer for p ≤ 17 | 95% |
 | independent type ⇒ (*) for p > 5m³/4: h_s constant mod p, sum-of-lines shape for p > m², k ≥ 2 excluded by counts | by hand | 94% |
 | (*) impossible for p > W(m) (shortest lattice vector + Lemma B) | by hand; W(m) over all multiplicity types by two independent programs (m ≤ 20; one program up to m = 30) | 95% (m ≤ 9) |
@@ -79,7 +89,7 @@ The chain needs only p ∥ n and m ≥ 2. It does not need p ≥ 5.
 | **Theorem D** (Theorem U for every m and p > max(5m³/4, W(m)), case k = n − 1 only) | | **90%** |
 | unconditional counts: at least 78, 374, 1083 non-special triples on every line (n = 12, 20, 28; Cor. 10.5) | by hand from Theorem U and Lemma 2.3; numbers by exact computation, two independent programs | 95% (given Theorem U) |
 
-The main uncertainty, the same in all cases, is the exact wording of the 1991 conjecture. We handle it by stating Hypothesis M explicitly. Details are in [`notes/assembly.md`](notes/assembly.md), §4.2.
+For n = 12 and n = 20, Theorems A and C are machine-checked (Lean 4); the remaining trust is in the definitions listed in [`lean-orders-12-20/README.md`](lean-orders-12-20/README.md). The percentages in the table refer to the hand proofs and the separate computations. We have compared Hypothesis M with the text of the 1991 paper and of the 2009 web page (see above). Details are in [`notes/assembly.md`](notes/assembly.md), §4.2.
 
 ## Contents
 
@@ -100,9 +110,12 @@ The main uncertainty, the same in all cases, is the exact wording of the 1991 co
 
 ## Literature: what we read
 
-- **G. E. Moorhouse**, *p-Ranks of Nets* (slides), [ericmoorhouse.org/slides/quasigp.pdf](https://ericmoorhouse.org/slides/quasigp.pdf). **Read.** We take from it the statement of the conjecture, its consequence for squarefree n and n ≡ 2 (mod 4), and the cases where it is known.
+- **G. E. Moorhouse**, *p-Ranks of Nets* (slides), [ericmoorhouse.org/slides/quasigp.pdf](https://ericmoorhouse.org/slides/quasigp.pdf). **Read.** It restates the 1991 conjecture for p ∥ n, with its consequence for squarefree n and n ≡ 2 (mod 4), and lists cases where it is known.
 - **G. E. Moorhouse**, *Codes of nets and projective planes*, Contemp. Math. 523 (2010), [ericmoorhouse.org/pub/4nets.pdf](https://ericmoorhouse.org/pub/4nets.pdf). **Read.** It treats only nets of prime order. We use its Lemma 3.5, after checking that the proof works for any order, and quote its Conjecture 1.3 for the word "any".
-- **G. E. Moorhouse**, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991) 7–29. **Not read.** It is the source of the conjecture; we know it only through the slides.
+- **G. E. Moorhouse**, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991) 7–29, [ericmoorhouse.org/pub/loop1.pdf](https://ericmoorhouse.org/pub/loop1.pdf) (the author's version). **Read in part**: the introduction with Conjecture 1.1, the definition of the code and the p-rank (§2), and Theorem 5.1 with the rank argument in its proof (§5).
+- **G. E. Moorhouse**, *On codes of Bruck nets and projective planes*, in *Coding Theory, Design Theory, Group Theory* (Marshall Hall Conference), Wiley, 1993, 237–242, [ericmoorhouse.org/pub/dp.pdf](https://ericmoorhouse.org/pub/dp.pdf). **Read in part**: the introduction. Its "Main Conjecture" is the 1991 conjecture stated for p ∥ n, with "any (k − 1)-subnet" explained as omitting one of the k parallel classes.
+- **G. E. Moorhouse**, *The Howard–Myrvold 4-net of order 10*, web page, revised December 2009, [ericmoorhouse.org/pub/howard_myrvold.html](https://ericmoorhouse.org/pub/howard_myrvold.html). **Read.** Source of the revised conjecture and of the Latin squares of the counterexample.
+- **L. Howard, W. Myrvold**, *A counterexample to Moorhouse's conjecture on the rank of nets*, Bull. Inst. Combin. Appl. 60 (2010) 101–105. **Not read**; we rely on the author's web page (Moorhouse, above) and our own recomputation of the ranks.
 - **E. F. Assmus Jr., J. D. Key**, *Designs and their Codes*, Cambridge Univ. Press, 1992, Ch. 6. **Not read.** The facts we need (Prop. 1.1) are proved in [`notes/codes.md`](notes/codes.md) without it.
 
 No PDF of these works is included in this repository.

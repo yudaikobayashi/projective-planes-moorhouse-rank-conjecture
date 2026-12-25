@@ -175,6 +175,6 @@ Independent checks ([`code/independent/`](../code/independent/)):
 
   For (13, 4, 4) the one-direction conditions of `valuation_check.py` still allow h that are non-constant mod p; none of them occurs in an admissible N.
 
-**Confidence.** Theorem 7.8: **95%**. Theorem 7.9 (Theorem U for every m), Corollary 7.10 and Theorem D: **90%**, including what they use from Lemma 6.1, Proposition 3.2, Lemma B, Theorem G', Lemma 2.3 and Proposition 6.7. These are our own estimates after independent re-derivation and re-computation; not peer reviewed. Theorem D states its hypothesis explicitly, so the question about the wording of the 1991 conjecture (README) does not affect it beyond what is said there.
+**Confidence.** Theorem 7.8: **95%**. Theorem 7.9 (Theorem U for every m), Corollary 7.10 and Theorem D: **90%**, including what they use from Lemma 6.1, Proposition 3.2, Lemma B, Theorem G', Lemma 2.3 and Proposition 6.7. These are our own estimates after independent re-derivation and re-computation; not peer reviewed.
 
 During the re-check no gap was found. Three small points were adjusted in this write-up: the bound k ≤ 3m² was sharpened to k < 2.74m² (Proposition 7.4); in the remark after Proposition 7.5, p > 2m suffices (the working notes had p > m²); and the letter R, which the working notes used for the rule (R), for the values r² and for the set A_1^{23}, is now used only for the rule.

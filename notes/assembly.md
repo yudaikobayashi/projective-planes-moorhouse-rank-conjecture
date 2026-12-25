@@ -6,7 +6,7 @@
 rank_p(K) − rank_p(K ∖ {i}) ≥ n − |K| + 1,
 where rank_p is the F_p-rank of the point–line incidence matrix of the net formed by the classes in K.
 
-This is Moorhouse's conjecture for p ∥ n, restricted to nets inside an affine plane of order n, with N_{k−1} any (k−1)-subnet and k ≤ n.
+For p ∥ n this is equivalent to Moorhouse's revised conjecture (nets completable to affine planes; his web page of December 2009) for n and p; see [`codes.md`](codes.md), §1.4.
 
 **Theorem 4.1 (the chain).** Let n = pm with p an odd prime, p ∥ n and m ≥ 2. Suppose Lemma X holds for (p, m), that is: every 4-net of order n whose four 3-subnets are special over F_p and which has dim N = 6 is of coherent type. If Hypothesis M(n, p) holds, then there is no projective plane of order n.
 
@@ -49,7 +49,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 |---|---|---|---|
 | Prop. 1.1 | dim C, H = C^⊥, H ⊂ H^⊥ | by hand (Smith normal form) | 99% |
 | Lemma 1.2, Thm. 1.3 | class sums vanish; duality δ(K) = δ(K^c) | by hand; checked on PG(2, q), q ≤ 9, and on the Hall plane of order 9 and its dual | 98% |
-| Prop. 1.5 | M(n, p) ⇒ (E) | by hand | 97% (given the wording of M) |
+| Prop. 1.5 | M(n, p) ⇒ (E) | by hand | 97% |
 | Lemma 2.1, Prop. 2.5 | balanced components; types coherent / I / II_v | by hand | 97% |
 | Lemma 2.3 | pairwise coherent classes ≤ min(p, m) − 1 | by hand; the bound is attained for n = 20 and n = 12 | 97% |
 | Lemma 3.1 | Moorhouse's Lemma 3.5 for any order | by hand, compared with the paper | 99% |
@@ -63,7 +63,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Prop. 6.2 | support patterns of the independent type, p = 3, 5, 7 | computer, two independent implementations | |
 | Prop. 6.3, §6.5 | linear patterns ⇒ (*) in every direction; contradiction for n = 12, 20, 28 | by hand; multisets enumerated; Prop. 3.3 for n = 28 | |
 | §6.5, n = 28 | patterns with k = 3 (flat; Cauchy–Davenport) and k = 2 (49 crosses, 147 parallel pairs) | by hand; enumeration, LP, CP-SAT, exact Farkas certificates | |
-| Theorem 6.5 (U) | four special 3-subnets ⇒ coherent, n = 12, 20, 28 | | 93% (n = 12, 20), 90% (n = 28) |
+| Theorem 6.5 (U) | four special 3-subnets ⇒ coherent, n = 12, 20, 28 | | n = 12, 20: machine-checked (Lean 4) inside a projective plane; 90% (n = 28) |
 | Cor. 6.6, Prop. 6.7 | net statement; the case \|K\| = n − 1 ⇔ all 3-subnets special | by hand | 95% |
 | Lemmas 7.1–7.3, Prop. 7.4 | moments, valuation, lower bound for E; k < 2.74m² for p > 8m⁴ | by hand; Lemmas 7.2, 7.3 checked by computer for p ≤ 17 | |
 | Prop. 7.5 | sum-of-lines shape for p > 8m⁴ | by hand; checked by computer for p ≤ 13 | |
@@ -82,7 +82,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Lemma 10.1, Prop. 10.2 | (F1)–(F4); every 6 classes contain ≥ 4 non-special triples, every 7 classes ≥ 7 | by hand; minima and attainment by computer, two independent programs | 96% |
 | Thm. 10.3, Cor. 10.5 (= Cor. 6.8) | a plane of order 12, 20, 28 has ≥ 78, 374, 1083 non-special triples on every line (unconditional; sharpness open) | by hand; exact computation, two independent programs | 95% (given Theorem U) |
 
-**Overall confidence.** Theorem A for all orders 4p: 88%. Within it, the orders computed in detail: n = 20: 90%, n = 12: 88%, n = 28: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. The main remaining uncertainty, common to all cases, is the exact wording of Moorhouse's 1991 conjecture: we do not know whether it is stated for every (k−1)-subnet, so we state the hypothesis we use explicitly. The next largest is the hand argument of Proposition 3.2.
+**Overall confidence.** Theorems A and C for n = 12 and n = 20 are machine-checked (Lean 4); the remaining trust is in the definitions listed in [`lean-orders-12-20/README.md`](../lean-orders-12-20/README.md). Theorem A for all orders 4p: 88%; for n = 28, computed in detail: 90%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. Hypothesis M has been compared with the text of the 1991 paper and of the 2009 web page ([`codes.md`](codes.md), §1.4). For the orders not checked in Lean, the main remaining uncertainty is the hand argument of Proposition 3.2.
 
 **Known results.** Whether planes of order 12, 20, 28, 44, … exist is open. Theorem A is conditional on the hypothesis, so it does not conflict with any known result. The hypothesis is consistent with the examples we computed: the product net of order 12 and group nets of order 20 (§2.5, §3.6).
 
