@@ -96,7 +96,7 @@ The main uncertainty, the same in all cases, is the exact wording of the 1991 co
 - [`notes/assembly.md`](notes/assembly.md): the chain (Theorem 4.1), Theorems A, B, C and D, a table of methods and confidence, other orders, numbering.
 - [`code/author/`](code/author/): the author's programs and logs.
 - [`code/independent/`](code/independent/): the independent re-implementations and checks.
-- [`lean-order-12/`](lean-order-12/): a Lean 4 / Mathlib proof of Theorems A and C for n = 12 (p = 3), with Lemma X and Theorem U for this order; the SAT and LP steps are checked inside the Lean kernel. The theorems are conditional on the hypothesis, as above; p ≥ 5 is not formalised.
+- [`lean-orders-12-20/`](lean-orders-12-20/): a Lean 4 / Mathlib proof of Theorems A and C for n = 12 (p = 3) and n = 20 (p = 5), with Lemma X and Theorem U for these orders; the SAT and LP steps are checked inside the Lean kernel. The theorems are conditional on the hypothesis, as above: they do not prove that planes of order 12 or 20 do not exist. n = 28 and the general order 4p are not formalised.
 
 ## Literature: what we read
 

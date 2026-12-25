@@ -1,4 +1,4 @@
-import MC.TheoremU
+import MC
 #print axioms MC.ProjectivePlane.theoremA
 #print axioms MC.ProjectivePlane.theoremC
 #print axioms MC.ProjectivePlane.theoremA_12
@@ -21,3 +21,15 @@ import MC.TheoremU
 #print MC.ProjectivePlane.CoherentType
 #print MC.ProjectivePlane.netRank
 #print MC.ProjectivePlane
+-- order 20
+#print axioms MC.LP5.lp_main
+#print axioms MC.Pat5.pattern
+#print axioms MC.Star5.prop35
+#print axioms MC.ProjectivePlane.lemmaX_20
+#print axioms MC.ProjectivePlane.theoremU_20
+#print axioms MC.ProjectivePlane.theoremA_20_final
+#print axioms MC.ProjectivePlane.theoremC_20_final
+#check @MC.ProjectivePlane.lemmaX_20
+#check @MC.ProjectivePlane.theoremU_20
+#check @MC.ProjectivePlane.theoremA_20_final
+#check @MC.ProjectivePlane.theoremC_20_final
