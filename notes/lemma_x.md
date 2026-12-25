@@ -142,7 +142,7 @@ There are four programs, two of them written independently of the author's:
 | independent [`net12_sat.py`](../code/independent/net12_sat.py) | the same model, clauses written by hand | CaDiCaL (PySAT) | contradiction in all 16 cases |
 
 **Controls.**
-- Order 9 (p = 3, m = 3, g = J): the same encodings find assignments in 12 of the 16 cases, and each is checked to be a 4-net. The 4 cases with λ_1κ_2 = λ_2κ_1 give a contradiction. The author's `starg.py 3 111` and the independent `net12.py ctrl9` / `net12_sat.py` agree case by case.
+- Order 9 (p = 3, m = 3, g = J): the same encodings find assignments in 12 of the 16 cases, and each is checked to be a 4-net. The 4 cases with κ_1 = κ_2 and λ_1 = λ_2 give a contradiction. The author's `starg.py 3 111` and the independent `net12.py ctrl9` / `net12_sat.py` agree case by case.
 - Order 12 without the pair (3, 4): assignments exist ([`net12.py ctrldrop`](../code/independent/net12.py)).
 - A real 4-net of order 12 that satisfies the hypotheses of Lemma X: the direct product of 4 classes of AG(2, 4) and 4 classes of AG(2, 3). Over F_3 its four 3-subnets are special and dim N = 6, and it is of coherent type, as Lemma X says ([`prodnet.py`](../code/independent/prodnet.py)). In it, classes 3 and 4 are coherent with respect to 1, 2, which attains the bound min(3, 4) − 1 = 2 of Lemma 2.3.
 
