@@ -115,6 +115,8 @@ The author's working notes also exclude the cross by hand, with Bessel's inequal
 
 *Proof.* Types I and II_v are excluded by Lemma 6.1, the independent type by §6.5. ∎
 
+For prime order the corresponding statement is Moorhouse 2010, Theorem 3.8: a 4-net of prime order whose four 3-subnets are cyclic is Desarguesian.
+
 **Control.** The group 4-net of order 12 on G = Z_3 × Z_2² with classes x, y, x + y, x + θ(y) (θ = −1 on Z_3 and an element of order 3 on Z_2²) has four special 3-subnets over F_3, dim N = 6 and dim V = 2 (coherent). Rules (F1), (F2), (R) hold, the supports are lines, T is one projective line, and on T all four components are constant ([`control_coherent.py`](../code/independent/control_coherent.py)). So the argument keeps coherent nets through the "ψ constant" branch of Proposition 6.3(b), and the contradiction arises only for the independent type.
 
 ## 6.6 Consequences

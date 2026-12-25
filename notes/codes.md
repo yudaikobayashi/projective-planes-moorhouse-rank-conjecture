@@ -39,7 +39,7 @@ The constant relations (g constant c_i on X_i with Σ c_i = 0) form a subspace o
 
 For a relation g let s_i = Σ_{ℓ∈X_i} g(ℓ) (and s_i = 0 for i ∉ K).
 
-**Lemma 1.2.** If ∅ ≠ K ⊊ I and g ∈ N_K, then s_i = 0 for every i. Consequently g, extended by 0 to all other lines (including ℓ_∞), lies in H, and
+**Lemma 1.2** (for nets of prime order p and k ≤ p: Moorhouse 2010, Theorem 3.4)**.** If ∅ ≠ K ⊊ I and g ∈ N_K, then s_i = 0 for every i. Consequently g, extended by 0 to all other lines (including ℓ_∞), lies in H, and
 
 N_K = V_K := { f ∈ H : f vanishes outside ∪_{i∈K} X_i }.
 
@@ -70,7 +70,7 @@ Without p ∥ n the same argument gives d'(K^c) − d(K) = (n + 1 − k)n − di
 
 *Proof.* A single class has no relation (each point is on one line of it), so δ = 0 for |K| = 1; for two classes the relations are the constants, δ = 0. Apply Theorem 1.3. ∎
 
-So the last step of Moorhouse's conjecture (below) holds inside any plane, without assumption. We have not found Theorem 1.3 in the papers we read, but it is a direct consequence of self-orthogonality and may well be known.
+So the last step of Moorhouse's conjecture (below) holds inside any plane, without assumption. We have not found Theorem 1.3 in the papers we read, but it is a direct consequence of self-orthogonality and may well be known. In particular, Dougherty, *Nets and their codes* (1993), which studies the code of a net, its hull and their duals, was not consulted (we could not obtain it).
 
 **Checks** (code: [`code/author/chk_dual.py`](../code/author/chk_dual.py), [`code/independent/duality_check.py`](../code/independent/duality_check.py)). From incidence matrices, independently of the proof: PG(2, q) for q = 2, 3, 4, 5, 7, 8, 9, the Hall plane of order 9 and its dual (all K for small n, many K and several points X for order 9; 11253 + 4092 sets K for the Hall plane and its dual). In every case the general duality holds, N_K = V_K' (the C^⊥ version) for 1 ≤ k ≤ n, and for p ∥ n the formula of Theorem 1.3. The general duality was tested on non-Desarguesian planes; the p ∥ n case only on PG(2, p) and AG(2, p), since no other plane with p ∥ n, n ≠ p is known.
 
@@ -105,7 +105,7 @@ We use (E) only for |K| = 3 and |K| = 4, but proving it for those needs the whol
 
 ## 1.5 First consequences of (E)
 
-For |K| = 3, (E) says dim N_K = 3: besides the 2-dimensional space of constant relations there is one more relation. Equivalently its loop has Z_p as a quotient (rank_p of a 3-net is 3n − 2 − e, where p^e is the largest elementary abelian p-quotient of its loop; here e ≤ 1). We call such a 3-net **special**; see [`nets.md`](nets.md), §2.1. So under (E) (the last two items are for n = 20 only, as illustrations):
+For |K| = 3, (E) says dim N_K = 3: besides the 2-dimensional space of constant relations there is one more relation. Equivalently its loop has Z_p as a quotient (rank_p of a 3-net is 3n − 2 − e, where p^e is the largest elementary abelian p-quotient of its loop: Moorhouse 1991, Theorem 4.2; here e ≤ 1). We call such a 3-net **special**; see [`nets.md`](nets.md), §2.1. So under (E) (the last two items are for n = 20 only, as illustrations):
 
 - every 3-subnet of the affine plane is special;
 - for n = 20 the 3-net's loop maps onto Z_5 with kernel a normal subloop of order 4; the cosets give 25 Latin subsquares of order 4, each containing an intercalate (a 2 × 2 subsquare), which is a quadrangle with collinear diagonal points, i.e. a Fano subplane. So every point of ℓ_∞ with every 3 classes gives at least 100 Fano subplanes;

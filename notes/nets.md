@@ -6,7 +6,7 @@ For f : X → F_p put S(f) = Σ_{x∈X} ζ^{f(x)}, ζ = e^{2πi/p}. A function f
 
 ## 2.1 Relations of 3-nets
 
-**Lemma 2.1.** Let (f_1, f_2, f_3) be a relation of a 3-net of order n. Either all three f_i are constant, or all three are balanced.
+**Lemma 2.1** (for prime order: Moorhouse 2010, Theorem 3.3 and its proof; for general order it also follows from Moorhouse 1991, Theorem 4.2)**.** Let (f_1, f_2, f_3) be a relation of a 3-net of order n. Either all three f_i are constant, or all three are balanced.
 
 *Proof.* If f_1 is constant, then f_2(L_2 P) + f_3(L_3 P) is constant; the points of one class-2 line meet every class-3 line, so f_3 is constant, and likewise f_2. Now suppose none is constant. Summing ζ^{f_1 + f_2} over the points (a bijection with X_1 × X_2) gives S(f_1)S(f_2) = Σ_P ζ^{−f_3(L_3 P)} = n·conj(S(f_3)), and cyclically. Taking absolute values, |S_1||S_2| = n|S_3| and |S_1||S_3| = n|S_2|; multiplying, |S_1|²|S_2||S_3| = n²|S_2||S_3|. Since f_1 is not constant, |S_1| < n, so S_2 S_3 = 0, and then the three equations force S_1 = S_2 = S_3 = 0. The same holds for the relation c(f_1, f_2, f_3), c ∈ F_p^*, so all S(cf_i) = 0 and each f_i is balanced. ∎
 

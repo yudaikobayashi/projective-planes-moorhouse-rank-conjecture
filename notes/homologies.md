@@ -6,11 +6,13 @@
 
 A homology ≠ 1 fixes only the lines through C and the line a. So on the lines through y_i other than a, H has two orbits: {y_iC} and the other n − 1 lines. An H-invariant relation takes a value α_i on y_iC and β_i on the other lines of class i. The point C gives α_1 + α_2 + α_3 = 0. A point P ≠ C on y_jC gives α_j + Σ_{i≠j} β_i = 0. A point P with CP ∩ a ∉ {y_1, y_2, y_3} (there is one, as n + 1 > 3) gives β_1 + β_2 + β_3 = 0. Hence α_j = β_j for all j and the relation is constant on each class. So R = T. ∎
 
-**Lemma 11.0** (the case |K| = 3, self-contained). Let p ∥ n. The F_p-relation space R of a 3-net of order n has dim R = 2 + dim Hom(L, F_p) ≤ 3, where L is a loop coordinatising the net.
+**Lemma 11.0** (Moorhouse 1991, Theorem 4.2; proof included for completeness). Let p ∥ n. The F_p-relation space R of a 3-net of order n has dim R = 2 + dim Hom(L, F_p) ≤ 3, where L is a loop coordinatising the net.
 
 *Proof.* Coordinatise the net by a loop L (identity e) so that the lines of the three classes are indexed by L and the point (x, y) lies on the lines x, y, xy. A relation is (f, g, h) with f(x) + g(y) + h(xy) = 0 for all x, y. With y = e and x = e: h(x) = −f(x) − g(e) and h(y) = −g(y) − f(e). Substituting, φ := h − h(e) satisfies φ(xy) = φ(x) + φ(y), i.e. φ ∈ Hom(L, F_p), and (f, g, h) is determined by φ and the constants (f(e), g(e)) subject to one linear condition: dim R = 2 + dim Hom(L, F_p). If φ_1, φ_2 were linearly independent, (φ_1, φ_2) : L → F_p² would be onto (its image is a subgroup not contained in a line), and its fibres, the cosets of its kernel, all have the same size, so p² | n. ∎
 
 The proof of 11.1 needs dim R ≤ 3: otherwise H could act on R/T through a non-trivial irreducible F_p-representation (of dimension ord_{n−1}(p) when n − 1 is prime).
+
+An earlier result of the same kind is Moorhouse 1991, Corollary 4.3: a 3-net of order n ≡ 2 (mod 4) that extends to a 4-net has 2-rank 3n − 2, i.e. it is not special for p = 2. We did not find Proposition 11.1 in the literature we searched.
 
 **Check** ([`code/author/homology_3net_check.py`](../code/author/homology_3net_check.py), log next to it). In PG(2, p), p = 3, 5, 7, 11 (where Hom(H, F_p^*) ≠ 1, so 11.1 does not apply): dim R = 3, and the H-invariant relations are exactly the constant ones (dimension 2), as the orbit computation in the proof says; the non-constant relation is the linear one, on which H acts by a non-trivial character. dim R = 2 + dim Hom(L, F_p) for Z_n (n ≤ 18, p | n) and Z_3 × Z_3 (dim R = 4, allowed since 9 | n).
 
