@@ -1,0 +1,3 @@
+PG(2,7): rank+d=n|K| ok; HypM=True; HypMn1=True; 4-sets checked=70; (d(K4), dim span t mod CC)={(6, 2)}; TheoremU/LemmaX hold=True
+PG(2,3): rank+d=n|K| ok; HypM=True; HypMn1=True; 4-sets checked=1; (d(K4), dim span t mod CC)={(6, 2)}; TheoremU/LemmaX hold=True
+PG(2,5): rank+d=n|K| ok; HypM=True; HypMn1=True; 4-sets checked=15; (d(K4), dim span t mod CC)={(6, 2)}; TheoremU/LemmaX hold=True

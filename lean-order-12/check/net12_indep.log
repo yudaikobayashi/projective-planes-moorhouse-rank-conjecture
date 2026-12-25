@@ -1,0 +1,34 @@
+9 (1, 1, 1, 1) INFEASIBLE
+9 (1, 1, 1, 2) FEASIBLE(verified 4-net)
+9 (1, 1, 2, 1) FEASIBLE(verified 4-net)
+9 (1, 1, 2, 2) INFEASIBLE
+9 (1, 2, 1, 1) FEASIBLE(verified 4-net)
+9 (1, 2, 1, 2) FEASIBLE(verified 4-net)
+9 (1, 2, 2, 1) FEASIBLE(verified 4-net)
+9 (1, 2, 2, 2) FEASIBLE(verified 4-net)
+9 (2, 1, 1, 1) FEASIBLE(verified 4-net)
+9 (2, 1, 1, 2) FEASIBLE(verified 4-net)
+9 (2, 1, 2, 1) FEASIBLE(verified 4-net)
+9 (2, 1, 2, 2) FEASIBLE(verified 4-net)
+9 (2, 2, 1, 1) INFEASIBLE
+9 (2, 2, 1, 2) FEASIBLE(verified 4-net)
+9 (2, 2, 2, 1) FEASIBLE(verified 4-net)
+9 (2, 2, 2, 2) INFEASIBLE
+order 9 {'INFEASIBLE': 4, 'FEASIBLE(verified 4-net)': 12}
+12 (1, 1, 1, 1) INFEASIBLE
+12 (1, 1, 1, 2) INFEASIBLE
+12 (1, 1, 2, 1) INFEASIBLE
+12 (1, 1, 2, 2) INFEASIBLE
+12 (1, 2, 1, 1) INFEASIBLE
+12 (1, 2, 1, 2) INFEASIBLE
+12 (1, 2, 2, 1) INFEASIBLE
+12 (1, 2, 2, 2) INFEASIBLE
+12 (2, 1, 1, 1) INFEASIBLE
+12 (2, 1, 1, 2) INFEASIBLE
+12 (2, 1, 2, 1) INFEASIBLE
+12 (2, 1, 2, 2) INFEASIBLE
+12 (2, 2, 1, 1) INFEASIBLE
+12 (2, 2, 1, 2) INFEASIBLE
+12 (2, 2, 2, 1) INFEASIBLE
+12 (2, 2, 2, 2) INFEASIBLE
+order 12 {'INFEASIBLE': 16}
