@@ -22,6 +22,11 @@ Python 3 (tested with 3.12), `numpy`, `scipy` (HiGHS LP), `ortools` (CP-SAT); `c
 | `cand7b.py` | reads `cand7.pkl` (run `cand7.py` first) and sorts the survivors by the factorisation of M | theorem_u_4p.md, §8.6 (control) | `cand7b.log` |
 | `count_bound.py` | the first form of the counting bound (exact rationals): largest number of special triples, n = 12, 20, 28 | counts.md, Remark 10.4 | `count_bound.log` |
 | `local_counts.py t c [tl]` | the least number of non-special triples among t classes under the closure rules (a), (b) (CP-SAT) | counts.md, Prop. 10.2 | `local_counts.log` |
+| `v_lp3.py` | Theorem V, k = 1 and k = 2: LP for the distributions of ψ_1, …, ψ_4, no normalisation (also writes `lp3_feasible.txt`, not included) | theorem_v.md, Thm. 12.1 | `v_lp3.log` |
+| `v_verify_k.py` | the support triples (cosets of H), homometric pairs, k = 2 with integers | theorem_v.md, Thm. 12.1 | `v_verify_k.log` |
+| `v_k1_sat.py [25]`, `v_k1_sat2.py [25]` | the last case k = 1: search in two encodings (CP-SAT; CaDiCaL, needs `python-sat`); 25: control of order 25 | theorem_v.md, Thm. 12.1 | `v_k1_sat.log` |
+| `v_ctrl_real.py` | control: group nets on Z_5 × Z_2² | theorem_v.md, §12.4 | `v_ctrl_real.log` |
+| `v_maxspecial.py m`, `v_aab_check.py` | largest number of special triples on m points under the two rules; the configuration with 657 | theorem_v.md, §12.3 | `v_counts.log` |
 
 Results:
 

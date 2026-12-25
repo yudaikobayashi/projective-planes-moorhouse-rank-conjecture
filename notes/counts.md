@@ -76,9 +76,11 @@ are not special. Applied to the dual plane, the same holds for the triples of li
 
 *Proof.* Theorem 10.3 with N = n + 1 and c = 2, 3, 3. The left-hand side is convex in s and the right-hand side 3(C(N, 3) − s)(N − 3) is linear, so the admissible s form an interval [0, s_max]; exact computation gives s_max = 208, 956, 2571. ∎
 
+For n = 20 the bound 374 is an earlier bound: Corollary 12.5 ([`theorem_v.md`](theorem_v.md)) gives **532**. The bounds for n = 12 and 28 are unchanged.
+
 **Asymptotics.** Write σ = s/C(N, 3) and t = 1 − σ. Since 3C(N, 3)/P = N − 2, for fixed c and N → ∞ the inequality becomes σ²/2 + t² ≤ t, i.e. (3t − 1)(t − 1) ≤ 0, so t ≥ 1/3 − o(1). By Theorem 8.4, (U) holds with c = 3 for every n = 4p, p ≥ 5, so in a plane of order 4p the proportion of non-special triples on a line is at least 1/3 − o(1) as p → ∞. The proof of Theorem 10.3 uses only (U) and Lemma 2.3, so it applies wherever Theorem U is available (for example in the range of Theorem 9.7, with c = m − 1); we have not computed those bounds.
 
-**Is the bound sharp?** This is open. Equality in Theorem 10.3 would require every 4-set of classes to contain 0, 1 or 4 non-special triples, all d_uv to be equal, and every N(u, v) to be split by ~ into classes of size exactly c. We do not know whether such a configuration exists, let alone inside a plane. The bound is a counting consequence of Theorem U; it goes in the direction "many non-special triples" and does not by itself bring a contradiction closer.
+**Is the bound sharp?** For n = 20 it is not (Corollary 12.5). For the other orders this is open. Equality in Theorem 10.3 would require every 4-set of classes to contain 0, 1 or 4 non-special triples, all d_uv to be equal, and every N(u, v) to be split by ~ into classes of size exactly c. We do not know whether such a configuration exists, let alone inside a plane. The bound is a counting consequence of Theorem U; it goes in the direction "many non-special triples" and does not by itself bring a contradiction closer.
 
 ## 10.4 Checks and confidence
 

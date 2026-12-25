@@ -1,0 +1,4 @@
+6 points: minimum number of non-special triples OPTIMAL 6 attained by [(0, 1, 3), (0, 1, 4), (0, 1, 5), (0, 3, 4), (0, 3, 5), (0, 4, 5)]
+7 points: minimum number of non-special triples OPTIMAL 14 attained by [(0, 1, 2), (0, 1, 3), (0, 1, 6), (0, 2, 4), (0, 3, 4), (0, 4, 5), (1, 2, 3), (1, 2, 6), (1, 3, 6), (1, 4, 5), (1, 4, 6), (2, 3, 4), (2, 4, 5), (3, 4, 5)]
+1330*14/35 = 532.0
+8 points, special >= 32 INFEASIBLE 93.8

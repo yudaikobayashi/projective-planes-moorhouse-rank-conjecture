@@ -65,7 +65,7 @@ This is a different statement from Lemma 2.3 ([`nets.md`](nets.md)): it assumes 
 **Corollary 11.7 (counts for n = 20).** Count, for each pair {u, v} of fixed points without fixed lines in X_u, X_v, the special third points; each special triple is counted three times.
 
 - σ as in Corollary 11.4 with a = 2 (11 fixed points): among the C(10, 3) = 120 triples not containing C at most 45·3/3 = 45 are special, and the 45 triples containing C are not special. So **at least 120 of the 165 triples of fixed points are not special.** For a = 3: at least 350 + 105 = 455 of 560.
-- σ an elation of order 5 with axis ℓ and centre C: at most 190 of the C(20, 3) = 1140 triples not containing C are special, and at most all 190 containing C. So **at least 950 of the 1330 triples of points of ℓ are not special** (the unconditional bound of Corollary 10.5 is 374).
+- σ an elation of order 5 with axis ℓ and centre C: at most 190 of the C(20, 3) = 1140 triples not containing C are special, and at most all 190 containing C. So **at least 950 of the 1330 triples of points of ℓ are not special** (the unconditional bound is 532, Corollary 12.5; the earlier one of Corollary 10.5 was 374).
 
 **Proposition 11.8 (4-nets through a partly fixed class).** Assume m < p, let σ have order p and fix no affine point, let C ∈ ℓ be fixed with σ fixing some but not all lines of X_C, and let u, v, w ∈ ℓ ∖ {C} be fixed points without fixed lines in X_u, X_v, X_w. If g is a relation of the 4-net {C, u, v, w} with σg − g = c constant, then c_C = 0, and (c_u, c_v, c_w) are either all 0 or all non-zero. If they are all 0, then |S(g_C)| = |S(g_u)| = |S(g_v)| = |S(g_w)| and g_C is constant on the fixed lines of X_C.
 

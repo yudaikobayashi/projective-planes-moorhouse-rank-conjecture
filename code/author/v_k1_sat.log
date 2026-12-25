@@ -1,0 +1,7 @@
+order 20 status INFEASIBLE time 2.3
+order 25 status OPTIMAL time 5.4
+taus {0: (3, 1), 1: (2, 3), 2: (2, 0), 3: (3, 4), 4: (2, 4)}
+points 625 is 4-net: True
+order 20 vars 9400 clauses 1072460 satisfiable: False time 3.0
+order 25 vars 18875 clauses 5442700 satisfiable: True time 16.2
+is 4-net: True

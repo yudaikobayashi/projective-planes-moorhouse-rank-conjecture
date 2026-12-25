@@ -1,0 +1,5 @@
+k=2 {u,u} LP status 2 (2 = infeasible); integer: INFEASIBLE ; exact Farkas certificate (scale, base, y.b, nonzeros): (2, 8.0, -16, 34)
+k=2 {u,u+1} LP status 2 (2 = infeasible); integer: INFEASIBLE ; exact Farkas certificate (scale, base, y.b, nonzeros): (2, 4.0, -8, 69)
+k=2 {u,u+2} LP status 2 (2 = infeasible); integer: INFEASIBLE ; exact Farkas certificate (scale, base, y.b, nonzeros): (2, 4.0, -8, 67)
+k=1, words: p 5 m 4 quadruples 345 (LP and integer CP-SAT agree); feasible: [((0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1), (0, 1, 1, 1, 1))]
+k=1, g=J-x^0: LP status 0 (0 = feasible); integer: INFEASIBLE

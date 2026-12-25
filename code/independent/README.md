@@ -47,6 +47,10 @@ These programs were written for the re-check, without reading the author's progr
 | `linesum_check.py p m k` | all N on F_p² built from tuples (h_s)_{s∈H} (h_s mod p of degree ≤ k − 2, common G-invariant \|ĥ_s\|²) with N integer and 0 ≤ N ≤ m, up to translation; whether N is a sum of lines, the m_s | theorem_d.md, Prop. 7.5 | `linesum_check.log` |
 | `count_check.py` | both forms of the counting bound for every s, exact; Prop. 10.2 by exhaustive search over the sets of missing triples | counts.md, Thm. 10.3, Prop. 10.2 | `count_check.log` |
 | `count_check2.py` | a second check, written without reading `count_check.py`: x(k) for all configurations of a 4-set, s_max, the admissible s form an interval | counts.md, Thm. 10.3, Cor. 10.5 | `count_check2.log` |
+| `theorem_v_lp.py` | n = 20, three special 3-subnets, independent relations: the 3 cases k = 2 (LP, integer, exact Farkas certificates), the words for k = 1 (LP and integer), the last case k = 1 (integer) | theorem_v.md, Thm. 12.1 | `theorem_v_lp.log` |
+| `theorem_v_ctrl.py` | controls: real nets of order 20, 25, 5, 7 satisfy the equations used, with dim V as stated | theorem_v.md, §12.4 | `theorem_v_ctrl.log` |
+| `theorem_v_local.py` | least number of non-special triples on 6, 7 (and 8) points under the two rules (CP-SAT) | theorem_v.md, Cor. 12.5, Remark 12.6 | `theorem_v_local.log` |
+| `theorem_v_ext8.cpp` | the same by exhaustive extension 6 → 7 → 8 points, no solver (C++17) | theorem_v.md, Cor. 12.5, Remark 12.6 | `theorem_v_ext8.log` |
 
 Results:
 
@@ -68,5 +72,7 @@ Results:
 - Thresholds (thresholds.md): `wm.log`: W_H(m) = 4.8, 18.0, 56.4, 174.5, 478.1, 1371.8, 3845.9, 11602.4 (m = 2, …, 9) and W_M(m) = 4.8, 19.8, 76.2, 282.9, 1027.7, 3678.2, 13023.8, 45738.1, as in the author's `thresholds.txt`; for every m ≤ 30 and both bounds the maximum over types is the set, also with the base point at the smallest multiplicity. `scan5_7_31.log`: for p = 7, 11, 13, 17, 19, 23, 29, 31: 490, 1936, 3211, 6069, 6498, 6348, 2523, 2883 quadruples (29,958 in all), 0 feasible, 0 without exact certificate; AGL orbits passing Lemma B: 4, 6, 7, 7, 6, 4, 1, 1, as the author's. `stage1_37_179.log`: no multiset passes Lemma B for any prime 37 ≤ p ≤ 179.
 
 - Counts (counts.md): `count_check.log`: first form 69, 321, 911; Theorem 10.3: s_max = 208, 956, 2571, so at least **78, 374, 1083** non-special triples (n = 12, 20, 28); Prop. 10.2: minima 2 (t = 5, c = 2), 4 (t = 6), 7 (t = 7), the last attained by the Fano plane, as the author's `local_counts.log`. `count_check2.log`: x(k) = 0, 3, 1, 0, 0 ≤ 3k − k(k − 1); the same s_max and bounds.
+
+- Theorem V (theorem_v.md): `theorem_v_lp.log`: k = 2: no solution in the 3 cases, exact certificates; k = 1: 1 of 345 quadruples remains and has no integer solution. `theorem_v_ctrl.log`: all real nets pass; dim V = 2 for orders 20, 5, 7, and dim V = 3 occurs for order 25. `theorem_v_local.log`, `theorem_v_ext8.log`: at most 14, 21, 31 special triples on 6, 7, 8 points.
 
 `chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.

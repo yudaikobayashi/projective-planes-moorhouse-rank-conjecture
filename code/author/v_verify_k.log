@@ -1,0 +1,5 @@
+support triples: 21 sizes: [(1, 1, 1), (2, 2, 2), (4, 4, 4)]
+all cosets of a subgroup: True
+homometric pairs with totals (3,1): 0
+homometric pairs with totals (2,2), shapes: {((0, 0, 0, 1, 1), (0, 0, 0, 1, 1)), ((0, 0, 0, 0, 2), (0, 0, 0, 0, 2))}
+k=2: quadruples passing the three convolution identities: 375 integer-feasible: 0
