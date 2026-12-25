@@ -160,7 +160,7 @@ For p = 3 the stronger second rule does not improve the constant 2/5 on 7 points
 
 | step | author (`code/author`) | independent (`code/independent`) |
 |---|---|---|
-| §8 stays in one coordinate plane | by hand | by hand, line by line (table above), before reading the author's table; p ≥ 7 also in Lean, inside a plane (see below) |
+| §8 stays in one coordinate plane | by hand | by hand, line by line (table above), before reading the author's table |
 | words, p = 3 | `v4p_lp_word.py 3`: 27 of 20736 | `theorem_v4p_words.py`: 27 of 20736, each other case with an exact Farkas certificate |
 | words, p = 7, k = 1 and 2 | `v4p_lp_word.py 7`, `7 star`: none | `theorem_v4p_words.py`: none of 69 (after translations, homometry and the convolution identities) and none of 28, exact certificates |
 | p = 7, k = 3 | §6.5 | `theorem_v4p_misc.py`: 98784 configurations of flat F_s, none with N ≥ 0 |
@@ -175,7 +175,7 @@ The author treated p = 7, k = 1, Σg_4 = 3 by hand (difference sets (7, 3, 1) an
 - Order 12 without the condition for the pair of classes (3, 4): the search finds assignments.
 - m = 1: Remark 12.9(b), in agreement with Moorhouse 2010, Theorems 1.6 and 3.9.
 
-**Lean.** For 4-nets inside a projective plane of order 4p, p ≥ 7, the statement of Theorem 12.7 was checked in Lean 4 in a private copy of [`lean-orders-4p/`](../lean-orders-4p/README.md): the lemmas `const_word`, `const_word_all`, `const_word_f` still compile, with the same proofs, when the structure `Net4p` no longer assumes that the fourth relation is balanced and that relation is set to 0. The conclusion there is that some t_i + s·t_j + u·t_k with s, u ≠ 0 is constant on every class. No `sorry`, no `native_decide`, only the standard axioms. This copy is not part of the repository; p = 3, 5 and nets outside a plane are not covered. So the percentages below, which are for arbitrary nets, do not rest on it alone.
+**Lean.** For 4-nets inside a projective plane of order 4p, p ≥ 7, Theorem 12.7 is machine-checked in Lean 4: `theoremV_4p_ge7` in [`lean-orders-4p/MC/V7.lean`](../lean-orders-4p/MC/V7.lean). The proof is the one used there for Theorem U, which needs only the three relations; the fourth is set to 0. The conclusion is slightly stronger than linear dependence: some t_i + s·t_j + u·t_k with s, u ≠ 0 is constant on every class. No `sorry`, no `native_decide`, only the standard axioms. Not covered by Lean: p = 3 and p = 5 (so also Theorem 12.1), nets that do not lie in a plane, and Corollaries 12.4, 12.5, 12.10, 12.11. The percentages below are for arbitrary nets.
 
 **Literature.** The range searched is the one of §12.4. We do not claim that Theorem 12.7 is new.
 

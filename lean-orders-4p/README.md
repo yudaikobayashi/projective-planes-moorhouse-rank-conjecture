@@ -55,6 +55,23 @@ For `pl : ProjectivePlane P L n` and a line `a : L`:
 given order, a 4-subnet of `Π ∖ a` whose four 3-subnets are special over F_p is of coherent type.
 Lemma X is the same statement for 4-subnets with dim N = 6.
 
+**Theorem V for p ≥ 7** (Theorem 12.7 of [`notes/theorem_v.md`](../notes/theorem_v.md)), for 4-nets inside a
+projective plane of order 4p (`MC/V7.lean`):
+
+```lean
+theorem theoremV_4p_ge7 (hp : 7 ≤ p) {pl : ProjectivePlane P L (4 * p)} {a : L} {κ : Fin 4 → P}
+    (hκ : Function.Injective κ) (ha : ∀ q, pl.inc (κ q) a) {t : Fin 4 → L → ZMod p} {i j k l : Fin 4}
+    (D : Dist i j k l)
+    (ht : ∀ q, q ≠ l → t q ∈ pl.rel a (ZMod p) (sub3 κ q) ∧ t q ∉ pl.CC a (ZMod p)) :
+    ∃ s u : ZMod p, s ≠ 0 ∧ u ≠ 0 ∧ pl.AllConstp a κ (w3 t i j k s u)
+```
+
+`κ` are four points of `a` (the four classes), `Dist i j k l` says that i, j, k, l are distinct, and
+`sub3 κ q` is the 3-subnet without the class `κ q`. If the three 3-subnets containing the class `κ l` have
+non-constant relations t_i, t_j, t_k, then some t_i + s t_j + u t_k with s, u ≠ 0 is constant on every
+class. Nothing is assumed about the 3-subnet without `κ l`. The cases p = 3 and p = 5 of Theorem V, nets
+that do not lie in a plane, and the counts that follow from Theorem V are not formalised.
+
 - `MC.ProjectivePlane.theoremA`, `MC.ProjectivePlane.theoremC` (`MC/Rank.lean`): the chain of
   [`notes/assembly.md`](../notes/assembly.md) for a general order n = pm, with `LemmaXHyp` /
   `TheoremUHyp` as hypotheses. These two hypotheses are proved for every n = 4p, p an odd prime.
@@ -202,7 +219,7 @@ the valuation arguments of Lemma 8.1 and Proposition 8.2; the counts for the sha
 case k_l = 1 (§8.1) of Theorem 8.4.
 
 **Not formalised:** everything for Theorems B and D (general m), the statements about arbitrary nets
-(here every 4-net lies in a projective plane), and the unconditional counts
+(here every 4-net lies in a projective plane), Theorem V for p = 3 and p = 5, and the unconditional counts
 ([`notes/counts.md`](../notes/counts.md)).
 
 ## Definitions to trust
@@ -266,6 +283,7 @@ definitions on PG(2, 3), PG(2, 5), PG(2, 7), where they all hold (`check/vacuity
 - `MC/RangeLarge.lean`: such a scaling exists for p ≥ 137 (pigeonhole).
 - `MC/Order4pFinal.lean`: the case ν = 3, Theorem U and Lemma X for p ≥ 17, and the final theorems
   `theoremA_4p_final`, `theoremC_4p_final`.
+- `MC/V7.lean`: Theorem V for p ≥ 7.
 - `cert/`: how the certificate for n = 12 was made (`gen36.py` writes the CNF and converts the
   LRAT proof to `MC/Cert36.lean`; `p36.cnf`, `p36.drat`, `p36.lrat`), and controls. Not needed for
   the build.

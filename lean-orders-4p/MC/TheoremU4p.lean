@@ -29,8 +29,8 @@ variable {P L : Type*} [Fintype P] [Fintype L] {p : ℕ} [Fact p.Prime]
 
 section g4p
 
-variable {pl : ProjectivePlane P L (4 * p)} {a : L} {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p}
-  (N : pl.Net4p a κ t)
+variable {pl : ProjectivePlane P L (4 * p)} {a : L} {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p} {l : Fin 4}
+  (N : pl.Net4p a κ t l)
 
 include N
 
@@ -38,7 +38,7 @@ lemma w3_sum_g (i j k : Fin 4) (s u : ZMod p) (x : P) (hx : ¬ pl.inc x a) :
     ∑ q, w3 t i j k s u (pl.jn a x (κ q)) = 0 := by
   simp only [w3, Finset.sum_add_distrib, ← Finset.mul_sum, N.sum _ x hx, mul_zero, add_zero]
 
-variable {i j k l : Fin 4}
+variable {i j k : Fin 4}
 
 lemma on_k_g (s u : ZMod p) {ℓ : L} (h : pl.IsCls a (κ k) ℓ) :
     w3 t i j k s u ℓ = t i ℓ + s * t j ℓ := by
@@ -53,14 +53,14 @@ lemma on_i_g {s : ZMod p} (hs : s ≠ 0) (u : ZMod p) {ℓ : L} (h : pl.IsCls a 
   simp only [w3, N.zero i ℓ h, zero_add]
   field_simp
 
-lemma zero_notin_g {c x : Fin 4} (y : Fin 4) (h : c ≠ x) :
+lemma zero_notin_g {c x : Fin 4} (y : Fin 4) (h : c ≠ x) (hl : x ≠ l) :
     (0 : ZMod p) ∉ pl.Aset a (κ c) (t x) (t y) := by
   rw [mem_Aset, not_not, balp_congr (fun ℓ _ => by ring : ∀ ℓ, pl.IsCls a (κ c) ℓ →
     t x ℓ + 0 * t y ℓ = t x ℓ)]
-  exact N.bal c x h
+  exact N.bal c x h hl
 
-lemma aset_nonempty_g (hp4 : ¬ p ∣ 4) {c x y : Fin 4} (h : c ≠ y) : (pl.Aset a (κ c) (t x) (t y)).Nonempty := by
-  obtain ⟨s, hs⟩ := rule_F2p (f := t x) (hn4p p) hp4 (N.ha c) (N.bal c y h)
+lemma aset_nonempty_g (hp4 : ¬ p ∣ 4) {c x y : Fin 4} (h : c ≠ y) (hl : y ≠ l) : (pl.Aset a (κ c) (t x) (t y)).Nonempty := by
+  obtain ⟨s, hs⟩ := rule_F2p (f := t x) (hn4p p) hp4 (N.ha c) (N.bal c y h hl)
   exact ⟨s, mem_Aset.2 hs⟩
 
 lemma nbk_g (s u : ZMod p) :
@@ -82,20 +82,20 @@ lemma all_nb_g (s u : ZMod p) {c1 c2 : Fin 4} (hc : c1 ≠ c2)
 
 lemma C1_g (D : Dist i j k l) {s u : ZMod p} (hs : s ∈ pl.Aset a (κ k) (t i) (t j))
     (hu : u ∈ pl.Aset a (κ j) (t i) (t k)) : u / s ∈ pl.Aset a (κ i) (t j) (t k) := by
-  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (h ▸ hs)
+  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (by nel) (h ▸ hs)
   exact (nbi_g N s0 u).1 (all_nb_g N s u (Ne.symm D.2.2.2.1) ((nbk_g N s u).2 hs) ((nbj_g N D s u).2 hu) i)
 
 lemma C2_g (D : Dist i j k l) {s r : ZMod p} (hs : s ∈ pl.Aset a (κ k) (t i) (t j))
     (hr : r ∈ pl.Aset a (κ i) (t j) (t k)) : s * r ∈ pl.Aset a (κ j) (t i) (t k) := by
-  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (h ▸ hs)
+  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (by nel) (h ▸ hs)
   have e : s * r / s = r := by field_simp
   exact (nbj_g N D s (s * r)).1 (all_nb_g N s (s * r) (Ne.symm D.2.1) ((nbk_g N s _).2 hs)
     ((nbi_g N s0 _).2 (by rw [e]; exact hr)) j)
 
 lemma C3_g (D : Dist i j k l) {u r : ZMod p} (hu : u ∈ pl.Aset a (κ j) (t i) (t k))
     (hr : r ∈ pl.Aset a (κ i) (t j) (t k)) : u / r ∈ pl.Aset a (κ k) (t i) (t j) := by
-  have u0 : u ≠ 0 := fun h => zero_notin_g N (t := t) k (Ne.symm D.1) (h ▸ hu)
-  have r0 : r ≠ 0 := fun h => zero_notin_g N (t := t) k D.1 (h ▸ hr)
+  have u0 : u ≠ 0 := fun h => zero_notin_g N (t := t) k (Ne.symm D.1) (by nel) (h ▸ hu)
+  have r0 : r ≠ 0 := fun h => zero_notin_g N (t := t) k D.1 (by nel) (h ▸ hr)
   have s0 : u / r ≠ 0 := div_ne_zero u0 r0
   have e : u / (u / r) = r := by field_simp
   exact (nbk_g N _ u).1 (all_nb_g N (u / r) u (Ne.symm D.1) ((nbj_g N D _ u).2 hu)
@@ -105,10 +105,10 @@ lemma closed_g (hp4 : ¬ p ∣ 4) (D : Dist i j k l) : ∀ x ∈ pl.Aset a (κ k
     ∀ y ∈ pl.Aset a (κ k) (t i) (t j), ∀ z ∈ pl.Aset a (κ k) (t i) (t j), ∀ w : ZMod p,
       w * x = y * z → w ∈ pl.Aset a (κ k) (t i) (t j) := by
   intro x hx y hy z hz w hw
-  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1
-  have x0 : x ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (h ▸ hx)
-  have z0 : z ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (h ▸ hz)
-  have t00 : t0 ≠ 0 := fun h => zero_notin_g N (t := t) k (Ne.symm D.1) (h ▸ ht0)
+  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1 (by nel)
+  have x0 : x ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (by nel) (h ▸ hx)
+  have z0 : z ≠ 0 := fun h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (by nel) (h ▸ hz)
+  have t00 : t0 ≠ 0 := fun h => zero_notin_g N (t := t) k (Ne.symm D.1) (by nel) (h ▸ ht0)
   have h1 := C1_g N D hx ht0
   have h2 := C2_g N D hy h1
   have h3 := C1_g N D hz ht0
@@ -144,7 +144,7 @@ lemma stepa_g (hp4 : ¬ p ∣ 4) (D : Dist i j k l) {r s : ZMod p}
         CycP.corr (pl.cz a (κ k) (fun ℓ => t i ℓ + r * t j ℓ)) 0 =
       CycP.corr (pl.cz a (κ k) (fun ℓ => t i ℓ + s * t j ℓ)) d -
         CycP.corr (pl.cz a (κ k) (fun ℓ => t i ℓ + s * t j ℓ)) 0 := by
-  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1
+  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1 (by nel)
   have e1 := homo3_g N D hr ht0 k j d
   have e2 := homo3_g N D hs ht0 k j d
   rw [cz_k_g N, cz_j_g N D] at e1 e2
@@ -154,9 +154,9 @@ lemma stepb_g (hp4 : ¬ p ∣ 4) (D : Dist i j k l) {s r : ZMod p}
     (hs : s ∈ pl.Aset a (κ k) (t i) (t j)) (hr : r ∈ pl.Aset a (κ k) (t i) (t j)) (d : ZMod p) :
     CycP.corr (pl.cz a (κ k) (fun ℓ => t i ℓ + s * t j ℓ)) (s / r * d) =
       CycP.corr (pl.cz a (κ k) (fun ℓ => t i ℓ + s * t j ℓ)) d := by
-  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1
+  obtain ⟨t0, ht0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1 (by nel)
   have nz : ∀ r ∈ pl.Aset a (κ k) (t i) (t j), r ≠ 0 :=
-    fun r hr h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (h ▸ hr)
+    fun r hr h => zero_notin_g N (t := t) j (Ne.symm D.2.1) (by nel) (h ▸ hr)
   have s0 := nz s hs
   have r0 := nz r hr
   have hu' : r * (t0 / s) ∈ pl.Aset a (κ j) (t i) (t k) := C2_g N D hr (C1_g N D hs ht0)
@@ -178,12 +178,12 @@ lemma stepb_g (hp4 : ¬ p ∣ 4) (D : Dist i j k l) {s r : ZMod p}
 /-- The family `h_s`, `s ∈ A_k`, is constant mod `p` (`DegP.fam_const`). -/
 lemma fam_g (hp4 : ¬ p ∣ 4) (D : Dist i j k l) {s : ZMod p}
     (hs : s ∈ pl.Aset a (κ k) (t i) (t j)) : pl.CMod a (κ k) (fun ℓ => t i ℓ + s * t j ℓ) := by
-  have h0 : (0 : ZMod p) ∉ pl.Aset a (κ k) (t i) (t j) := zero_notin_g N j (Ne.symm D.2.1)
+  have h0 : (0 : ZMod p) ∉ pl.Aset a (κ k) (t i) (t j) := zero_notin_g N j (Ne.symm D.2.1) (by nel)
   have hR : DegP.Rid (pl.Aset a (κ k) (t i) (t j))
       (fun r u => ((pl.cz a (κ k) (fun ℓ => t i ℓ + r * t j ℓ) u : ℤ) : ZMod p))
       (((pl.Aset a (κ k) (t i) (t j)).card : ZMod p) * 4 - 4) := by
     intro x y
-    have := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm) (f := t i) x y
+    have := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm (by nel)) (f := t i) x y
     simp only [cz, Int.cast_natCast]
     push_cast at this
     linear_combination this
@@ -202,7 +202,7 @@ lemma tab_word_g (hp5 : 4 < p) (hT : TabHyp p) (D : Dist i j k l) {s u : ZMod p}
   have Dj : Dist i k j l := ⟨d2, d1, d3, d4.symm, d6, d5⟩
   have Di : Dist j k i l := ⟨d4, d1.symm, d5, d2.symm, d6, d3⟩
   have D' : Dist i j k l := ⟨d1, d2, d3, d4, d5, d6⟩
-  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j d2.symm (h ▸ hs)
+  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j d2.symm (by nel) (h ▸ hs)
   have ck : pl.CMod a (κ k) (w3 t i j k s u) := cmod_congr (fun ℓ h => on_k_g N s u h) (fam_g N hp4 D' hs)
   have cj : pl.CMod a (κ j) (w3 t i j k s u) :=
     cmod_congr (fun ℓ h => on_j_g N D' s u h) (fam_g N hp4 Dj hu)
@@ -282,10 +282,10 @@ lemma no_four (h3 : p % 4 = 3) {A : Finset (ZMod p)} (h0 : (0 : ZMod p) ∉ A) (
 lemma const_word_g (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) (D : Dist i j k l) :
     ∃ s u : ZMod p, s ≠ 0 ∧ u ≠ 0 ∧ pl.AllConstp a κ (w3 t i j k s u) := by
   have hp4 := not_dvd4 hp5
-  obtain ⟨s, hs⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := j) (c := k) D.2.2.2.1.symm
-  obtain ⟨u, hu⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1
-  refine ⟨s, u, fun h => zero_notin_g N (t := t) j D.2.1.symm (h ▸ hs),
-    fun h => zero_notin_g N (t := t) k D.1.symm (h ▸ hu), ?_⟩
+  obtain ⟨s, hs⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := j) (c := k) D.2.2.2.1.symm (by nel)
+  obtain ⟨u, hu⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) D.2.2.2.1 (by nel)
+  refine ⟨s, u, fun h => zero_notin_g N (t := t) j D.2.1.symm (by nel) (h ▸ hs),
+    fun h => zero_notin_g N (t := t) k D.1.symm (by nel) (h ▸ hu), ?_⟩
   have three : (3 : ZMod p) ≠ 0 := by
     intro h
     have := (ZMod.natCast_eq_zero_iff 3 p).1 (by exact_mod_cast h)
@@ -305,12 +305,12 @@ lemma const_word_g (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) (D : Dist i j 
         rw [this, Nat.cast_zero] at q
         exact three q.symm
       · rw [← cntp_congr (fun ℓ h => on_k_g N r u h)]; exact h k 0
-    have R0 := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm) (f := t i) 0 0
+    have R0 := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm (by nel)) (f := t i) 0 0
     simp only [mul_zero, add_zero] at R0
     rw [Finset.sum_congr rfl val, Finset.sum_const, nsmul_eq_mul] at R0
     have c4 : ((pl.Aset a (κ k) (t i) (t j)).card : ZMod p) = ((4 : ℕ) : ZMod p) := by
       push_cast at R0 ⊢; linear_combination -R0
-    have h0 : (0 : ZMod p) ∉ pl.Aset a (κ k) (t i) (t j) := zero_notin_g N j (Ne.symm D.2.1)
+    have h0 : (0 : ZMod p) ∉ pl.Aset a (κ k) (t i) (t j) := zero_notin_g N j (Ne.symm D.2.1) (by nel)
     have hlt := card_lt_p h0
     rw [ZMod.natCast_eq_natCast_iff', Nat.mod_eq_of_lt hlt, Nat.mod_eq_of_lt hp5] at c4
     exact no_four h3 h0 (closed_g N hp4 D) c4
@@ -324,30 +324,31 @@ lemma const_word_g (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) (D : Dist i j 
       have := h j z
       rwa [cntp_congr (fun ℓ h => on_j_g N D s u h)] at this
 
-theorem coherent_4p (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) :
-    pl.CoherentType a (ZMod p) t := by
-  have D1 : Dist 0 1 2 3 := by unfold Dist; decide
-  have D2 : Dist 1 2 3 0 := by unfold Dist; decide
-  obtain ⟨s, u, -, -, h1⟩ := const_word_g N hp5 hT h3 D1
-  obtain ⟨s', u', -, -, h2⟩ := const_word_g N hp5 hT h3 D2
-  have e1 : wdp t ![1, s, u, 0] = w3 t 0 1 2 s u := by
-    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
-  have e2 : wdp t ![0, 1, s', u'] = w3 t 1 2 3 s' u' := by
-    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
-  exact coh_of_twop N (d := ![1, s, u, 0]) (e := ![0, 1, s', u']) (by simp) (e1 ▸ h1) (e2 ▸ h2)
-
 end g4p
 
 variable {pl : ProjectivePlane P L (4 * p)} {a : L}
 
+theorem coherent_4p {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p}
+    (N : ∀ l, pl.Net4p a κ t l) (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) :
+    pl.CoherentType a (ZMod p) t := by
+  have D1 : Dist 0 1 2 3 := by unfold Dist; decide
+  have D2 : Dist 1 2 3 0 := by unfold Dist; decide
+  obtain ⟨s, u, -, -, h1⟩ := const_word_g (N 3) hp5 hT h3 D1
+  obtain ⟨s', u', -, -, h2⟩ := const_word_g (N 0) hp5 hT h3 D2
+  have e1 : wdp t ![1, s, u, 0] = w3 t 0 1 2 s u := by
+    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
+  have e2 : wdp t ![0, 1, s', u'] = w3 t 1 2 3 s' u' := by
+    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
+  exact coh_of_twop (N 0) (d := ![1, s, u, 0]) (e := ![0, 1, s', u']) (by simp) (e1 ▸ h1) (e2 ▸ h2)
+
 /-- **Theorem U for order `4p`**, `p ≡ 3 (mod 4)`, assuming the word table `TabHyp p`. -/
 theorem theoremU_4p (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) :
     pl.TheoremUHyp a (ZMod p) := fun _ hκ ha _ ht =>
-  coherent_4p (net4p_of (by omega) hκ ha ht) hp5 hT h3
+  coherent_4p (net4p_all (by omega) hκ ha ht) hp5 hT h3
 
 theorem lemmaX_4p (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) :
     pl.LemmaXHyp a (ZMod p) := fun _ hκ ha _ _ ht =>
-  coherent_4p (net4p_of (by omega) hκ ha ht) hp5 hT h3
+  coherent_4p (net4p_all (by omega) hκ ha ht) hp5 hT h3
 
 /-- **Theorem A for order `4p`** (`p ≡ 3 mod 4`, `p > 4`), assuming the word table `TabHyp p`. -/
 theorem theoremA_4p3 (hp5 : 4 < p) (hT : TabHyp p) (h3 : p % 4 = 3) (hM : pl.HypM a (ZMod p)) :

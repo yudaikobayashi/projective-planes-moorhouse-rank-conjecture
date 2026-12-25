@@ -207,12 +207,12 @@ lemma mu_common (hp : 10 < p) {h : Fin 4 → ZMod p → ℤ} {μ : Fin 4 → ℕ
 
 section final
 
-variable {pl : ProjectivePlane P L (4 * p)} {a : L} {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p}
-  (N : pl.Net4p a κ t)
+variable {pl : ProjectivePlane P L (4 * p)} {a : L} {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p} {l : Fin 4}
+  (N : pl.Net4p a κ t l)
 
 include N
 
-variable {i j k l : Fin 4}
+variable {i j k : Fin 4}
 
 /-- The components of a word are `μ + p G_q` with a common `μ`. -/
 lemma word_type (hp : 10 < p) (D : Dist i j k l) {s u : ZMod p}
@@ -225,7 +225,7 @@ lemma word_type (hp : 10 < p) (D : Dist i j k l) {s u : ZMod p}
   have Dj : Dist i k j l := ⟨d2, d1, d3, d4.symm, d6, d5⟩
   have Di : Dist j k i l := ⟨d4, d1.symm, d5, d2.symm, d6, d3⟩
   have D' : Dist i j k l := ⟨d1, d2, d3, d4, d5, d6⟩
-  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j d2.symm (h ▸ hs)
+  have s0 : s ≠ 0 := fun h => zero_notin_g N (t := t) j d2.symm (by nel) (h ▸ hs)
   have ck : pl.CMod a (κ k) (w3 t i j k s u) := cmod_congr (fun ℓ h => on_k_g N s u h) (fam_g N hp4 D' hs)
   have cj : pl.CMod a (κ j) (w3 t i j k s u) :=
     cmod_congr (fun ℓ h => on_j_g N D' s u h) (fam_g N hp4 Dj hu)
@@ -271,7 +271,7 @@ lemma no_nu3 (hp : 17 ≤ p) (D : Dist i j k l) {s u : ZMod p}
     refine ⟨G' k, by have := h2 k; omega, fun z => ?_⟩
     rw [← cz_k_g N r u, h1 k z]; push_cast; ring
   set A := pl.Aset a (κ k) (t i) (t j) with hA
-  have P0 := pars (f := t i) (N.ha k) (N.bal k j D.2.2.2.1.symm)
+  have P0 := pars (f := t i) (N.ha k) (N.bal k j D.2.2.2.1.symm (by nel))
   have low : ∀ r ∈ A, (3 * p ^ 2 - 9 * p : ℤ) ≤
       ∑ z, (pl.cz a (κ k) (fun ℓ => t i ℓ + r * t j ℓ) z - 4) ^ 2 := by
     intro r hr
@@ -291,7 +291,7 @@ lemma no_nu3 (hp : 17 ≤ p) (D : Dist i j k l) {s u : ZMod p}
     have := Finset.card_nsmul_le_sum A _ _ low
     rw [nsmul_eq_mul] at this
     exact this.trans P0
-  have R0 := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm) (f := t i) 0 0
+  have R0 := ridge_mod (hn4p p) (N.ha k) (N.bal k j D.2.2.2.1.symm (by nel)) (f := t i) 0 0
   simp only [mul_zero, add_zero] at R0
   have one : ∀ r ∈ A, (pl.cntp a (κ k) (fun ℓ => t i ℓ + r * t j ℓ) 0 : ZMod p) = 1 := by
     intro r hr
@@ -396,9 +396,9 @@ lemma const_word_f (hp : 17 ≤ p) (D : Dist i j k l) :
   set Ak := pl.Aset a (κ k) (t i) (t j) with hAk
   set Aj := pl.Aset a (κ j) (t i) (t k) with hAj
   set Ai := pl.Aset a (κ i) (t j) (t k) with hAi
-  have zk : (0 : ZMod p) ∉ Ak := zero_notin_g N j d2.symm
-  have zj : (0 : ZMod p) ∉ Aj := zero_notin_g N k d1.symm
-  have zi : (0 : ZMod p) ∉ Ai := zero_notin_g N k d1
+  have zk : (0 : ZMod p) ∉ Ak := zero_notin_g N j d2.symm (by nel)
+  have zj : (0 : ZMod p) ∉ Aj := zero_notin_g N k d1.symm (by nel)
+  have zi : (0 : ZMod p) ∉ Ai := zero_notin_g N k d1 (by nel)
   by_contra hno
   have hTw : ∀ s ∈ Ak, ∀ u ∈ Aj, ∀ q z, (pl.cntp a (κ q) (w3 t i j k s u) z : ZMod p) = 3 := by
     intro s hs u hu
@@ -409,8 +409,8 @@ lemma const_word_f (hp : 17 ≤ p) (D : Dist i j k l) :
       obtain ⟨z, hz⟩ := h q
       exact const_of_cardp (N.ha q) hz
     · exact h
-  obtain ⟨s0, hs0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := j) (c := k) d4.symm
-  obtain ⟨u0, hu0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) d4
+  obtain ⟨s0, hs0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := j) (c := k) d4.symm (by nel)
+  obtain ⟨u0, hu0⟩ := aset_nonempty_g N hp4 (t := t) (x := i) (y := k) (c := j) d4 (by nel)
   have s00 : s0 ≠ 0 := fun e => zk (e ▸ hs0)
   have hU' : ∀ s, ∃ v, s ∈ Ak → pl.IsT a (κ k) (fun ℓ => t i ℓ + s * t j ℓ) v := by
     intro s
@@ -441,37 +441,38 @@ lemma const_word_f (hp : 17 ≤ p) (D : Dist i j k l) :
   choose U hU using hU'
   choose V hV using hV'
   choose Wf hW using hW'
-  have hk4 := card_four N hp5 (N.ha k) (N.bal k j d4.symm) zk (fun r hr => isT_cast N (hU r hr) 0)
-  have hj4 := card_four N hp5 (N.ha j) (N.bal j k d4) zj (fun r hr => isT_cast N (hV r hr) 0)
-  have hi4 := card_four N hp5 (N.ha i) (N.bal i k d2) zi (fun r hr => isT_cast N (hW r hr) 0)
+  have hk4 := card_four N hp5 (N.ha k) (N.bal k j d4.symm (by nel)) zk (fun r hr => isT_cast N (hU r hr) 0)
+  have hj4 := card_four N hp5 (N.ha j) (N.bal j k d4 (by nel)) zj (fun r hr => isT_cast N (hV r hr) 0)
+  have hi4 := card_four N hp5 (N.ha i) (N.bal i k d2 (by nel)) zi (fun r hr => isT_cast N (hW r hr) 0)
   have hL : ∀ s ∈ Ak, ∀ u ∈ Aj, ∀ z, pl.cntp a (κ l) (w3 t i j k s u) z ≤ p + 3 := by
     intro s hs u hu z
     obtain ⟨v, hv⟩ := isT_of (hn4p p) rfl hp5 (N.ha l) (hTw s hs u hu l)
     exact isT_le hv z
   exact shapeIV_false N hp12 D' hk4 hj4 hi4 U V Wf hU hV hW hL
 
-theorem coherent_f (hp : 17 ≤ p) : pl.CoherentType a (ZMod p) t := by
-  have D1 : Dist 0 1 2 3 := by unfold Dist; decide
-  have D2 : Dist 1 2 3 0 := by unfold Dist; decide
-  obtain ⟨s, u, -, -, h1⟩ := const_word_f N hp D1
-  obtain ⟨s', u', -, -, h2⟩ := const_word_f N hp D2
-  have e1 : wdp t ![1, s, u, 0] = w3 t 0 1 2 s u := by
-    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
-  have e2 : wdp t ![0, 1, s', u'] = w3 t 1 2 3 s' u' := by
-    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
-  exact coh_of_twop N (d := ![1, s, u, 0]) (e := ![0, 1, s', u']) (by simp) (e1 ▸ h1) (e2 ▸ h2)
-
 end final
 
 variable {pl : ProjectivePlane P L (4 * p)} {a : L}
 
+theorem coherent_f {κ : Fin 4 → P} {t : Fin 4 → L → ZMod p}
+    (N : ∀ l, pl.Net4p a κ t l) (hp : 17 ≤ p) : pl.CoherentType a (ZMod p) t := by
+  have D1 : Dist 0 1 2 3 := by unfold Dist; decide
+  have D2 : Dist 1 2 3 0 := by unfold Dist; decide
+  obtain ⟨s, u, -, -, h1⟩ := const_word_f (N 3) hp D1
+  obtain ⟨s', u', -, -, h2⟩ := const_word_f (N 0) hp D2
+  have e1 : wdp t ![1, s, u, 0] = w3 t 0 1 2 s u := by
+    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
+  have e2 : wdp t ![0, 1, s', u'] = w3 t 1 2 3 s' u' := by
+    funext ℓ; simp [wdp, w3, Fin.sum_univ_four]
+  exact coh_of_twop (N 0) (d := ![1, s, u, 0]) (e := ![0, 1, s', u']) (by simp) (e1 ▸ h1) (e2 ▸ h2)
+
 /-- **Theorem U for order `4p`**, every prime `p ≥ 17`. -/
 theorem theoremU_4p_f (hp : 17 ≤ p) : pl.TheoremUHyp a (ZMod p) :=
-  fun _ hκ ha _ ht => coherent_f (net4p_of (by omega) hκ ha ht) hp
+  fun _ hκ ha _ ht => coherent_f (net4p_all (by omega) hκ ha ht) hp
 
 /-- **Lemma X for order `4p`**, every prime `p ≥ 17`. -/
 theorem lemmaX_4p_f (hp : 17 ≤ p) : pl.LemmaXHyp a (ZMod p) :=
-  fun _ hκ ha _ _ ht => coherent_f (net4p_of (by omega) hκ ha ht) hp
+  fun _ hκ ha _ _ ht => coherent_f (net4p_all (by omega) hκ ha ht) hp
 
 /-- **Theorem A for every order `4p`**, `p` an odd prime. -/
 theorem theoremA_4p_final (hp : p ≠ 2) (hM : pl.HypM a (ZMod p)) : False := by

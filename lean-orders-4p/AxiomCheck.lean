@@ -116,3 +116,11 @@ import MC
 #check @MC.ProjectivePlane.theoremU_4p_f
 #check @MC.ProjectivePlane.theoremA_4p_final
 #check @MC.ProjectivePlane.theoremC_4p_final
+
+-- Theorem V for 4-nets inside a plane of order 4p, p ≥ 7
+#print axioms MC.ProjectivePlane.theoremV_4p_ge7
+#check @MC.ProjectivePlane.theoremV_4p_ge7
+#print MC.ProjectivePlane.Dist
+#print MC.ProjectivePlane.AllConstp
+#print MC.ProjectivePlane.w3
+#print MC.ProjectivePlane.sub3
