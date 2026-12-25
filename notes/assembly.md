@@ -57,7 +57,8 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Prop. 3.3 | shapes of g: J − x^u (n = 20), J + x^u (n = 12), none (n = 28) | computer: LP and integer versions, two independent implementations; exact Farkas certificates for n = 12 and 28 | 97–99% |
 | Props. 3.4–3.6 | coordinates; contradiction in every case (256 for n = 20, 16 for n = 12) | coordinates by hand; search by several encodings (two independent per order), CP-SAT, CaDiCaL and a DFS without SAT solver; controls of order 25 and 9 find genuine 4-nets | 95–97% |
 | Lemma 5.1, 5.2, Thm. 5.3 | homometry, Lemma B, Theorem G' | by hand | 95% |
-| Thm. 5.4 | Lemma X for m = 4, all odd p | 11 ≤ p ≤ 19: two scans (independent one without normalisation of g_2..g_4, exact Farkas certificates); 23 ≤ p ≤ 211: Lemma B alone; p ≥ 223: Theorem G' | 95% |
+| Thm. 5.4 | Lemma X for m = 4, all odd p | 11 ≤ p ≤ 19: two scans (independent one without normalisation of g_2..g_4, exact Farkas certificates); 23 ≤ p ≤ 211: Lemma B alone; p ≥ 223: Theorem G' | 95%; not machine-checked, no longer needed for Theorems A and C |
+| Prop. 5.5, Thm. 5.8 | (*) impossible for m = 4, p ≥ 17 (two values and a square) | by hand; 17 ≤ p ≤ 131 by a table | machine-checked (Lean 4) inside a projective plane |
 | Theorem 4.1 | assembly | by hand | 97% |
 | Lemma 6.1 | types I, II without dim N = 6 | by hand (§3.2 read with the span of the t_i) | |
 | Prop. 6.2 | support patterns of the independent type, p = 3, 5, 7 | computer, two independent implementations | |
@@ -73,7 +74,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Lemma 8.1 | degree of h_s mod p is 0 or k/2 (0 if k is odd or k = 2) | by hand; checked by computer for p ≤ 17 | 97% |
 | Prop. 8.2 | degree k/2 impossible (leading coefficients ±a, DFT on H) | by hand; ±1 system checked for 11 ≤ p < 400, k ≤ 18 | 96% |
 | Prop. 8.3 | constant case: shapes X, Π, IV, excluded by a count | by hand; k = 2 shapes enumerated without flatness for p = 11, 13 | 93% |
-| Thm. 8.4, Cor. 8.5 | Theorem U and the net statement for every order 4p | by hand | 92% (p ≥ 11); Theorem U for n = 44, 52: machine-checked (Lean 4) inside a projective plane |
+| Thm. 8.4, Cor. 8.5 | Theorem U and the net statement for every order 4p | by hand | 92% (p ≥ 11, arbitrary nets); Theorem U inside a projective plane: machine-checked (Lean 4) for every p, partly by another route |
 | Lemma 9.1, Prop. 9.2 | h_s constant mod p for every m; sum-of-lines shape for p > m² | by hand | 95% |
 | Prop. 9.3, Thm. 9.4 | k ≥ 2 excluded (p ≤ m³/4 for k even, ≤ 11m³/9 for k odd); the independent type gives (*) for p > 5m³/4 | by hand | 94% |
 | Thm. 9.5 | (*) impossible for p > W(m) (shortest lattice vector; Hermite constants for r ≤ 8, or Minkowski only) | by hand; W(m) computed over all multiplicity types by two independent programs (m ≤ 20; one program up to m = 30) | 95% (m ≤ 9) |
@@ -82,7 +83,7 @@ For m = 4, Theorem C covers every odd p, so it contains the case m = 4 of Theore
 | Lemma 10.1, Prop. 10.2 | (F1)–(F4); every 6 classes contain ≥ 4 non-special triples, every 7 classes ≥ 7 | by hand; minima and attainment by computer, two independent programs | 96% |
 | Thm. 10.3, Cor. 10.5 (= Cor. 6.8) | a plane of order 12, 20, 28 has ≥ 78, 374, 1083 non-special triples on every line (unconditional; sharpness open) | by hand; exact computation, two independent programs | 95% (given Theorem U) |
 
-**Overall confidence.** Theorems A and C for n = 12, 20, 28, 44 and 52 are machine-checked (Lean 4); the remaining trust is in the definitions listed in [`lean-orders-4p/README.md`](../lean-orders-4p/README.md). For p ≥ 17 the Lean theorems assume two further finite statements, which are not proved. Theorem A for all orders 4p: 88%. Theorem B: 88% (same chain; Lemma B and Theorem G' are short hand proofs). Theorem C (every order 4p): 88%. Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. Hypothesis M has been compared with the text of the 1991 paper and of the 2009 web page ([`codes.md`](codes.md), §1.4). For the orders not checked in Lean, the main remaining uncertainty is the hand argument of Proposition 3.2.
+**Overall confidence.** Theorems A and C are machine-checked (Lean 4) for every odd prime p; the remaining trust is in the definitions listed in [`lean-orders-4p/README.md`](../lean-orders-4p/README.md). The Lean proof does not use Lemma B, Theorem G', the scans of Theorem 5.4 or the counts for the shapes X and Π of Proposition 8.3; these are hand proofs or computations, not machine-checked, and no longer needed for Theorems A and C. Theorem B: 88% (the chain is formalised for general m, but Proposition 3.2 for general m, Lemma B and Theorem G' are hand proofs). Theorem D: 90%. These are our own estimates after independent re-derivation and re-computation; the work is not peer reviewed. Hypothesis M has been compared with the text of the 1991 paper and of the 2009 web page ([`codes.md`](codes.md), §1.4). For Theorems B and D, the main remaining uncertainty is the hand argument of Proposition 3.2.
 
 **Known results.** Whether planes of order 12, 20, 28, 44, … exist is open. Theorem A is conditional on the hypothesis, so it does not conflict with any known result. The hypothesis is consistent with the examples we computed: the product net of order 12 and group nets of order 20 (§2.5, §3.6).
 

@@ -12,6 +12,9 @@ import MC.TabGen
 `p = 3, 5, 7, 11, 13` are unconditional (`n = 12, 20, 28, 44, 52`). For `p ≥ 17` the word table
 `TabHyp p` is reduced (`TabGen.tabHyp_of_nu`) to the cases `ν = 3` (`TabKill p 3`) and `ν = 4`
 (`TabConc p`); the case `ν = 2` is proved for every `p > 10` (`TabGen.tabKill2`).
+
+The final theorems, without these two assumptions, are in `Order4pFinal`; they use this file for
+`p ≤ 13`.
 -/
 
 namespace MC.ProjectivePlane

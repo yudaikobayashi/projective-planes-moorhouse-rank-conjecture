@@ -1,21 +1,30 @@
-# Lean formalisation of Theorems A and C for orders 12, 20, 28, 44 and 52, and partly for 4p
+# Lean formalisation of Theorems A and C for every order 4p
 
-Lean 4 / Mathlib proofs of Theorem A and Theorem C of this repository for n = 4p with
-p = 3, 5, 7, 11, 13 (n = 12, 20, 28, 44, 52), including Lemma X
-([`notes/lemma_x.md`](../notes/lemma_x.md)) and Theorem U
-([`notes/theorem_u.md`](../notes/theorem_u.md), [`notes/theorem_u_4p.md`](../notes/theorem_u_4p.md))
-for these orders. For p ≥ 17 the same theorems are proved **assuming two finite statements about p**,
-`TabKill p 3` and `TabConc p`, which are not proved ([below](#the-general-order-4p)).
+**For every odd prime p: if the inequalities of Hypothesis M(4p, p) hold for one projective plane of order 4p with one
+line removed, we get a contradiction.** The same holds with only the case |K| = n − 1 of the
+hypothesis. In Lean 4 / Mathlib (`MC/Order4pFinal.lean`, namespace `MC.ProjectivePlane`):
+
+```lean
+theorem theoremA_4p_final {p : ℕ} [Fact p.Prime] {pl : ProjectivePlane P L (4 * p)} {a : L}
+    (hp : p ≠ 2) (hM : pl.HypM a (ZMod p)) : False
+theorem theoremC_4p_final {p : ℕ} [Fact p.Prime] {pl : ProjectivePlane P L (4 * p)} {a : L}
+    (hp : p ≠ 2) (hM : pl.HypMn1 a (ZMod p)) : False
+```
+
+These are Theorem A and Theorem C of this repository, with Lemma X
+([`notes/lemma_x.md`](../notes/lemma_x.md)) and Theorem U ([`notes/theorem_u.md`](../notes/theorem_u.md),
+[`notes/theorem_u_4p.md`](../notes/theorem_u_4p.md)) for 4-nets inside a projective plane of order 4p.
+There is no hypothesis other than `HypM` (or `HypMn1`).
 No `sorry`, no `native_decide`, no new axioms (`#print axioms` shows only `propext`,
 `Classical.choice`, `Quot.sound`). Not peer reviewed.
 
-**What this is not.** The theorems are conditional. They say that no projective plane of order 12,
-20, 28, 44 or 52, with a line `a`, satisfies the hypothesis `HypM` (or the weaker `HypMn1`) below. `HypM`
+**What this is not.** The theorems are conditional. They say that no projective plane of order 4p
+(p an odd prime), with a line `a`, satisfies the hypothesis `HypM` (or the weaker `HypMn1`) below. `HypM`
 follows from Moorhouse's revised conjecture (nets completable to affine planes,
 [web page of December 2009](https://ericmoorhouse.org/pub/howard_myrvold.html)). As far as we know the
 revised conjecture is open, and it is not an axiom here. (The original conjecture of 1991, for
 arbitrary nets, is false for n = 10, p = 2; see the main [README](../README.md).) The non-existence of a projective plane of
-order 12, 20, 28, 44 or 52 is **not** proved.
+order 12, 20, 28, 44, … is **not** proved.
 
 ## What is proved
 
@@ -35,58 +44,49 @@ For `pl : ProjectivePlane P L n` and a line `a : L`:
 | Lemma X | `lemmaX_44` | `lemmaX_52` |
 | Theorem U | `theoremU_44` | `theoremU_52` |
 
-(all in the namespace `MC.ProjectivePlane`). For these five orders the only hypothesis is `HypM`
-(or `HypMn1`); Lemma X and Theorem U have none. Theorem U says that in every projective plane of the
+| | every odd prime p | every prime p ≥ 17 |
+|---|---|---|
+| Theorem A | `theoremA_4p_final` | |
+| Theorem C | `theoremC_4p_final` | |
+| Lemma X | | `lemmaX_4p_f` |
+| Theorem U | | `theoremU_4p_f` |
+
+(all in the namespace `MC.ProjectivePlane`). The only hypothesis is `HypM` (or `HypMn1`); Lemma X and Theorem U have none. Theorem U says that in every projective plane of the
 given order, a 4-subnet of `Π ∖ a` whose four 3-subnets are special over F_p is of coherent type.
 Lemma X is the same statement for 4-subnets with dim N = 6.
 
 - `MC.ProjectivePlane.theoremA`, `MC.ProjectivePlane.theoremC` (`MC/Rank.lean`): the chain of
   [`notes/assembly.md`](../notes/assembly.md) for a general order n = pm, with `LemmaXHyp` /
-  `TheoremUHyp` as hypotheses. Only for n = 12, 20 and 28 are these two hypotheses proved.
+  `TheoremUHyp` as hypotheses. These two hypotheses are proved for every n = 4p, p an odd prime.
 
-## The general order 4p
+## The proof for p ≥ 17
 
-`MC/Order4p.lean`:
+A word w(s, u) = t_i + s t_j + u t_k of a coordinate plane has four components, one on each class. As
+for p ≥ 11 below, their multiplicity functions are constant mod p, so they are μ + pG_q with
+G_q : F_p → ℕ, ΣG_q = ν := 4 − μ, and μ is common to the four classes (`word_type`). The cases are:
 
-```lean
-theorem theoremA_4p {p : ℕ} [Fact p.Prime] (hp : p ≠ 2)
-    (h3 : 17 ≤ p → TabKill p 3) (h4 : 17 ≤ p → TabConc p)
-    {pl : ProjectivePlane P L (4 * p)} {a : L} (hM : pl.HypM a (ZMod p)) : False
-```
+- **ν = 1** (shape IV, all components 3 + pδ): excluded by the count of
+  [`notes/theorem_u_4p.md`](../notes/theorem_u_4p.md), §8.4 (5)(6) (`shapeIV_false`, `MC/ShapeIV.lean`).
+- **ν = 2**: excluded for every p > 10 by one explicit second-moment inequality (`tabKill2`,
+  `MC/TabGen.lean`). This replaces the counts for the shapes X and Π in §8.4.
+- **ν = 3**: excluded by §8.4 (2) (`no_nu3`). With k the number of directions s, integrality gives
+  kν ≡ 4 (mod p), and Parseval with N ≤ 4 gives kν(p − ν) ≤ 16(p − 1) (`pars`). For p ≥ 17 this forces
+  kν = 4, which is impossible.
+- **ν = 4** (the structure (*) of Proposition 3.2, if the components are not constant): excluded by a
+  new argument, "two values and a square" (`star_false`, `MC/Range.lean`), written out in
+  [`notes/order_4p.md`](../notes/order_4p.md), §5.5. The components are lifted to integers so that their
+  sum takes at most two values v, v + p on the points. This forces p² − Q to be a perfect square, where Q
+  is a sum of six squared distances. For 17 ≤ p ≤ 131 a table checked in the kernel gives a scaling for
+  which it is not a square (`MC/RangeTab.lean`, `MC/RangeDec.lean`); for p ≥ 137 a pigeonhole argument
+  gives a scaling for which the sum takes only one value (`MC/RangeLarge.lean`).
 
-and `theoremC_4p`, the same with `HypMn1`. For p ≤ 13 the assumptions `h3`, `h4` are empty. For
-p ≥ 17 they are two statements about four functions on F_p; no plane or net occurs in them, and for
-each p they concern finitely many functions. Let h_1, …, h_4 : F_p → ℤ and consider
+So all components are concentrated at one point, i.e. the word is constant, and constant words in two
+coordinate planes give the coherent type.
 
-- **(C)** the convolution identities: Σ_u h_i(u) h_j(s − u) = Σ_u h_k(u) h_l(−s − u) for all s and
-  all {i, j, k, l} = {1, 2, 3, 4};
-- **(M)** the second-moment inequalities: for all r, b_1, …, b_4 ∈ F_p and every integer
-  v ≡ −r(b_1 + … + b_4) (mod p),
-  4p Σ_i Y_i + 2 Σ_{i<j} X_i X_j − (2v + p)·4p·Σ_i X_i + v(v + p)(4p)² ≥ 0,
-  where X_i = Σ_c h_i(c) λ_i(c), Y_i = Σ_c h_i(c) λ_i(c)², and λ_i(c) ∈ {0, …, p − 1} is the residue
-  of r(c − b_i).
-
-The multiplicity functions of the four components of a word of a 4-net of order 4p satisfy (C) and
-(M). (The left side of (M) is the sum over the points of (S − v)(S − v − p), where S ≡ v (mod p).)
-The two assumptions are:
-
-- **`TabKill p 3`**: there are no h_i = 1 + pG_i, with G_i : F_p → ℕ and Σ_u G_i(u) = 3, that satisfy
-  (C) and (M).
-- **`TabConc p`**: if h_i = pG_i, with G_i : F_p → ℕ and Σ_u G_i(u) = 4, satisfy (C) and (M), then each
-  G_i is concentrated at one point.
-
-They are the remaining cases of the word table `TabHyp p` (`MC/TabP.lean`), the analogue of `tab7`
-for p: h_i = (4 − ν) + pG_i with ΣG_i = ν and ν common to the four components (`tabHyp_of_nu`).
-The case ν = 1 is the shape 3 + pδ, which the proof treats separately. The case ν = 2
-(`TabKill p 2`) is proved for every prime p > 10 (`MC.TabGen.tabKill2`). For p = 11 and 13 the whole
-of `TabHyp p` is proved by a table checked in the kernel (`MC/Tab11.lean`, `MC/Tab13.lean`).
-
-**Status of the two assumptions.** We have no proof of them for general p, in Lean or by hand. A
-numerical search in exact integer arithmetic (`cert4p/scan.py`) for p = 11, 13, 17, 19, 23 found no exception
-for ν = 2, 3, 4. This is evidence, not a proof. The hand proof of Theorem U for p ≥ 11
-([`notes/theorem_u_4p.md`](../notes/theorem_u_4p.md), §8.4) does not state or use them: at this point it
-combines all the directions of a coordinate plane of the net (kν = 4). So Theorems A and C for p ≥ 17
-rest either on that hand proof, or on the Lean proof and these two statements.
+An earlier version of this folder had only `theoremA_4p` and `theoremC_4p` (`MC/Order4p.lean`), which for
+p ≥ 17 assume two finite statements, `TabKill p 3` and `TabConc p`. The final theorems do not need them.
+We have not proved these two statements as such. `theoremA_4p` and `theoremC_4p` are still used, for
+p ≤ 13, where the assumptions are empty.
 
 ## The computer steps
 
@@ -138,6 +138,14 @@ and drat-trim were used only to produce the certificates; no external tool is tr
   (one point, or 3 + pδ). That the tables imply `TabHyp p` is proved for general p
   (`MC.TabP.tabHyp_of`). No external solver.
 
+**n = 4p, p ≥ 17**
+
+- `tabOK p` for the 26 primes 17 ≤ p ≤ 131 (`MC/RangeDec.lean`), with `decide +kernel`: for all a, b a
+  scaling r of {0, 1, a, b} as in ν = 4 above exists. That this implies the condition `FP` is proved for
+  general p (`MC.RangeTab.FP_of_tab`). An independent Python check of the same statement is
+  [`range4p.py`](../code/independent/range4p.py).
+- Nothing else for p ≥ 17 is computed: no linear program, no SAT, no floating point.
+
 ## Differences from the proofs in the notes
 
 Theorem U, Lemma X and Theorems A and C are as in the notes, but the proofs take a different, mostly shorter, route. The
@@ -182,13 +190,20 @@ For p ≥ 11 the proof continues the route for p = 7:
   Lemma 8.1 and Proposition 8.2. The degree of h_s mod p is defined by differences, and no
   valuations are used: homometry gives a common degree J and |A| ≤ 2J, and the top-degree identities
   contradict a discrete Fourier transform on the ratios of A.
-- The words are then classified by `TabHyp p`, i.e. by (C) and (M) alone, instead of steps (2)–(4) of
-  the proof of Proposition 8.3. This is where the two assumptions for p ≥ 17 enter.
-- What remains is |A| = 4 with all components 3 + pδ (shape IV). For p ≡ 3 (mod 4) there are not enough
+- For p = 11 and 13 the words are then classified by `TabHyp p`, a table. For p ≥ 17 they are classified
+  as described [above](#the-proof-for-p--17).
+- The remaining shape is |A| = 4 with all components 3 + pδ (shape IV). For p ≡ 3 (mod 4) there are not enough
   4-th roots of unity. For p ≡ 1 (mod 4), p ≥ 13, it is excluded by the count of §8.4 (5)(6), as in the
   notes (`MC.ProjectivePlane.shapeIV_false`).
 
-**Not formalised:** `TabKill p 3` and `TabConc p` for p ≥ 17, and everything for Theorems B and D.
+So the following steps of the notes are hand proofs or separate computations that Lean does not check,
+and Theorems A and C no longer need them: Lemma B (5.2), Theorem G' (5.3) and the scans of Theorem 5.4;
+the valuation arguments of Lemma 8.1 and Proposition 8.2; the counts for the shapes X and Π and the
+case k_l = 1 (§8.1) of Theorem 8.4.
+
+**Not formalised:** everything for Theorems B and D (general m), the statements about arbitrary nets
+(here every 4-net lies in a projective plane), and the unconditional counts
+([`notes/counts.md`](../notes/counts.md)).
 
 ## Definitions to trust
 
@@ -205,8 +220,6 @@ For p ≥ 11 the proof continues the route for p = 7:
   [README](../README.md) for the affine plane `Π ∖ a`.
 - `HypMn1 a F` (`MC/Rank.lean`): for every `K` with `|K| = n − 1` and every `i ∈ K`,
   `netRank K − netRank (K ∖ i) ≥ 2`.
-- For p ≥ 17 also the assumptions `TabKill`, `TabConc`, with `ConvH` and `MomH` (`MC/TabGen.lean`),
-  described above.
 - For the intermediate statements: `rel`, `CC` (`MC/Affine.lean`), `CoherentType`, `LemmaXHyp`,
   `TheoremUHyp` (`MC/Assembly.lean`).
 
@@ -246,7 +259,13 @@ definitions on PG(2, 3), PG(2, 5), PG(2, 7), where they all hold (`check/vacuity
 - `MC/Order44.lean`, `Order52.lean`: the final theorems for n = 44 and n = 52.
 - `MC/TabGen.lean`: `TabKill`, `TabConc`, the reduction of `TabHyp p` to them, and `TabKill p 2` for every
   p > 10.
-- `MC/Order4p.lean`: `theoremA_4p`, `theoremC_4p`.
+- `MC/Order4p.lean`: `theoremA_4p`, `theoremC_4p` (superseded; used for p ≤ 13).
+- `MC/HomG.lean`: the G_q have the same autocorrelation.
+- `MC/Range.lean`: the structure (*) excluded for m = 4, given a suitable scaling (`FP`).
+- `MC/RangeTab.lean`, `RangeDec.lean`: such a scaling exists for 17 ≤ p ≤ 131 (tables).
+- `MC/RangeLarge.lean`: such a scaling exists for p ≥ 137 (pigeonhole).
+- `MC/Order4pFinal.lean`: the case ν = 3, Theorem U and Lemma X for p ≥ 17, and the final theorems
+  `theoremA_4p_final`, `theoremC_4p_final`.
 - `cert/`: how the certificate for n = 12 was made (`gen36.py` writes the CNF and converts the
   LRAT proof to `MC/Cert36.lean`; `p36.cnf`, `p36.drat`, `p36.lrat`), and controls. Not needed for
   the build.
@@ -256,8 +275,9 @@ definitions on PG(2, 3), PG(2, 5), PG(2, 7), where they all hold (`check/vacuity
 - `cert28/gen7.py`: generates the tables `groups` and `certs` of `MC/Tab7.lean`. Not needed for the
   build.
 - `cert4p/`: `genp.py p` generates the tables of `MC/Tab11.lean` and `MC/Tab13.lean` (about 10 minutes
-  for p = 13); `scan.py p` is the numerical search for ν = 2, 3, 4 (needs NumPy). Not needed for the
-  build.
+  for p = 13); `scan.py p` is a numerical search (needs NumPy) in which `TabKill p 2`,
+  `TabKill p 3` and `TabConc p` had no exception for p ≤ 23. It is not used by the final theorems. Not
+  needed for the build.
 - `check/`: independent Python checks of the statements formalised for n = 12, and of the
   hypotheses on small planes (`vacuity.py`). Not needed for the build.
 
@@ -271,6 +291,6 @@ lake env lean AxiomCheck.lean
 
 The certificate files `Star5CertA.lean`, `Star5CertB.lean`, `Pat5.lean` and the table in `LP5.lean`
 take from under one to about three minutes each, `Tab11.lean` about 80 seconds and `Tab13.lean` about
-200 seconds.
+200 seconds, `RangeDec.lean` about four minutes.
 
 Toolchain `leanprover/lean4:v4.37.0-rc1`, Mathlib `v4.37.0-rc1`.

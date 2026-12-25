@@ -94,4 +94,44 @@ When is Theorem B outside Moorhouse's own consequence? Since p > m and p is odd,
 
 For a fixed m the small primes p ≤ 7^{m−1} would need a scan as in §5.3. We have done this only for m = 4. For m ≥ p (orders 24, 40, 45, 48, …) the shapes of g multiply and a search with symmetry reduction would be needed; the author's attempt for n = 24 did not finish.
 
-**Confidence.** Lemma X for m = 4 and all odd p: 95%. Theorem A for all 4p: 88%. Theorem B: we estimate it like Theorem A (88%), because Lemma 5.2 and Theorem 5.3 are short hand proofs that were re-derived, and the remaining uncertainty lies in the shared chain (§1–§3.2). For n = 12, 20, 28, 44 and 52, Theorem A is machine-checked (Lean 4, [`lean-orders-4p/`](../lean-orders-4p/README.md)). Not peer reviewed.
+## 5.5 A second proof for m = 4 and p ≥ 17: two values and a square
+
+This proof excludes (*) for n = 4p, p ≥ 17, without Lemma B, Theorem G' and the scan. It is elementary: no characters are used except in Lemma 5.1. It is the proof formalised in Lean ([`MC/Range.lean`](../lean-orders-4p/MC/Range.lean)).
+
+For x ∈ F_p let [x] be its least absolute residue, so |[x]| ≤ (p − 1)/2. Write g_i as a multiset e_i = {e_{i1}, …, e_{i4}} of F_p. By Lemma 5.1 the e_i are homometric: the 16 differences e_{ij} − e_{ik} form the same multiset for i = 1, …, 4. For r ∈ F_p put
+
+Q(r) = Σ_{j<k} [r(e_{ij} − e_{ik})]²,
+
+which therefore does not depend on i. A *lift* of a multiset e = {e_1, …, e_4} for r is a function δ : F_p → Z with δ(x) ≡ rx + c (mod p) for a constant c, and δ(e_k) − δ(e_j) = [r(e_k − e_j)] for all j, k.
+
+**Proposition 5.5.** Suppose (*) holds for m = 4, and let r ∈ F_p be such that each e_i has a lift for r. Then p² − Q(r) is a perfect square. If moreover |[r(e_{1j} − e_{1k})]| < p/4 for all j, k, then Q(r) = 0.
+
+*Proof.* Let δ_i, c_i be the lifts and S(P) = Σ_i δ_i(ψ_i(P)). Since Σψ_i = 0, S(P) ≡ Σc_i (mod p) for every point P. The values of ψ_i are elements of e_i, so for two points P, P' the difference S(P) − S(P') is a sum of four integers of the form [r(e_{ik} − e_{ij})], each of absolute value < p/2. Hence |S(P) − S(P')| < 2p, and with v = min S we get S(P) ∈ {v, v + p} for every P. So, in the notation of §5.1,
+
+E (S − v)(S − v − p) = 0.
+
+The variables δ_i(ψ_i) are pairwise independent, and δ_i(ψ_i) takes the values δ_i(e_{ij}), j = 1, …, 4, with probability 1/4 each (counted with multiplicity). Its variance is (1/16) Σ_{j<k} (δ_i(e_{ij}) − δ_i(e_{ik}))² = Q(r)/16. So Var S = Q(r)/4, and E S = M/4 for an integer M. With X = M − 4v,
+
+0 = Var S + (E S − v)(E S − v − p) = Q(r)/4 + X(X − 4p)/16, i.e. p² − Q(r) = (X/2 − p)².
+
+The left side is an integer, so X/2 − p is an integer. If all the distances are < p/4 (this holds then for every e_i, since the e_i have the same differences), then |S(P) − S(P')| < p, so S is constant and Q(r) = 4 Var S = 0. ∎
+
+**Lemma 5.6.** If no three numbers |[r(e_j − e_k)]| (repetitions and 0 allowed) have sum p, then every multiset homometric to e has a lift for r. In particular this holds if all |[r(e_j − e_k)]| < p/3.
+
+*Proof.* Let e' be homometric to e and δ(x) = [r(x − e'_1)]. For given j, k put A = [r(e'_k − e'_1)], B = [r(e'_j − e'_1)], C = [r(e'_k − e'_j)]. Then A − B − C is divisible by p and has absolute value < 3p/2, so it is 0 or ±p. If it is p, then A ≥ 0, B ≤ 0 and C ≤ 0, because each of |A|, |B|, |C| is < p/2; so |A| + |B| + |C| = p, contrary to the assumption, since |A|, |B|, |C| also occur for e. The value −p is excluded in the same way. So δ(e'_k) − δ(e'_j) = C. ∎
+
+**Lemma 5.7.** Let p ≥ 137 and e_1, …, e_4 ∈ F_p. There is r ≠ 0 with |[r(e_j − e_k)]| < p/4 for all j, k.
+
+*Proof.* Let W = ⌊(p − 1)/8⌋ ≥ 17. The set Y of all y ∈ {0, …, W}⁴ with min_j y_j = 0 has (W + 1)⁴ − W⁴ = 4W³ + 6W² + 4W + 1 elements. This is > 64(W + 1)² ≥ p² for W ≥ 17 (for W = 17: 21455 > 20736, and the difference increases with W). So the map (t, y) ↦ (y_j − y_1 + t(e_j − e_1))_{j=2,3,4} from F_p × Y to F_p³ is not injective. Let (t, y) ≠ (t', y') have the same image and r = t − t'. Then r(e_k − e_j) ≡ (y'_k − y_k) − (y'_j − y_j) for all j, k, and the right side has absolute value ≤ 2W < p/4, so it is [r(e_k − e_j)]. If r = 0, then y' − y is a constant vector; since min y = min y' = 0, y = y', a contradiction. ∎
+
+**Theorem 5.8.** For every prime p ≥ 17, (*) is impossible for n = 4p.
+
+*Proof.* Let e = e_1. It has two different elements, since g_1 is not concentrated.
+
+*p ≥ 137.* Take r from Lemma 5.7. By Lemma 5.6 every e_i has a lift for r, so Q(r) = 0 by Proposition 5.5. But r ≠ 0 and e has two different elements, so Q(r) > 0.
+
+*17 ≤ p ≤ 131.* By an affine map x ↦ α(x − β), α ≠ 0 (which only changes r by a factor), we may assume e = {0, 1, a, b}. A finite search gives, for each such p and all a, b, an r for which p² − Q(r) is not a perfect square and every multiset homometric to e has a lift for r. This contradicts Proposition 5.5. For p ≥ 29 there is always such an r that satisfies the condition of Lemma 5.6. For p = 17, 19, 23 this fails for some a, b, and there the lifts of all multisets homometric to e are checked directly. ∎
+
+The finite search is checked in the Lean kernel ([`MC/RangeDec.lean`](../lean-orders-4p/MC/RangeDec.lean)) and by an independent program in integer arithmetic ([`range4p.py`](../code/independent/range4p.py), log [`range4p.log`](../code/independent/range4p.log)).
+
+**Confidence.** Lemma X for m = 4 and all odd p: 95%. Theorem A is machine-checked (Lean 4, [`lean-orders-4p/`](../lean-orders-4p/README.md)) for every odd prime p. The Lean proof uses §5.5 for p ≥ 17 and does not use Lemma 5.2, Theorem 5.3 or the scans of §5.3: these are a hand proof and computations, not machine-checked, and no longer needed for Theorem A. Theorem B: 88%, because Lemma 5.2 and Theorem 5.3 are short hand proofs that were re-derived, and the remaining uncertainty lies in the hand steps of the chain (§1–§3.2). Not peer reviewed.

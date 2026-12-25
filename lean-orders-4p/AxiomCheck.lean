@@ -95,3 +95,24 @@ import MC
 #print MC.TabConc
 #print MC.ConvH
 #print MC.MomH
+-- every order 4p, final
+#print axioms MC.TabGen.homG
+#print axioms MC.Range.lift_of
+#print axioms MC.RangeTab.FP_of_tab
+#print axioms MC.RangeTab.tab17
+#print axioms MC.RangeTab.tab131
+#print axioms MC.RangeTab.FP_large
+#print axioms MC.Range.FP_all
+#print axioms MC.ProjectivePlane.quad_sum
+#print axioms MC.ProjectivePlane.star_false
+#print axioms MC.ProjectivePlane.pars
+#print axioms MC.ProjectivePlane.no_nu3
+#print axioms MC.ProjectivePlane.nu4_conc
+#print axioms MC.ProjectivePlane.coherent_f
+#print axioms MC.ProjectivePlane.theoremU_4p_f
+#print axioms MC.ProjectivePlane.lemmaX_4p_f
+#print axioms MC.ProjectivePlane.theoremA_4p_final
+#print axioms MC.ProjectivePlane.theoremC_4p_final
+#check @MC.ProjectivePlane.theoremU_4p_f
+#check @MC.ProjectivePlane.theoremA_4p_final
+#check @MC.ProjectivePlane.theoremC_4p_final
