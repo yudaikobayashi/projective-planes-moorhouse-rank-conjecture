@@ -56,3 +56,42 @@ import MC
 #check @MC.ProjectivePlane.theoremU_28
 #check @MC.ProjectivePlane.theoremA_28_final
 #check @MC.ProjectivePlane.theoremC_28_final
+-- orders 44 and 52
+#print axioms MC.DegP.fam_const
+#print axioms MC.TabP.tabHyp_of
+#print axioms MC.Tab11.shift_table
+#print axioms MC.Tab11.main_table
+#print axioms MC.Tab11.tabHyp
+#print axioms MC.Tab13.shift_table
+#print axioms MC.Tab13.main_table
+#print axioms MC.Tab13.tabHyp
+#print axioms MC.ProjectivePlane.shapeIV_false
+#print axioms MC.ProjectivePlane.lemmaX_44
+#print axioms MC.ProjectivePlane.theoremU_44
+#print axioms MC.ProjectivePlane.theoremA_44_final
+#print axioms MC.ProjectivePlane.theoremC_44_final
+#check @MC.ProjectivePlane.theoremA_44_final
+#check @MC.ProjectivePlane.theoremC_44_final
+#print axioms MC.ProjectivePlane.lemmaX_52
+#print axioms MC.ProjectivePlane.theoremU_52
+#print axioms MC.ProjectivePlane.theoremA_52_final
+#print axioms MC.ProjectivePlane.theoremC_52_final
+#check @MC.ProjectivePlane.theoremA_52_final
+#check @MC.ProjectivePlane.theoremC_52_final
+-- order 4p (for p ≥ 17 assuming `TabKill p 3` and `TabConc p`)
+#print axioms MC.ProjectivePlane.theoremU_4p_all
+#print axioms MC.ProjectivePlane.lemmaX_4p_all
+#print axioms MC.ProjectivePlane.theoremA_4p_all
+#print axioms MC.ProjectivePlane.theoremC_4p_all
+#print axioms MC.TabGen.tabHyp_of_nu
+#print axioms MC.TabGen.tabKill2
+#print axioms MC.ProjectivePlane.tabHyp_ge17
+#print axioms MC.ProjectivePlane.theoremA_4p
+#print axioms MC.ProjectivePlane.theoremC_4p
+#check @MC.TabGen.tabKill2
+#check @MC.ProjectivePlane.theoremA_4p
+#check @MC.ProjectivePlane.theoremC_4p
+#print MC.TabKill
+#print MC.TabConc
+#print MC.ConvH
+#print MC.MomH

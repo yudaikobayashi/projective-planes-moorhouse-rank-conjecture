@@ -94,4 +94,4 @@ When is Theorem B outside Moorhouse's own consequence? Since p > m and p is odd,
 
 For a fixed m the small primes p ≤ 7^{m−1} would need a scan as in §5.3. We have done this only for m = 4. For m ≥ p (orders 24, 40, 45, 48, …) the shapes of g multiply and a search with symmetry reduction would be needed; the author's attempt for n = 24 did not finish.
 
-**Confidence.** Lemma X for m = 4 and all odd p: 95%. Theorem A for all 4p: 88%. Theorem B: we estimate it like Theorem A (88%), because Lemma 5.2 and Theorem 5.3 are short hand proofs that were re-derived, and the remaining uncertainty lies in the shared chain (§1–§3.2). For n = 12, 20 and 28, Theorem A is machine-checked (Lean 4, [`lean-orders-4p/`](../lean-orders-4p/README.md)). Not peer reviewed.
+**Confidence.** Lemma X for m = 4 and all odd p: 95%. Theorem A for all 4p: 88%. Theorem B: we estimate it like Theorem A (88%), because Lemma 5.2 and Theorem 5.3 are short hand proofs that were re-derived, and the remaining uncertainty lies in the shared chain (§1–§3.2). For n = 12, 20, 28, 44 and 52, Theorem A is machine-checked (Lean 4, [`lean-orders-4p/`](../lean-orders-4p/README.md)). Not peer reviewed.
