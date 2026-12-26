@@ -1,0 +1,19 @@
+maximal determinants of 0/1 matrices, sizes 1..6: [1, 1, 2, 3, 5, 9]
+p=7 n=28: difference matrix with 6 rows, net axioms, sign rows independent: ok
+  3 rows: dim Aff [0], dim N_K [2], dim N_(K+inf) [5]
+  4 rows: dim Aff [0], dim N_K [3], dim N_(K+inf) [7]
+  5 rows: dim Aff [0], dim N_K [4], dim N_(K+inf) [9]
+  6 rows: dim Aff [0], dim N_K [5], dim N_(K+inf) [11]
+  violations of a stage: 0 of 441 pairs
+p=11 n=44: difference matrix with 6 rows, net axioms, sign rows independent: ok
+  3 rows: dim Aff [0], dim N_K [2], dim N_(K+inf) [5]
+  4 rows: dim Aff [0], dim N_K [3], dim N_(K+inf) [7]
+  5 rows: dim Aff [0], dim N_K [4], dim N_(K+inf) [9]
+  6 rows: dim Aff [0], dim N_K [5], dim N_(K+inf) [11]
+  violations of a stage: 0 of 441 pairs
+p=13 n=52: difference matrix with 6 rows, net axioms, sign rows independent: ok
+  3 rows: dim Aff [0], dim N_K [2], dim N_(K+inf) [5]
+  4 rows: dim Aff [0], dim N_K [3], dim N_(K+inf) [7]
+  5 rows: dim Aff [0], dim N_K [4], dim N_(K+inf) [9]
+  6 rows: dim Aff [0], dim N_K [5], dim N_(K+inf) [11]
+  violations of a stage: 0 of 441 pairs

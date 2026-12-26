@@ -301,3 +301,5 @@ We did not find Theorems CT1 to CT4 in these sources. We could not read S. T. Do
 - [M06] G. E. Moorhouse, Ranks of nets, Quasigroups Related Systems 14 (2006) 61–72; https://ericmoorhouse.org/pub/qrs.pdf.
 - [M10] G. E. Moorhouse, Codes of nets and projective planes, Contemp. Math. 523 (2010); https://ericmoorhouse.org/pub/4nets.pdf.
 - [Msl] G. E. Moorhouse, p-Ranks of nets (slides); https://ericmoorhouse.org/slides/quasigp.pdf.
+
+**Addendum.** [`sign-rows-and-five-rows.md`](sign-rows-and-five-rows.md) extends Lemma CT4.1(b) to every odd prime and Theorem CT3 (1)–(3) to five rows for p ≥ 5, six rows for p ≥ 7 and seven rows for p ≥ 11, so the statements above marked as open for five or more rows are settled except when Aff(K) ≠ 0. For the dihedral groups with p ≥ 5 see the repository [moorhouse-rank-conjecture-counterexamples-odd-primes](https://github.com/yudaikobayashi/moorhouse-rank-conjecture-counterexamples-odd-primes), where stage 5 fails.
