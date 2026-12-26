@@ -1,0 +1,6 @@
+Z3 x F4 4-net (order 12)     n=12 p=3 k=4: pairs (i,J,J') 24, both with nonconstant elements 0, NOT orthogonal 0
+Z5 x F4 5-net (order 20)     n=20 p=5 k=5: pairs (i,J,J') 125, both with nonconstant elements 15, NOT orthogonal 0
+Z7 x F4 5-net (order 28)     n=28 p=7 k=5: pairs (i,J,J') 125, both with nonconstant elements 15, NOT orthogonal 0
+AG(2,9) 7 classes [0, 4, 5, 6, 7, 8, 9] (control) n=9 p=3 k=7: pairs (i,J,J') 2107, both with nonconstant elements 910, NOT orthogonal 70
+AG(2,9) 7 classes [0, 1, 2, 3, 7, 8, 9] (control) n=9 p=3 k=7: pairs (i,J,J') 2107, both with nonconstant elements 910, NOT orthogonal 70
+AG(2,9) 7 classes [0, 1, 3, 4, 5, 6, 7] (control) n=9 p=3 k=7: pairs (i,J,J') 2107, both with nonconstant elements 910, NOT orthogonal 70

@@ -6,6 +6,7 @@ These programs were written for the re-check, without reading the author's progr
 |---|---|---|---|
 | `duality_check.py` | from incidence matrices of PG(2, q), q = 2, 3, 4, 5, 7, 8, 9, the Hall plane of order 9 and its dual: d(K), d'(K), dim N_K; the general duality d'(K^c) − d(K) = (n+1−k)n − dim H; N_K = d'(K) for k ≤ n; for p ∥ n the formula of Theorem 1.3 | codes.md, Lemma 1.2, Thm. 1.3 | `duality_check.log` |
 | `chk_ag.py` | W_i(J^c) = W_i(J)^⊥ and dim W_i(J) = \|J\| in AG(2, 5), AG(2, 7) | nets.md, Lemma 2.2 | `chk_ag.log` |
+| `chk_net_orth.py` | Lemma 2.2(a) in nets not known to lie in a plane (group nets of orders 12, 20, 28), and its failure when p² divides n (7 classes of AG(2, 9), p = 3) | nets.md, Lemma 2.2 | `chk_net_orth.log` |
 | `chk.py p seed N1 N2` | group nets (x, y, x+y, x+θ(y)) over Z_p × Z_2²: dimensions, special 3-subnets, balancedness, type | nets.md, §2.5 | `chk_p5.log` |
 | `chk2.py` | Z_5 × F_4: three pairwise coherent classes (the bound of Lemma 2.3 is attained), a² ∈ W_0(J), dim N of the 5-net = 10 | nets.md, Lemma 2.3, Remark 2.4 | `chk2.log` |
 | `supp_check.py` | rule (R): all support patterns for types I and II, p = 3, 5, 7, built from the quotient maps F_p³ → F_p³/⟨t_i⟩ | lemma_x.md, Prop. 3.2 | `supp_check.log` |

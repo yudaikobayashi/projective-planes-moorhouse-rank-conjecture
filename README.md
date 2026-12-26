@@ -113,7 +113,7 @@ Theorems A and C are machine-checked (Lean 4) for every odd prime p; the remaini
 ## Contents
 
 - [`notes/codes.md`](notes/codes.md): the code of the plane (Prop. 1.1), relation spaces of nets (Lemma 1.2), the duality (Theorem 1.3), the hypothesis and (E) (Prop. 1.5).
-- [`notes/nets.md`](notes/nets.md): relations of 3-nets (Lemma 2.1), orthogonality inside a plane (Lemma 2.2, not needed for the main theorems), coherent classes (Lemma 2.3), types of 4-nets (Prop. 2.5), models.
+- [`notes/nets.md`](notes/nets.md): relations of 3-nets (Lemma 2.1), orthogonality (Lemma 2.2: part (a) for any net, part (b) inside a plane; not needed for the main theorems), coherent classes (Lemma 2.3), types of 4-nets (Prop. 2.5), models.
 - [`notes/lemma_x.md`](notes/lemma_x.md): Moorhouse's Lemma 3.5 for any order (Lemma 3.1), structure (*) (Prop. 3.2), the computations for n = 12, 20, 28 (Props. 3.3–3.6), Lemma X for these orders (Theorem 3.7).
 - [`notes/order_4p.md`](notes/order_4p.md): homometry (Lemma 5.1), Lemma B (5.2), Theorem G' (5.3), Lemma X for all 4p (Theorem 5.4), Theorems A and B, a second proof for p ≥ 17 (§5.5).
 - [`notes/theorem_u.md`](notes/theorem_u.md): the three types without dim N = 6 (Lemma 6.1), support patterns of the independent type (Prop. 6.2), linear patterns (Prop. 6.3), n = 28 (Lemma 6.4), Theorem U (6.5), the net statement (Cor. 6.6), the case k = n − 1 (Prop. 6.7), Theorem C for n = 12, 20, 28, unconditional counts (Cor. 6.8, proved in §10).

@@ -12,21 +12,43 @@ For f : X → F_p put S(f) = Σ_{x∈X} ζ^{f(x)}, ζ = e^{2πi/p}. A function f
 
 The constant relations form a 2-dimensional subspace of N. We call a 3-net **special** (over F_p) if dim N = 3, i.e. it has a nonconstant relation, unique up to scalars and constant relations. Under (E) ([`codes.md`](codes.md), Prop. 1.5) every 3-subnet of the affine plane is special. In a special 3-net {i, j, l} we write the nonconstant relation as (a, b, c) and call a its *X_i-component*; by Lemma 2.1 it is balanced, and it is determined up to a nonzero scalar and an additive constant.
 
-## 2.2 Orthogonality (inside a plane; not used for the main theorem)
+## 2.2 Orthogonality (not used for the main theorem)
 
-Let 𝒜 be an affine plane of order n with p ∥ n, I its set of classes. For i ∈ I and J ⊂ I ∖ {i} let
+Let 𝒩 be a net of order n = pm with p ∤ m, and I its set of classes. For i ∈ I and J ⊂ I ∖ {i} let
 
 W_i(J) = { g|_{X_i} : g ∈ N_{J∪{i}} } ⊂ F^{X_i}.
 
 **Lemma 2.2.**
-(a) If J ∩ J' = ∅ and J ∪ J' ∪ {i} ≠ I, then W_i(J) ⊥ W_i(J') for the standard inner product on F^{X_i}.
-(b) Under (E), for 1 ≤ |J| ≤ n − 1: dim W_i(J) = |J|, the constants lie in W_i(J), every element of W_i(J) has sum 0, and W_i(J^c) = W_i(J)^⊥, where J^c = I ∖ ({i} ∪ J).
+(a) (Any net.) If J, J' ⊂ I ∖ {i} are disjoint, then W_i(J) ⊥ W_i(J') for the standard inner product on F^{X_i}.
+(b) (Inside a plane.) Let 𝒩 be an affine plane 𝒜 of order n. Under (E), for 1 ≤ |J| ≤ n − 1: dim W_i(J) = |J|, the constants lie in W_i(J), every element of W_i(J) has sum 0, and W_i(J^c) = W_i(J)^⊥, where J^c = I ∖ ({i} ∪ J).
 
-*Proof.* (a) By [`codes.md`](codes.md), Lemma 1.2 both relations are words of H (on the lines of the projective plane), H ⊂ H^⊥ (Prop. 1.1), and the supports meet only in X_i. (b) The kernel of the restriction N_{J∪{i}} → F^{X_i} is N_J, so dim W_i(J) = C(|J|+1, 2) − C(|J|, 2) = |J|. Constants: (1 on X_i, −1 on one class of J). Sum 0: Lemma 1.2. The complementary statement follows from (a) and dim W_i(J) + dim W_i(J^c) = n, the form being nondegenerate. ∎
+*Proof.* (a) W_i(∅) = 0, so let J and J' be non-empty. Let g ∈ N_{J∪{i}} and g' ∈ N_{J'∪{i}}, and put K' = J' ∪ {i}.
 
-The inner product of a balanced function with itself is m Σ_{s∈F_p} s² = m(p−1)p(2p−1)/6 ≡ 0 for p ≥ 5. Orthogonality needs the plane: inside the net alone the analogous computation only gives n·Σ f f' = 0.
+*The class sums of g' vanish.* Let s_l = Σ_{x∈X_l} g'_l(x) for l ∈ K'. Adding the relation g' over the n points of a line of a class j ∈ J (every line of a class l ∈ K' meets it once) gives Σ_{l∈K'} s_l = 0. Adding it over the n points of a line ℓ of a class l_0 ∈ K' gives n g'_{l_0}(ℓ) + Σ_{l≠l_0} s_l = 0, so Σ_{l≠l_0} s_l = 0 because p | n. Hence s_{l_0} = 0 for every l_0 ∈ K'.
 
-Checked in AG(2, 5) and AG(2, 7) for i = 0 and all J (30 and 126 sets): [`code/independent/chk_ag.py`](../code/independent/chk_ag.py).
+*An integer lift.* Choose G_l : X_l → ℤ with G_l ≡ g'_l (mod p) and Σ_{x∈X_l} G_l(x) = 0 exactly (change one value by a multiple of p). For every point P, Σ_{l∈K'} G_l(L_l(P)) ≡ 0 (mod p); let h(P) ∈ ℤ be this sum divided by p. For a line ℓ of a class j ∈ J, every line of each class of K' meets ℓ once, so
+
+p Σ_{P∈ℓ} h(P) = Σ_{l∈K'} Σ_{x∈X_l} G_l(x) = 0, i.e. Σ_{P∈ℓ} h(P) = 0.
+
+For a line ℓ ∈ X_i the class i contributes n G_i(ℓ) and the other classes of K' contribute 0, so
+
+Σ_{P∈ℓ} h(P) = (n/p) G_i(ℓ) = m G_i(ℓ) ≡ m g'_i(ℓ) (mod p).
+
+*The inner product.* Working modulo p and using the relation g_i(L_i(P)) = −Σ_{j∈J} g_j(L_j(P)):
+
+m Σ_{ℓ∈X_i} g_i(ℓ) g'_i(ℓ) = Σ_{ℓ∈X_i} g_i(ℓ) Σ_{P∈ℓ} h(P) = Σ_P h(P) g_i(L_i(P)) = −Σ_{j∈J} Σ_{ℓ∈X_j} g_j(ℓ) Σ_{P∈ℓ} h(P) = 0.
+
+Since p ∤ m, Σ_{ℓ∈X_i} g_i(ℓ) g'_i(ℓ) = 0.
+
+(b) The kernel of the restriction N_{J∪{i}} → F^{X_i} is N_J, so dim W_i(J) = C(|J|+1, 2) − C(|J|, 2) = |J|. Constants: (1 on X_i, −1 on one class of J). Sum 0: [`codes.md`](codes.md), Lemma 1.2. The complementary statement follows from (a) and dim W_i(J) + dim W_i(J^c) = n, the form being nondegenerate. ∎
+
+(Inside a plane, (a) for J ∪ J' ∪ {i} ≠ I also follows from Lemma 1.2 and H ⊂ H^⊥: both relations are words of H whose supports meet only in X_i.)
+
+The inner product of a balanced function with itself is m Σ_{s∈F_p} s² = m(p−1)p(2p−1)/6 ≡ 0 for p ≥ 5.
+
+So the orthogonality (a) is a property of nets; what needs the plane, and (E), is the equality in (b), through the dimension count. The assumption p ∤ m cannot be dropped in (a): among 7 parallel classes of AG(2, 9) with p = 3 there are triples (i, J, J') with W_i(J) not orthogonal to W_i(J').
+
+Checked in AG(2, 5) and AG(2, 7) for i = 0 and all J (30 and 126 sets): [`code/independent/chk_ag.py`](../code/independent/chk_ag.py). Lemma 2.2(a) for nets that are not known to lie in a plane (the group nets on Z_5 × F_4 and Z_7 × F_4 with 5 classes, orders 20 and 28: all 125 triples (i, J, J') each), and its failure for 7 classes of AG(2, 9) with p = 3 (70 of 2107 triples): [`code/independent/chk_net_orth.py`](../code/independent/chk_net_orth.py).
 
 ## 2.3 Coherent classes
 
