@@ -1,0 +1,58 @@
+1. Theorem 3.1 (a)-(c): matrices M of entries +-tau^a with M M* = n I over Z[Z_p]
+ok    n=12 p=3: M M* = n I over Z[Z_p]
+ok    n=12 p=3: M is not of the form D1 H D2
+ok    n=12 p=3: dim C = np/2 = 18
+ok    n=12 p=3: C is self-orthogonal, so self-dual
+ok    n=12 p=3: A_0 = ... = A_(p-1) = row space of H, dimension n/2 (free module)
+ok    n=12 p=3: d(K) - d(K^c) = p(k - n/2) for 52 random K; d(K) = 0 for |K| <= 4
+ok    n=20 p=5: M M* = n I over Z[Z_p]
+ok    n=20 p=5: M is not of the form D1 H D2
+ok    n=20 p=5: dim C = np/2 = 50
+ok    n=20 p=5: C is self-orthogonal, so self-dual
+ok    n=20 p=5: A_0 = ... = A_(p-1) = row space of H, dimension n/2 (free module)
+ok    n=20 p=5: d(K) - d(K^c) = p(k - n/2) for 84 random K; d(K) = 0 for |K| <= 5
+ok    n=28 p=7: M M* = n I over Z[Z_p]
+ok    n=28 p=7: M is not of the form D1 H D2
+ok    n=28 p=7: dim C = np/2 = 98
+ok    n=28 p=7: C is self-orthogonal, so self-dual
+ok    n=28 p=7: A_0 = ... = A_(p-1) = row space of H, dimension n/2 (free module)
+ok    n=28 p=7: d(K) - d(K^c) = p(k - n/2) for 116 random K; d(K) = 0 for |K| <= 5
+2. Theorem 3.1 (d): generalized Hadamard matrices GH(lambda p; Z_p), p not dividing lambda
+ok    GH(5;Z_5): dim W_1 = n(p+1)/2 = 15, the socle is inside the row module
+ok    GH(5;Z_5): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 2, 3, 4, 5]
+ok    GH(5;Z_5): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 18 random K
+ok    GH(7;Z_7): dim W_1 = n(p+1)/2 = 28, the socle is inside the row module
+ok    GH(7;Z_7): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 2, 3, 4, 5, 6, 7]
+ok    GH(7;Z_7): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 24 random K
+ok    GH(6;Z_3): dim W_1 = n(p+1)/2 = 12, the socle is inside the row module
+ok    GH(6;Z_3): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 5, 6]
+ok    GH(6;Z_3): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 21 random K
+ok    GH(10;Z_5): dim W_1 = n(p+1)/2 = 30, the socle is inside the row module
+ok    GH(10;Z_5): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 5, 5, 9, 10]
+ok    GH(10;Z_5): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 33 random K
+ok    GH(14;Z_7): dim W_1 = n(p+1)/2 = 56, the socle is inside the row module
+ok    GH(14;Z_7): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 5, 6, 8, 9, 13, 14]
+ok    GH(14;Z_7): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 45 random K
+ok    GH(12;Z_3): dim W_1 = n(p+1)/2 = 24, the socle is inside the row module
+ok    GH(12;Z_3): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 11, 12]
+ok    GH(12;Z_3): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 39 random K
+ok    GH(20;Z_5): dim W_1 = n(p+1)/2 = 60, the socle is inside the row module
+ok    GH(20;Z_5): A_(p-2-k) = A_k^perp, A_0 = <1>, A_1 = <1, a_i>; dimensions [1, 9, 11, 19, 20]
+ok    GH(20;Z_5): d_1(K^c + oo) - d_1(K) = n(p+1)/2 - kp for 63 random K
+3. Theorem 3.1 (e): 3-nets of difference matrices with 3 rows over G, relations of the whole net
+ok    Z_3 x Z_2^2: 13 triples, 1 collinear; (d, d with oo) = (3,6) if collinear, (2,5) if not
+ok    Z_3 x Z_2^2: d(oo,a,b) = 3, d(oo,a) = 1
+ok    Z_5 x Z_2^2: 15 triples, 3 collinear; (d, d with oo) = (3,6) if collinear, (2,5) if not
+ok    Z_5 x Z_2^2: d(oo,a,b) = 3, d(oo,a) = 1
+ok    Z_7 x Z_2^2: 17 triples, 5 collinear; (d, d with oo) = (3,6) if collinear, (2,5) if not
+ok    Z_7 x Z_2^2: d(oo,a,b) = 3, d(oo,a) = 1
+ok    Z_3 x Z_2^3: 13 triples, 1 collinear; (d, d with oo) = (3,6) if collinear, (2,5) if not
+ok    Z_3 x Z_2^3: d(oo,a,b) = 3, d(oo,a) = 1
+ok    Z_3 : Z_2^2 (dihedral): d(oo,a,b) = 2
+ok    Z_5 : Z_2^2 (dihedral): d(oo,a,b) = 2
+ok    Z_7 : Z_2^2 (dihedral): d(oo,a,b) = 2
+4. Paley type Hadamard matrix of order 20 modulo 5
+ok    left kernel has dimension 10
+      weight distribution of the left kernel: {0: 1, 8: 2280, 10: 23408, 11: 72960, 12: 241680, 13: 437760, 14: 1203840, 15: 1586880, 16: 2229840, 17: 1901520, 18: 1418160, 19: 528960, 20: 118336}
+ok    every 7 rows are independent; 570 minimal dependent sets of 8 rows
+ALL OK   (34 s)
