@@ -190,5 +190,5 @@ All 3-subnets of both planes have dim N = 4. So for p² | n the increment at k =
 ## 7. Open
 
 - An upper bound for the excess at stage 9, and whether an even stage ≥ 10 can fail in the family (r ≥ 9 needs q ≥ 16, p ≥ 11).
-- An excess larger than 1 in any net with p ∥ n; none is known to us.
+- An excess larger than 1 in any net with p ∥ n and p odd; none is known to us. (For p = 2 there is one: the 6-net of order 14 in §7.1 of the counterexample repository.)
 - An upper bound for the number of classes of a net that contains a violating pair. The examples known to us have at most min(q, p) + 1 ≤ √n + 1 classes.
