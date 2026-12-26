@@ -88,6 +88,18 @@ its class sums are p·c_i = 0.) ∎
 
 The same proof works for k-nets of order p whenever p does not divide k − 1.
 
+*Remarks.* (1) The form is the standard dot product on F_p^{4p} (coordinates = the 4p lines). If M is the
+4p × p² incidence matrix (lines × points), the relations are the vectors f with fᵀM = 0, and the proof is the
+computation of f̃ᵀ M Mᵀ g̃ modulo p² for integer lifts f̃, g̃, with M Mᵀ = p·I + J − (the block matrix with four
+blocks J_p). Equivalently: the F_p-span of the columns of M (the code of length 4p spanned by the points)
+contains its dual.
+(2) The hypothesis p ≠ 3 (for k-nets: p ∤ k − 1) is needed. For the 4-net {(x, y, x + y, x − y)} of order 3 (the
+affine plane), q := (t², t², t², t²) is a relation, because x² + y² + (x + y)² + (x − y)² = 3x² + 3y² = 0; its class sums are
+0 + 1 + 1 = 2 ≠ 0 and Σ_i Σ_t q_i(t)² = 4·2 ≠ 0. The affine planes of order p ≤ 13 (k = p + 1) fail as well (§5.5).
+(3) More generally the proof gives: for a k-net of order n and a prime p that divides n exactly once and does
+not divide k − 1, the space of F_p-relations is totally isotropic (every line lies on n points, the class
+sums vanish as in [SN, Lemma 1.2], and n·Σ_i Q̃_i ≡ 0 (mod p²) gives Σ_i Q̃_i ≡ 0 (mod p)).
+
 ---
 
 ## 2. Theorem Z: counting for arbitrary Δ
@@ -447,8 +459,9 @@ d = 2, 3), 12431 of them not Sidon; a point with t = 1 occurs in 4017 of them. N
 * *Search for instances with n₂ > 0* (part `relaxed`). To test (iii) on complete arrays one needs an array with
   n₂ > 0. None was found: among all 6-point subsets of Z_3², Z_3³ (affine representatives) and random 6-, 9-,
   10-, 12-point subsets of Z_3³, Z_3⁴, Z_9 × Z_3, Z_9², Z_5², no proper subset carries even a "relaxed" array
-  (all pairs bijective except (3, 4)); the whole group Z_3² does (for the whole group Z_9 the search was cut off). So (iii) and (iv) are verified by the local enumeration
-  above and by their consistency with all exact searches, not on a complete array with n₂ > 0.
+  (all pairs bijective except (3, 4)); the whole group Z_3² does (for the whole group Z_9 the search was cut off). So (iii) is verified by the local enumeration
+  above and by its consistency with all exact searches, not on a complete array with n₂ > 0. For (iv) complete
+  arrays exist in groups with elements of order 2 (§5.5).
 * *The set of two half-lines* (part `quad`): for all primes 11 ≤ p < 200, n₁ = n₂ = 0 and Σ_A a ≠ 0.
 
 **5.4 Monomial graphs** (Remark R.2). `search_candidates.py`: all exponents 2 ≤ e ≤ p − 2 for 5 ≤ p < 200, and
@@ -459,6 +472,25 @@ symmetry assumed: none for (p, e) = (101, 25), (109, 18), (139, 23), (157, 26) (
 nodes); for (193, 32) the search was stopped at the time limit, undecided. `homogeneous_search.py`: orthogonal arrays in Z₀ that
 are invariant under the scalings: none for the 26 pairs with p < 200 and for (p, e) = (211, 35), (211, 175),
 (223, 37), (229, 38), (241, 40), (277, 46) (complete searches; controls: found for lines, none for the parabola).
+
+**5.5 Second independent check of Lemma Q and Theorem R (iv), (v)** (`lemma_q.py`, `lemma_q_composite.py`,
+`rigid_iv_v.py`; written without reading the scripts above).
+
+* *Lemma Q.* Relation spaces computed as the left null space of the incidence matrix, Gram matrix for the dot
+  product: zero for all 105 different stored 4-nets and 4-subnets (p = 7, 11, 13, 17; d = 1, 2, 3; this includes
+  the two-plane net of order 13), for the stored 5- and 6-nets (p = 7, 11), and for Desarguesian k-nets,
+  p = 3, 5, 7, 11, 13, 3 ≤ k ≤ p. Not zero for the affine planes (k = p + 1) of order 3, 5, 7, 11, 13; in particular
+  not for the 4-net of order 3. For the nets (x, y, x + ty) over Z_n, n = 6, 10, 12, 14, 15, 21, 35, 45, 55 and primes p
+  dividing n exactly once: zero whenever p ∤ k − 1 (Remark (3) of §1.3).
+* *Theorem R in the generality of Remark R.1.* For every abelian group G and all n-point subsets A ∋ 0 with
+  (n, |G|) in the ranges n = 3, |G| ≤ 40; n = 4, |G| ≤ 28; n = 5, |G| ≤ 22; n = 7, |G| ≤ 14; n = 8, |G| ≤ 11, all sets
+  of n² rows of Z₀ with all six pairs bijective were listed (99133 sets; for one set, the group Z_2³ itself, only
+  the first 3000 arrays). In groups of odd order only cosets carry an array (3 sets, 200 arrays). In groups with
+  elements of order 2 there are 48 sets that are not cosets and carry an array, all with n = 4, in
+  Z_2 × Z_4, Z_2² × Z_4, Z_2 × Z_8, Z_4², Z_2 × Z_12; the smallest is A = {(0, 0), (0, 1), (1, 0), (1, 3)} ⊂ Z_2 × Z_4, with
+  R_A = 2 on six sums and two arrays. On all arrays found, (I/II), (ii), (iv) hold, and so do (iii), (v) when G
+  has no element of order 2; (iv) was tested on 768 pairs x ≠ y with R_A(x + y) = 2, all in the 96 arrays on the
+  48 sets just described.
 
 ---
 
@@ -472,7 +504,8 @@ are invariant under the scalings: none for the 26 pairs with p < 200 and for (p,
 * The Sidon case with a fibre of size ≥ 3 (outside [SN, Lemma D]).
 * Whether a 4-net of prime order without cyclic 3-subnet, d ≥ 2, with a non-Sidon class exists at all.
 * Whether an orthogonal array in Z₀ with n₂ > 0, or with a sum x + y, x ≠ y, having only the trivial
-  representations, exists in any abelian group (§5.3).
+  representations, exists in an abelian group of odd order (§5.3). In groups with elements of order 2 the
+  second kind exists (§5.5: a 4-point set in Z_2 × Z_4 that is not a coset).
 
 ## 7. Related work
 
@@ -481,8 +514,13 @@ are invariant under the scalings: none for the 26 pairs with p < 200 and for (p,
 3.7–3.9]). It does not consider the sets Z, difference functions, the sizes of the fibres of R_ij, or
 configurations of the form ±A + t. For 3-nets, [M06, Theorem 5.4] shows that all power sums Σ_x f(x)^r,
 r ≤ p − 2, of a relation vanish; Lemma Q is a statement of this kind for 4-nets in degree 2, with a different
-proof (reduction modulo p²). We did not find Lemma Q, Theorem Z, Theorem B or Theorem R in [M91], [M06], [M10]
-or in the literature on Sidon sets and homometric sets that we searched.
+proof (reduction modulo p²). The proof of Lemma Q is the usual argument for self-orthogonality of codes of
+designs when p divides the order exactly once (compute M Mᵀ modulo p²), applied to the columns of the incidence
+matrix and combined with [M10, Theorem 3.4]; [M10] states the vanishing of the class sums and that it fails
+for k = p + 1, but no statement about Σ_i Σ_x f_i(x) g_i(x). We did not find Lemma Q, Theorem Z, Theorem B or
+Theorem R in [M91], [M06], [M10], in Moorhouse's two other papers on codes of nets (Codes of nets with
+translations, 1991; On codes of Bruck nets and projective planes, 1993), or in the literature on Sidon sets
+and homometric sets that we searched.
 
 ## References
 

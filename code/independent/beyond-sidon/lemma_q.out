@@ -1,0 +1,52 @@
+== stored nets (4-subnets and full k-nets)
+  duplicate file 35
+  ('k=4 p=11', 'd=1', 'isotropic', 'class sums 0') 15
+  ('k=4 p=11', 'd=2', 'isotropic', 'class sums 0') 16
+  ('k=4 p=11', 'd=3', 'isotropic', 'class sums 0') 10
+  ('k=4 p=13', 'd=1', 'isotropic', 'class sums 0') 25
+  ('k=4 p=13', 'd=2', 'isotropic', 'class sums 0') 1
+  ('k=4 p=17', 'd=1', 'isotropic', 'class sums 0') 1
+  ('k=4 p=17', 'd=3', 'isotropic', 'class sums 0') 2
+  ('k=4 p=7', 'd=1', 'isotropic', 'class sums 0') 4
+  ('k=4 p=7', 'd=2', 'isotropic', 'class sums 0') 1
+  ('k=4 p=7', 'd=3', 'isotropic', 'class sums 0') 30
+  ('k=5 p=11', 'd=3', 'isotropic', 'class sums 0') 1
+  ('k=5 p=11', 'd=4', 'isotropic', 'class sums 0') 2
+  ('k=5 p=7', 'd=6', 'isotropic', 'class sums 0') 1
+  ('k=6 p=11', 'd=7', 'isotropic', 'class sums 0') 1
+violations with p not dividing k-1: []
+== Desarguesian k-nets (classes x, y, x+t*y for t in T), all T up to the stated size
+  p=3 k=3 p|k-1:False d=1 isotropic=True  (2 nets)
+  p=3 k=4 p|k-1:True d=3 isotropic=False  (1 nets)
+  p=5 k=3 p|k-1:False d=1 isotropic=True  (4 nets)
+  p=5 k=4 p|k-1:False d=3 isotropic=True  (6 nets)
+  p=5 k=5 p|k-1:False d=6 isotropic=True  (4 nets)
+  p=5 k=6 p|k-1:True d=10 isotropic=False  (1 nets)
+  p=7 k=3 p|k-1:False d=1 isotropic=True  (6 nets)
+  p=7 k=4 p|k-1:False d=3 isotropic=True  (12 nets)
+  p=7 k=5 p|k-1:False d=6 isotropic=True  (12 nets)
+  p=7 k=6 p|k-1:False d=10 isotropic=True  (12 nets)
+  p=7 k=7 p|k-1:False d=15 isotropic=True  (6 nets)
+  p=7 k=8 p|k-1:True d=21 isotropic=False  (1 nets)
+  p=11 k=3 p|k-1:False d=1 isotropic=True  (10 nets)
+  p=11 k=4 p|k-1:False d=3 isotropic=True  (12 nets)
+  p=11 k=5 p|k-1:False d=6 isotropic=True  (12 nets)
+  p=11 k=6 p|k-1:False d=10 isotropic=True  (12 nets)
+  p=11 k=7 p|k-1:False d=15 isotropic=True  (12 nets)
+  p=11 k=8 p|k-1:False d=21 isotropic=True  (12 nets)
+  p=11 k=9 p|k-1:False d=28 isotropic=True  (12 nets)
+  p=11 k=10 p|k-1:False d=36 isotropic=True  (12 nets)
+  p=11 k=11 p|k-1:False d=45 isotropic=True  (10 nets)
+  p=11 k=12 p|k-1:True d=55 isotropic=False  (1 nets)
+  p=13 k=3 p|k-1:False d=1 isotropic=True  (12 nets)
+  p=13 k=4 p|k-1:False d=3 isotropic=True  (12 nets)
+  p=13 k=5 p|k-1:False d=6 isotropic=True  (12 nets)
+  p=13 k=6 p|k-1:False d=10 isotropic=True  (12 nets)
+  p=13 k=7 p|k-1:False d=15 isotropic=True  (12 nets)
+  p=13 k=8 p|k-1:False d=21 isotropic=True  (12 nets)
+  p=13 k=9 p|k-1:False d=28 isotropic=True  (12 nets)
+  p=13 k=10 p|k-1:False d=36 isotropic=True  (12 nets)
+  p=13 k=11 p|k-1:False d=45 isotropic=True  (12 nets)
+  p=13 k=12 p|k-1:False d=55 isotropic=True  (12 nets)
+  p=13 k=13 p|k-1:False d=66 isotropic=True  (12 nets)
+  p=13 k=14 p|k-1:True d=78 isotropic=False  (1 nets)
