@@ -1,0 +1,111 @@
+== all exponents 2 <= e <= p-2, primes 5 <= p < 200
+p=19 e=9: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (5, 1), (8, 1)]; w(0), w(1) = None; (iv) -
+p=23 e=11: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (5, 1), (6, 1), (10, 1)]; w(0), w(1) = None; (iv) -
+p=31 e=15: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (7, 1), (8, 1), (14, 1)]; w(0), w(1) = None; (iv) -
+p=43 e=21: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (10, 1), (11, 1), (20, 1)]; w(0), w(1) = None; (iv) -
+p=47 e=23: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (11, 1), (12, 1), (22, 1)]; w(0), w(1) = None; (iv) -
+p=59 e=29: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (14, 1), (15, 1), (28, 1)]; w(0), w(1) = None; (iv) -
+p=67 e=33: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (16, 1), (17, 1), (32, 1)]; w(0), w(1) = None; (iv) -
+p=71 e=35: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (17, 1), (18, 1), (34, 1)]; w(0), w(1) = None; (iv) -
+p=79 e=39: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (19, 1), (20, 1), (38, 1)]; w(0), w(1) = None; (iv) -
+p=83 e=41: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (20, 1), (21, 1), (40, 1)]; w(0), w(1) = None; (iv) -
+p=101 e=25: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 2), (8, 1), (9, 1), (12, 2), (18, 1), (24, 1)]; w(0), w(1) = [100, 1]; (iv) False
+p=101 e=75: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 2), (8, 1), (9, 1), (12, 2), (18, 1), (24, 1)]; w(0), w(1) = [100, 1]; (iv) False
+p=103 e=51: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (25, 1), (26, 1), (50, 1)]; w(0), w(1) = None; (iv) -
+p=107 e=53: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (26, 1), (27, 1), (52, 1)]; w(0), w(1) = None; (iv) -
+p=109 e=18: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(3, 8), (5, 2), (6, 2), (7, 4), (9, 2), (17, 1)]; w(0), w(1) = [0, 4]; (iv) False
+p=109 e=27: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 1), (8, 2), (9, 1), (14, 2), (18, 1), (26, 1)]; w(0), w(1) = [108, 1]; (iv) False
+p=109 e=81: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 1), (8, 2), (9, 1), (14, 2), (18, 1), (26, 1)]; w(0), w(1) = [108, 1]; (iv) False
+p=109 e=90: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(3, 8), (5, 2), (6, 2), (7, 4), (9, 2), (17, 1)]; w(0), w(1) = [0, 4]; (iv) False
+p=127 e=63: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (31, 1), (32, 1), (62, 1)]; w(0), w(1) = None; (iv) -
+p=131 e=65: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (32, 1), (33, 1), (64, 1)]; w(0), w(1) = None; (iv) -
+p=139 e=23: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(3, 1), (4, 4), (6, 6), (8, 1), (10, 3), (12, 2), (22, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=139 e=69: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (34, 1), (35, 1), (68, 1)]; w(0), w(1) = None; (iv) -
+p=139 e=115: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(3, 1), (4, 4), (6, 6), (8, 1), (10, 3), (12, 2), (22, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=149 e=37: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (6, 1), (8, 1), (11, 1), (12, 2), (20, 2), (22, 1), (36, 1)]; w(0), w(1) = [148, 1]; (iv) False
+p=149 e=111: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (6, 1), (8, 1), (11, 1), (12, 2), (20, 2), (22, 1), (36, 1)]; w(0), w(1) = [148, 1]; (iv) False
+p=151 e=75: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (37, 1), (38, 1), (74, 1)]; w(0), w(1) = None; (iv) -
+p=157 e=26: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 4), (5, 2), (6, 2), (8, 4), (9, 2), (10, 2), (12, 2), (25, 1)]; w(0), w(1) = [0, 2]; (iv) True
+p=157 e=39: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (7, 1), (8, 1), (10, 1), (14, 2), (20, 1), (22, 2), (38, 1)]; w(0), w(1) = [156, 1]; (iv) False
+p=157 e=117: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (7, 1), (8, 1), (10, 1), (14, 2), (20, 1), (22, 2), (38, 1)]; w(0), w(1) = [156, 1]; (iv) False
+p=157 e=130: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 4), (5, 2), (6, 2), (8, 4), (9, 2), (10, 2), (12, 2), (25, 1)]; w(0), w(1) = [0, 2]; (iv) True
+p=163 e=81: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (40, 1), (41, 1), (80, 1)]; w(0), w(1) = None; (iv) -
+p=167 e=83: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (41, 1), (42, 1), (82, 1)]; w(0), w(1) = None; (iv) -
+p=173 e=43: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (6, 1), (12, 2), (13, 1), (18, 2), (24, 1), (26, 1), (42, 1)]; w(0), w(1) = [172, 1]; (iv) False
+p=173 e=129: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (6, 1), (12, 2), (13, 1), (18, 2), (24, 1), (26, 1), (42, 1)]; w(0), w(1) = [172, 1]; (iv) False
+p=179 e=89: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (44, 1), (45, 1), (88, 1)]; w(0), w(1) = None; (iv) -
+p=181 e=30: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 2), (5, 2), (6, 4), (9, 2), (11, 6), (13, 2), (29, 1)]; w(0), w(1) = [0, 4]; (iv) False
+p=181 e=45: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (8, 1), (10, 1), (12, 1), (15, 1), (20, 3), (30, 1), (44, 1)]; w(0), w(1) = [180, 1]; (iv) False
+p=181 e=135: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (8, 1), (10, 1), (12, 1), (15, 1), (20, 3), (30, 1), (44, 1)]; w(0), w(1) = [180, 1]; (iv) False
+p=181 e=150: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 2), (5, 2), (6, 4), (9, 2), (11, 6), (13, 2), (29, 1)]; w(0), w(1) = [0, 4]; (iv) False
+p=191 e=95: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (47, 1), (48, 1), (94, 1)]; w(0), w(1) = None; (iv) -
+p=193 e=32: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 4), (8, 2), (9, 4), (11, 2), (12, 6), (31, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=193 e=160: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 4), (8, 2), (9, 4), (11, 2), (12, 6), (31, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=197 e=49: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (9, 1), (12, 2), (16, 1), (18, 1), (24, 2), (32, 1), (48, 1)]; w(0), w(1) = [196, 1]; (iv) False
+p=197 e=147: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (9, 1), (12, 2), (16, 1), (18, 1), (24, 2), (32, 1), (48, 1)]; w(0), w(1) = [196, 1]; (iv) False
+p=199 e=33: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 3), (8, 6), (9, 1), (12, 4), (18, 1), (20, 1), (32, 1)]; w(0), w(1) = [0, 4]; (iv) False
+p=199 e=99: (i) False; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (49, 1), (50, 1), (98, 1)]; w(0), w(1) = None; (iv) -
+p=199 e=165: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(2, 1), (4, 1), (6, 3), (8, 6), (9, 1), (12, 4), (18, 1), (20, 1), (32, 1)]; w(0), w(1) = [0, 4]; (iv) False
+pairs (p, e) with (ii), (iii): 47
+   with (i)-(iii): [(101, 25), (101, 75), (109, 18), (109, 27), (109, 81), (109, 90), (139, 23), (139, 115), (149, 37), (149, 111), (157, 26), (157, 39), (157, 117), (157, 130), (173, 43), (173, 129), (181, 30), (181, 45), (181, 135), (181, 150), (193, 32), (193, 160), (197, 49), (197, 147), (199, 33), (199, 165)]
+   with (i)-(iv):  [(139, 23), (139, 115), (157, 26), (157, 130), (193, 32), (193, 160)]
+== sextic and quartic characters e = (p-1)/6, (p-1)/4, primes 200 <= p < 1000
+p=211 e=35: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 2), (5, 1), (6, 2), (8, 2), (10, 7), (12, 2), (20, 1), (22, 1), (34, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=223 e=37: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 2), (8, 4), (9, 1), (10, 2), (12, 2), (14, 3), (16, 3), (36, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=229 e=38: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(5, 2), (7, 4), (9, 2), (11, 2), (13, 2), (14, 2), (15, 4), (37, 1)]; w(0), w(1) = [0, 2]; (iv) True
+p=241 e=40: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(5, 2), (6, 2), (9, 2), (10, 2), (11, 2), (15, 8), (39, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=277 e=46: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(7, 4), (9, 2), (13, 2), (14, 2), (15, 4), (17, 2), (19, 2), (45, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=283 e=47: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 1), (6, 2), (8, 2), (12, 2), (14, 3), (15, 1), (16, 3), (18, 2), (20, 2), (46, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=307 e=51: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(5, 1), (6, 2), (10, 1), (12, 6), (18, 5), (20, 1), (24, 2), (50, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=313 e=52: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 2), (8, 2), (12, 2), (15, 2), (17, 2), (18, 6), (19, 2), (51, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=331 e=55: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(4, 1), (8, 2), (10, 3), (11, 1), (12, 1), (18, 2), (20, 4), (22, 4), (54, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=337 e=56: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(8, 2), (9, 2), (11, 2), (15, 2), (17, 6), (23, 2), (24, 2), (55, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=349 e=58: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 2), (11, 2), (12, 2), (18, 6), (19, 2), (21, 2), (23, 2), (57, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=367 e=61: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 1), (7, 1), (10, 2), (14, 3), (16, 3), (20, 4), (24, 2), (28, 2), (60, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=373 e=62: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 2), (10, 2), (12, 2), (15, 2), (19, 2), (22, 6), (25, 2), (61, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=379 e=63: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 1), (8, 1), (10, 1), (11, 1), (12, 1), (14, 3), (18, 2), (22, 4), (24, 2), (28, 2), (62, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=397 e=66: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 2), (12, 4), (18, 2), (20, 2), (22, 2), (24, 4), (25, 2), (65, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=409 e=68: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 2), (11, 2), (14, 2), (18, 2), (23, 8), (27, 2), (67, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=421 e=70: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 2), (12, 2), (14, 2), (21, 8), (28, 2), (29, 2), (69, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=433 e=72: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 6), (18, 2), (22, 2), (24, 2), (25, 2), (26, 2), (30, 2), (71, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=439 e=73: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(6, 1), (10, 2), (15, 1), (16, 2), (18, 2), (20, 2), (24, 2), (26, 3), (28, 1), (32, 2), (72, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=457 e=76: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 2), (13, 4), (19, 2), (23, 2), (26, 2), (27, 4), (31, 2), (75, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=463 e=77: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(7, 1), (12, 2), (14, 2), (16, 3), (24, 2), (28, 6), (32, 2), (76, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=487 e=81: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 1), (12, 3), (16, 1), (18, 1), (20, 2), (24, 4), (32, 6), (80, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=499 e=83: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(10, 3), (16, 2), (20, 2), (21, 1), (26, 3), (28, 3), (32, 2), (34, 2), (82, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=523 e=87: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(10, 2), (14, 1), (15, 1), (18, 1), (20, 3), (24, 2), (30, 4), (34, 2), (36, 1), (38, 1), (86, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=541 e=90: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 2), (16, 2), (17, 2), (25, 2), (29, 6), (33, 2), (36, 2), (89, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=547 e=91: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 1), (13, 1), (14, 2), (16, 1), (22, 1), (26, 4), (28, 4), (30, 2), (44, 1), (46, 1), (90, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=571 e=95: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 2), (15, 1), (16, 1), (18, 1), (22, 1), (24, 2), (28, 2), (30, 4), (34, 2), (44, 1), (46, 1), (94, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=577 e=96: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 2), (16, 2), (18, 2), (27, 2), (30, 6), (37, 2), (39, 2), (95, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=601 e=100: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 4), (18, 2), (28, 2), (32, 4), (33, 2), (36, 2), (40, 2), (99, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=607 e=101: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 2), (16, 1), (18, 1), (19, 1), (24, 3), (28, 2), (36, 4), (38, 1), (40, 3), (100, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=613 e=102: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 2), (15, 2), (22, 2), (31, 2), (33, 4), (36, 6), (101, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=619 e=103: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(10, 1), (16, 1), (18, 1), (19, 1), (20, 3), (22, 1), (34, 2), (36, 2), (38, 4), (40, 2), (102, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=631 e=105: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 2), (15, 1), (16, 1), (20, 1), (26, 1), (28, 2), (30, 3), (32, 1), (40, 4), (42, 2), (104, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=643 e=107: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(9, 1), (16, 2), (22, 3), (28, 2), (32, 2), (34, 2), (38, 3), (40, 1), (44, 2), (106, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=661 e=110: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 2), (19, 2), (22, 2), (33, 2), (36, 6), (39, 2), (41, 2), (109, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=673 e=112: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 2), (18, 2), (22, 2), (31, 2), (37, 2), (38, 6), (43, 2), (111, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=691 e=115: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 2), (18, 1), (21, 1), (24, 2), (28, 2), (34, 2), (38, 3), (40, 1), (44, 2), (48, 2), (114, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=709 e=118: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 2), (18, 2), (25, 2), (37, 4), (40, 2), (41, 6), (117, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=727 e=121: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(15, 1), (16, 2), (22, 2), (30, 1), (32, 2), (38, 3), (40, 1), (42, 2), (44, 2), (48, 2), (120, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=733 e=122: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(19, 4), (23, 2), (38, 2), (39, 4), (41, 2), (43, 2), (45, 2), (121, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=739 e=123: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 2), (17, 1), (22, 1), (26, 2), (32, 2), (34, 2), (42, 3), (44, 3), (52, 2), (122, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=751 e=125: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(12, 1), (18, 1), (22, 1), (24, 2), (25, 1), (34, 2), (36, 4), (46, 2), (48, 2), (50, 1), (52, 1), (124, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=757 e=126: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(18, 2), (20, 2), (25, 2), (36, 2), (37, 2), (45, 8), (125, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=769 e=128: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 2), (24, 4), (40, 6), (43, 2), (45, 2), (49, 2), (127, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=787 e=131: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 1), (20, 3), (25, 1), (30, 1), (32, 1), (34, 1), (40, 4), (50, 6), (130, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=811 e=135: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 1), (20, 2), (22, 2), (35, 1), (40, 2), (42, 3), (44, 3), (50, 2), (52, 2), (134, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=823 e=137: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(18, 1), (20, 1), (22, 2), (24, 1), (31, 1), (40, 4), (42, 2), (44, 2), (46, 2), (62, 1), (64, 1), (136, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=829 e=138: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(21, 2), (22, 2), (26, 2), (41, 2), (43, 6), (53, 2), (54, 2), (137, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=853 e=142: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(20, 2), (25, 2), (26, 2), (41, 2), (46, 6), (51, 2), (55, 2), (141, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=859 e=143: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(16, 1), (22, 1), (24, 2), (27, 1), (30, 1), (32, 1), (34, 1), (46, 2), (48, 2), (52, 2), (54, 4), (142, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=877 e=146: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(20, 2), (23, 2), (30, 2), (45, 2), (47, 2), (50, 6), (51, 2), (145, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=883 e=147: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(18, 1), (20, 1), (24, 1), (25, 1), (30, 2), (36, 1), (38, 1), (44, 2), (50, 4), (54, 2), (60, 2), (146, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=907 e=151: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(22, 2), (23, 1), (24, 1), (26, 1), (34, 1), (44, 2), (46, 4), (48, 2), (50, 2), (68, 1), (70, 1), (150, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=919 e=153: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(14, 1), (24, 2), (30, 2), (31, 1), (42, 2), (48, 4), (54, 3), (56, 1), (60, 2), (152, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=937 e=156: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(20, 2), (28, 2), (30, 2), (50, 6), (51, 2), (55, 2), (57, 2), (155, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=967 e=161: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(19, 1), (24, 1), (26, 1), (28, 1), (32, 2), (38, 1), (40, 1), (50, 2), (56, 4), (58, 2), (64, 2), (160, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=991 e=165: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(22, 2), (26, 1), (27, 1), (30, 1), (38, 1), (44, 2), (48, 2), (54, 1), (56, 1), (60, 4), (64, 2), (164, 1)]; w(0), w(1) = [0, 0]; (iv) True
+p=997 e=166: (i) True; (ii),(iii) hold, multiplicities of the values of P: [(27, 2), (28, 4), (46, 2), (52, 2), (56, 2), (57, 2), (58, 2), (64, 2), (165, 1)]; w(0), w(1) = [0, 0]; (iv) True
+   with (i)-(iv):  [(211, 35), (223, 37), (229, 38), (241, 40), (277, 46), (283, 47), (307, 51), (313, 52), (331, 55), (337, 56), (349, 58), (367, 61), (373, 62), (379, 63), (397, 66), (409, 68), (421, 70), (433, 72), (439, 73), (457, 76), (463, 77), (487, 81), (499, 83), (523, 87), (541, 90), (547, 91), (571, 95), (577, 96), (601, 100), (607, 101), (613, 102), (619, 103), (631, 105), (643, 107), (661, 110), (673, 112), (691, 115), (709, 118), (727, 121), (733, 122), (739, 123), (751, 125), (757, 126), (769, 128), (787, 131), (811, 135), (823, 137), (829, 138), (853, 142), (859, 143), (877, 146), (883, 147), (907, 151), (919, 153), (937, 156), (967, 161), (991, 165), (997, 166)]

@@ -1,0 +1,15 @@
+p=101 e=25: profile [(2, 100), (4, 100), (6, 200), (8, 100), (9, 100), (12, 200), (18, 100), (24, 100)]; max over x of #{y : Delta(x-y)=2} = 100
+rows of Z0: 152701
+RESULT p=101 e=25: no array (complete search) nodes=3
+p=109 e=18: profile [(3, 864), (5, 216), (6, 216), (7, 432), (9, 216), (17, 108)]; max over x of #{y : Delta(x-y)=2} = 0
+rows of Z0: 102709
+RESULT p=109 e=18: no array (complete search) nodes=7
+p=139 e=23: profile [(3, 138), (4, 552), (6, 828), (8, 138), (10, 414), (12, 276), (22, 138)]; max over x of #{y : Delta(x-y)=2} = 0
+rows of Z0: 215971
+RESULT p=139 e=23: no array (complete search) nodes=26
+p=157 e=26: profile [(4, 624), (5, 312), (6, 312), (8, 624), (9, 312), (10, 312), (12, 312), (25, 156)]; max over x of #{y : Delta(x-y)=2} = 0
+rows of Z0: 292501
+RESULT p=157 e=26: no array (complete search) nodes=12
+p=193 e=32: profile [(4, 768), (8, 384), (9, 768), (11, 384), (12, 1152), (31, 192)]; max over x of #{y : Delta(x-y)=2} = 0
+rows of Z0: 533185
+p,e=193 32: stopped by the time limit (290 s)

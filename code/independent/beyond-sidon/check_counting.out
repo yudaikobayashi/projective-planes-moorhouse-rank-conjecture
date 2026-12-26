@@ -1,0 +1,82 @@
+{'name': 'stored net of order 13 (twoplane13.json)', 'p': 13, 'd': 2, 'homometric': True, 'injective': True, 'sidon': True, 'Z': 325, 'K': [13, 13, 13, 13], 'maxR': 2, 'minmaxR': 2}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (25, 25, 25, 25), 2353, 25) x 13
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (13, 13, 13, 13), 2197, 13) x 1
+stored nets: (p, cyclic 3-subnets, d, homometric, injective, Sidon, K_i, |Z|, min/max over ij of max R_ij): count
+   (7, 0, 1, True, False, False, (13, 13, 13, 13), 385, 8, 8) : 1
+   (7, 0, 1, True, False, False, (13, 13, 13, 13), 385, 8, 13) : 1
+   (7, 1, 1, False, False, False, (7, 7, 49, 7), 343, 7, 7) : 1
+   (7, 1, 1, False, False, False, (49, 7, 7, 7), 343, 7, 7) : 1
+   (7, 3, 2, False, True, False, (7, 7, 7, 7), 49, 1, 1) : 1
+   (7, 4, 3, False, True, True, (7, 7, 7, 7), 49, 1, 1) : 55
+   (11, 0, 1, True, True, False, (11, 11, 11, 11), 1331, 11, 11) : 1
+   (11, 1, 1, False, False, False, (11, 11, 11, 121), 1331, 11, 11) : 5
+   (11, 1, 1, False, False, False, (11, 11, 121, 11), 1331, 11, 11) : 4
+   (11, 1, 1, False, False, False, (11, 121, 11, 11), 1331, 11, 11) : 1
+   (11, 1, 1, False, False, False, (121, 11, 11, 11), 1331, 11, 11) : 4
+   (11, 3, 2, False, True, False, (11, 11, 11, 11), 121, 1, 1) : 16
+   (11, 4, 3, False, True, True, (11, 11, 11, 11), 121, 1, 1) : 10
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2353, 14, 25) : 6
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2353, 25, 25) : 4
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2401, 16, 16) : 1
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2401, 16, 25) : 1
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2417, 18, 20) : 7
+   (13, 0, 1, True, False, False, (25, 25, 25, 25), 2481, 18, 25) : 9
+   (13, 0, 2, True, True, True, (13, 13, 13, 13), 325, 2, 2) : 1
+   (13, 1, 1, False, False, False, (13, 13, 13, 169), 2197, 13, 13) : 1
+   (17, 0, 1, True, False, False, (33, 33, 33, 33), 5185, 33, 33) : 1
+   (17, 4, 3, False, True, True, (17, 17, 17, 17), 289, 1, 1) : 7
+{'name': 'parabola (A,A,A,-3A) p=7', 'p': 7, 'd': 2, 'homometric': True, 'injective': True, 'sidon': True, 'Z': 91, 'K': [7, 7, 7, 7], 'maxR': 2, 'minmaxR': 2}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (13, 13, 13, 13), 385, 8) x 7
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (7, 7, 7, 7), 343, 7) x 1
+{'name': 'parabola (A,A,A,-3A) p=13', 'p': 13, 'd': 2, 'homometric': True, 'injective': True, 'sidon': True, 'Z': 325, 'K': [13, 13, 13, 13], 'maxR': 2, 'minmaxR': 2}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (25, 25, 25, 25), 2353, 25) x 13
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (13, 13, 13, 13), 2197, 13) x 1
+{'name': 'parabola (A,A,A,-3A) p=19', 'p': 19, 'd': 2, 'homometric': True, 'injective': True, 'sidon': True, 'Z': 703, 'K': [19, 19, 19, 19], 'maxR': 2, 'minmaxR': 2}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (37, 37, 37, 37), 7201, 20) x 19
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (19, 19, 19, 19), 6859, 19) x 1
+{'name': 'Desarguesian p=5 t=2', 'p': 5, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 25, 'K': [5, 5, 5, 5], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 5, 5, 25), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 5, 25, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 25, 5, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (25, 5, 5, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (9, 9, 9, 9), 145, 6) x 25
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (5, 5, 5, 5), 125, 5) x 2
+{'name': 'Desarguesian p=5 t=3', 'p': 5, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 25, 'K': [5, 5, 5, 5], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 5, 5, 25), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 5, 25, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (5, 25, 5, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (25, 5, 5, 5), 125, 5) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (9, 9, 9, 9), 145, 6) x 25
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (5, 5, 5, 5), 125, 5) x 2
+{'name': 'Desarguesian p=7 t=2', 'p': 7, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 49, 'K': [7, 7, 7, 7], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 7, 7, 49), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 7, 49, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 49, 7, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (49, 7, 7, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (13, 13, 13, 13), 385, 8) x 41
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (7, 7, 7, 7), 343, 7) x 3
+{'name': 'Desarguesian p=7 t=3', 'p': 7, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 49, 'K': [7, 7, 7, 7], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 7, 7, 49), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 7, 49, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (7, 49, 7, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (49, 7, 7, 7), 343, 7) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (13, 13, 13, 13), 385, 8) x 40
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (7, 7, 7, 7), 343, 7) x 4
+{'name': 'Desarguesian p=11 t=2', 'p': 11, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 121, 'K': [11, 11, 11, 11], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (11, 121, 11, 11), 1331, 11) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (21, 21, 21, 21), 1441, 12) x 45
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (11, 11, 11, 11), 1331, 11) x 4
+{'name': 'Desarguesian p=11 t=5', 'p': 11, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 121, 'K': [11, 11, 11, 11], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (11, 11, 11, 121), 1331, 11) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (21, 21, 21, 21), 1441, 12) x 46
+{'name': 'Desarguesian p=13 t=2', 'p': 13, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 169, 'K': [13, 13, 13, 13], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (169, 13, 13, 13), 2197, 13) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (25, 25, 25, 25), 2353, 14) x 29
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (13, 13, 13, 13), 2197, 13) x 1
+{'name': 'Desarguesian p=13 t=6', 'p': 13, 'd': 3, 'homometric': False, 'injective': True, 'sidon': True, 'Z': 169, 'K': [13, 13, 13, 13], 'maxR': 1, 'minmaxR': 1}
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (False, False, False, (13, 13, 169, 13), 2197, 13) x 1
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, False, False, (25, 25, 25, 25), 2353, 14) x 41
+   projections (homometric, injective, Sidon, K, |Z|, min over ij of max R_ij): (True, True, False, (13, 13, 13, 13), 2197, 13) x 1
+random sets: {'non-Sidon sets': 12431, 'non-Sidon sets with a point t(x)=1': 4017, 'Sidon sets': 3569}
+summary: {'instances': 536, 'not homometric': 134, 'B: not Sidon, all six R_ij have a fibre >=3': 397, 'homometric': 402, 'homometric, non-injective': 375, 'B: fibres<=2, Sidon': 5, 'B2 points': 260}
+ALL CHECKS PASSED
