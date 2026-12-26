@@ -1,0 +1,5 @@
+5 (C): True  (G): True
+5.4 4 t3 t4 = s2^2 + 2q: True  s2s3+s2s4+s3s4 = 2q: True  s2 = t2-t3-t4: True
+5.4 N=1 coefficients (T^3..T^0): [-b - bp - 1, 3*b*r - 3*bp*r, -3*b*r**2 - 3*bp*r**2 + r**2, b*r**3 - bp*r**3 + d]
+3.2(I-c): True True True
+4: lhs-rhs = -al*be*(al + be)*(di*dj + di*dk + dj*dk)

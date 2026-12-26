@@ -1,0 +1,4 @@
+DONE p 19 e 3 kmax 6 cands 1296 sec 357
+ k 4 matrices 308736 violations 0  d-histogram: d=0:208224 d=1:89856 d=2:864 d=3:9792
+ k 5 matrices 574560 violations 0  d-histogram: d=1:388800 d=2:66960 d=3:67680 d=4:2160 d=6:48960
+ k 6 matrices 334080 violations 0  d-histogram: d=2:45360 d=3:54000 d=4:34200 d=6:29160 d=10:171360

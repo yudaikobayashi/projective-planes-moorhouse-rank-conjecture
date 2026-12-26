@@ -1,0 +1,7 @@
+p=13 orth=79259 processed i<32209 (partial) count=265196
+ (d,s)=(0,0) min rankdiff=12 (p-3=10): 261408
+ (d,s)=(1,0) min rankdiff=11 (p-3=10): 517
+ (d,s)=(1,1) min rankdiff=11 (p-3=10): 3199
+ (d,s)=(2,0) min rankdiff=10 (p-3=10): 38
+ (d,s)=(3,4) min rankdiff=10 (p-3=10): 34
+ violations rankdiff<p-3: 0 ; s=0&&d>=3: 0

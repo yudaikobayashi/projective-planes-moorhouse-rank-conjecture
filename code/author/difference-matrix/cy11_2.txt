@@ -1,0 +1,9 @@
+DONE p 11 e 2 kmax 11 cands 50 sec 6
+ k 4 matrices 480 violations 0  d-histogram: d=1:300 d=3:180
+ k 5 matrices 740 violations 0  d-histogram: d=2:220 d=3:100 d=6:420
+ k 6 matrices 630 violations 0  d-histogram: d=10:630
+ k 7 matrices 630 violations 0  d-histogram: d=15:630
+ k 8 matrices 420 violations 0  d-histogram: d=21:420
+ k 9 matrices 180 violations 0  d-histogram: d=28:180
+ k 10 matrices 45 violations 0  d-histogram: d=36:45
+ k 11 matrices 5 violations 0  d-histogram: d=45:5

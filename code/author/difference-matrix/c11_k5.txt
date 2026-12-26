@@ -1,0 +1,3 @@
+DONE p 11 kmax 5 north 3441 range 0 3441 sec 4
+ k 4 matrices 2016 violations 0
+ k 5 matrices 788 violations 0

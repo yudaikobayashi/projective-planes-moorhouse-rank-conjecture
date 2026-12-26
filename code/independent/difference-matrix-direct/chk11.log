@@ -1,0 +1,3 @@
+p 11 orthomorphisms fixing 0: 3441
+k=4: matrices 2016 min rank diff 8 (p-3 = 8 ) stats (d, #cyclic 3-subnets): [((1, 0), 132), ((1, 1), 1848), ((3, 4), 36)]
+k=5: matrices 788 min rank diff 7 (p-4 = 7 ) diff patterns: [((7, 7, 7, 7, 7), 84), ((8, 8, 8, 8, 10), 220), ((9, 9, 9, 9, 9), 484)]

@@ -1,0 +1,31 @@
+﻿p=13: rank-found (2,0) normal forms: 52  theorem-2 nets: 16  their normal forms: 52  equal: True  A-B: 0  B-A: 0
+p=19 example S1= [0, 1, 7, 8, 11, 12, 18] diffmat: True (d,s,rank,min diff)= (2, 0, 71, 16)
+p=19 example S1= [0, 2, 3, 5, 14, 16, 17] diffmat: True (d,s,rank,min diff)= (2, 0, 71, 16)
+p=19 example S1= [0, 1, 2, 3, 5, 7, 8, 11, 12, 14, 16, 17, 18] diffmat: True (d,s,rank,min diff)= (2, 0, 71, 16)
+control (S1 not K-union): diffmat: False
+p=13: tested 16 theorem-2 nets; (d,s,rank,min rankdiff) -> count: {(2, 0, 47, 10): 16}  expected rank 47
+p=17: tested 48 theorem-2 nets; (d,s,rank,min rankdiff) -> count: {(2, 0, 63, 14): 48}  expected rank 63
+p=19: tested 48 theorem-2 nets; (d,s,rank,min rankdiff) -> count: {(2, 0, 71, 16): 48}  expected rank 71
+p=29: tested 60 theorem-2 nets; (d,s,rank,min rankdiff) -> count: {(2, 0, 111, 26): 60}  expected rank 111
+p=31: tested 60 theorem-2 nets; (d,s,rank,min rankdiff) -> count: {(2, 0, 119, 28): 60}  expected rank 119
+p=13: diffmat (b,c) data -> 40 point pairs (K proper: 4); type0 (a,a') data -> 40 (R proper: 4); equal with subgroup cond: True ; equal without: True
+p=17: diffmat (b,c) data -> 84 point pairs (K proper: 12); type0 (a,a') data -> 84 (R proper: 12); equal with subgroup cond: True ; equal without: True
+p=19: diffmat (b,c) data -> 112 point pairs (K proper: 4); type0 (a,a') data -> 112 (R proper: 4); equal with subgroup cond: True ; equal without: True
+p=23: diffmat (b,c) data -> 180 point pairs (K proper: 0); type0 (a,a') data -> 180 (R proper: 0); equal with subgroup cond: True ; equal without: True
+p=29: diffmat (b,c) data -> 312 point pairs (K proper: 60); type0 (a,a') data -> 312 (R proper: 60); equal with subgroup cond: True ; equal without: True
+p=31: diffmat (b,c) data -> 364 point pairs (K proper: 28); type0 (a,a') data -> 364 (R proper: 28); equal with subgroup cond: True ; equal without: True
+7 subgroup orders: [] (p-1)/2 composite: False
+11 subgroup orders: [] (p-1)/2 composite: False
+13 subgroup orders: [6] (p-1)/2 composite: True
+17 subgroup orders: [8] (p-1)/2 composite: True
+19 subgroup orders: [6] (p-1)/2 composite: True
+23 subgroup orders: [] (p-1)/2 composite: False
+29 subgroup orders: [14] (p-1)/2 composite: True
+31 subgroup orders: [6, 10] (p-1)/2 composite: True
+37 subgroup orders: [6, 12, 18] (p-1)/2 composite: True
+41 subgroup orders: [8, 10, 20] (p-1)/2 composite: True
+43 subgroup orders: [6, 14] (p-1)/2 composite: True
+47 subgroup orders: [] (p-1)/2 composite: False
+53 subgroup orders: [26] (p-1)/2 composite: True
+59 subgroup orders: [] (p-1)/2 composite: False
+61 subgroup orders: [6, 10, 12, 20, 30] (p-1)/2 composite: True

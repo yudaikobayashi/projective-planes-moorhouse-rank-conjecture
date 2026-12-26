@@ -1,0 +1,14 @@
+p 7 total cases 0 testing 0
+all 0 cases: difference matrix, rank 4p-5 = 23 , all 3-subnets rank 3p-2
+p 11 total cases 0 testing 0
+all 0 cases: difference matrix, rank 4p-5 = 39 , all 3-subnets rank 3p-2
+p 13 total cases 16 testing 16
+all 16 cases: difference matrix, rank 4p-5 = 47 , all 3-subnets rank 3p-2
+p 17 total cases 48 testing 30
+all 30 cases: difference matrix, rank 4p-5 = 63 , all 3-subnets rank 3p-2
+p 19 total cases 48 testing 30
+all 30 cases: difference matrix, rank 4p-5 = 71 , all 3-subnets rank 3p-2
+p 23 total cases 0 testing 0
+all 0 cases: difference matrix, rank 4p-5 = 87 , all 3-subnets rank 3p-2
+p 29 total cases 240 testing 30
+all 30 cases: difference matrix, rank 4p-5 = 111 , all 3-subnets rank 3p-2

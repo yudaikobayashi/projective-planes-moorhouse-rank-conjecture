@@ -1,0 +1,5 @@
+rows 3441
+p 11 matrices 788 violations 0 sec 15.2
+ rank5 45 rank5-rank4 (sorted) (7, 7, 7, 7, 7) count 84
+ rank5 48 rank5-rank4 (sorted) (8, 8, 8, 8, 10) count 220
+ rank5 49 rank5-rank4 (sorted) (9, 9, 9, 9, 9) count 484

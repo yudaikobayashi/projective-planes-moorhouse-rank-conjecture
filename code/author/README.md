@@ -50,3 +50,7 @@ Results:
 - Counts (counts.md): `count_bound.log`: at least 69, 321, 911 non-special triples (first form). `local_counts.log` (runs `5 2`, `6 2`, `6 3`, `7 2`, `7 3`): minima 2, 4, 4, 7, 7, all `OPTIMAL`; for t = 7 the non-special triples of the optimum are the lines of a Fano plane. (t = 8 did not finish in 900 s and is not used.)
 
 `starg_run.log` and `star20_run.log` are the console output of the runs.
+
+## Difference-matrix nets (notes/difference-matrix-nets.md)
+
+The folders `difference-matrix/` (k = 4 and Theorem B) and `difference-matrix-k5/` (k = 5) hold the first set of programs for that note, with their output files. C++ (any C++11 compiler, e.g. `g++ -O2`) and Python 3 with `numpy`; `gbcount.py`, `gbcount2.py` and `symcheck.py` need `sympy`. Run every program from its own folder; each has a usage line at the top. Section 8 of the note says what each program establishes. The input lists for p = 17 used by `check_r.py` (`e17.txt`, `r17.txt`, 5 MB) are not included; `enum4b.cpp` and `rankds.cpp` regenerate them.

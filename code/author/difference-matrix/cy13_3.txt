@@ -1,0 +1,11 @@
+DONE p 13 e 3 kmax 13 cands 384 sec 120
+ k 4 matrices 12416 violations 0  d-histogram: d=0:6912 d=1:3744 d=3:1760
+ k 5 matrices 11520 violations 0  d-histogram: d=1:5760 d=4:480 d=6:5280
+ k 6 matrices 10560 violations 0  d-histogram: d=10:10560
+ k 7 matrices 14784 violations 0  d-histogram: d=15:14784
+ k 8 matrices 14784 violations 0  d-histogram: d=21:14784
+ k 9 matrices 10560 violations 0  d-histogram: d=28:10560
+ k 10 matrices 5280 violations 0  d-histogram: d=36:5280
+ k 11 matrices 1760 violations 0  d-histogram: d=45:1760
+ k 12 matrices 352 violations 0  d-histogram: d=55:352
+ k 13 matrices 32 violations 0  d-histogram: d=66:32

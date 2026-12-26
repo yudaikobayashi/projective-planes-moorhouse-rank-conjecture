@@ -1,0 +1,5 @@
+DONE p 7 kmax 7 north 19 range 0 19 sec 0
+ k 4 matrices 10 violations 0
+ k 5 matrices 10 violations 0
+ k 6 matrices 5 violations 0
+ k 7 matrices 1 violations 0

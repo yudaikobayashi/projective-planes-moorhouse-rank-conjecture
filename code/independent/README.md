@@ -81,3 +81,10 @@ Results:
 - Theorem V for every 4p (§12.5–12.7): `theorem_v4p_words.log`: 27 of 20736 quadruples for p = 3, one up to translation for p = 5, none for p = 7. The words of shape IV for p = 13 are solvable in one alignment, so that shape needs the count of Prop. 8.3. `theorem_v4p_net3.log`: no net for p = 3 (LP feasible, no integer solution); order 9 has solutions. `theorem_v4p_local.log`: 7, 12, 21 (c = 2) and 10, 14, 21 (c = 3).
 
 `chk.py`, `chk_ag.py` and `chk2.py` read parts of `chk.py` with `exec`, so run them from this folder.
+
+## Difference-matrix nets (notes/difference-matrix-nets.md)
+
+- `difference-matrix/` and `difference-matrix-k5/`: the second set of programs for that note, written without reading the first set, with their output files (`vd.cpp`, `vd2.cpp`, `t2check.py`; `vsrch.cpp`, `vbf.py`, `vgb.py`, `vsym.py`).
+- `difference-matrix-direct/`: the third set, direct rank computations with no theory. `direct13.cpp` (usage `direct13 p`, or `direct13 13 skip4` to skip k = 4): all 4 × p and 5 × p difference matrices, p = 7, 11, 13 (`direct11.log`, `direct13.log`). `chk.py p`: the same in Python for p = 7, 11 (`chk11.log`). `chkB.py p [cases]`: the matrices of Theorem B(a) (`chkB.log`).
+
+C++ (e.g. `g++ -O2`; `vsrch.cpp` uses `windows.h` for timing and priority) and Python 3 with `numpy` (`vgb.py`, `vsym.py` need `sympy`). Run every program from its own folder. The whole search of Section 8.2(b) (`vsrch p type 4 0 100000 600` for p = 7, …, 23 and type = 0, 1, 2, 3) takes less than a minute.

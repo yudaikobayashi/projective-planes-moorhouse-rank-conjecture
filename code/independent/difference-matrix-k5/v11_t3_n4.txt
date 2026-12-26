@@ -1,0 +1,25 @@
+START p 11 type 3 n 4 classes 2 ncases 22 nonsq 2
+CASE 0 c 1 1 9 0 0 par 0 accepted 88 tested 979 found 0 maxdepth 2 cpu 0
+CASE 1 c 1 1 9 0 0 par 1 accepted 231 tested 2552 found 0 maxdepth 4 cpu 0
+CASE 2 c 1 1 9 0 0 par 2 accepted 187 tested 2068 found 0 maxdepth 4 cpu 0
+CASE 3 c 1 1 9 0 0 par 3 accepted 231 tested 2552 found 0 maxdepth 4 cpu 0
+CASE 4 c 1 1 9 0 0 par 4 accepted 242 tested 2673 found 0 maxdepth 4 cpu 0
+CASE 5 c 1 1 9 0 0 par 5 accepted 297 tested 3278 found 0 maxdepth 4 cpu 0
+CASE 6 c 1 1 9 0 0 par 6 accepted 275 tested 3036 found 0 maxdepth 4 cpu 0
+CASE 7 c 1 1 9 0 0 par 7 accepted 253 tested 2794 found 0 maxdepth 4 cpu 0
+CASE 8 c 1 1 9 0 0 par 8 accepted 154 tested 1705 found 0 maxdepth 4 cpu 1
+CASE 9 c 1 1 9 0 0 par 9 accepted 198 tested 2189 found 0 maxdepth 4 cpu 1
+CASE 10 c 1 1 9 0 0 par 10 accepted 473 tested 5214 found 0 maxdepth 4 cpu 1
+CASE 11 c 1 2 8 0 0 par 0 accepted 11 tested 132 found 0 maxdepth 1 cpu 1
+CASE 12 c 1 2 8 0 0 par 1 accepted 363 tested 4004 found 0 maxdepth 4 cpu 1
+CASE 13 c 1 2 8 0 0 par 2 accepted 341 tested 3762 found 0 maxdepth 4 cpu 1
+CASE 14 c 1 2 8 0 0 par 3 accepted 385 tested 4246 found 0 maxdepth 4 cpu 1
+CASE 15 c 1 2 8 0 0 par 4 accepted 440 tested 4851 found 0 maxdepth 4 cpu 1
+CASE 16 c 1 2 8 0 0 par 5 accepted 297 tested 3278 found 0 maxdepth 4 cpu 1
+CASE 17 c 1 2 8 0 0 par 6 accepted 143 tested 1584 found 0 maxdepth 3 cpu 1
+CASE 18 c 1 2 8 0 0 par 7 accepted 187 tested 2068 found 0 maxdepth 4 cpu 1
+CASE 19 c 1 2 8 0 0 par 8 accepted 176 tested 1947 found 0 maxdepth 4 cpu 1
+CASE 20 c 1 2 8 0 0 par 9 accepted 242 tested 2673 found 0 maxdepth 4 cpu 1
+CASE 21 c 1 2 8 0 0 par 10 accepted 517 tested 5698 found 0 maxdepth 4 cpu 1
+ACCEPTED_BY_DEPTH 242 1232 2475 1782
+DONE p 11 type 3 n 4 cases [0,22) totalfound 0 cpu 1 wall 1

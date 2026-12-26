@@ -1,0 +1,11 @@
+DONE p 13 kmax 13 north 79259 range 0 79259 sec 534
+ k 4 matrices 395242 violations 0
+ k 5 matrices 7250 violations 0
+ k 6 matrices 3060 violations 0
+ k 7 matrices 1008 violations 0
+ k 8 matrices 462 violations 0
+ k 9 matrices 330 violations 0
+ k 10 matrices 165 violations 0
+ k 11 matrices 55 violations 0
+ k 12 matrices 11 violations 0
+ k 13 matrices 1 violations 0

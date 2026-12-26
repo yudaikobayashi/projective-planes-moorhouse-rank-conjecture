@@ -1,0 +1,14 @@
+START p 13 type 1 n 4 classes 11 ncases 11 nonsq 2
+CASE 0 c 1 1 1 10 0 par 0 accepted 332 tested 4329 found 0 maxdepth 5 cpu 0
+CASE 1 c 1 1 2 9 0 par 0 accepted 330 tested 4303 found 0 maxdepth 4 cpu 0
+CASE 2 c 1 1 3 8 0 par 0 accepted 354 tested 4615 found 0 maxdepth 4 cpu 0
+CASE 3 c 1 1 4 7 0 par 0 accepted 380 tested 4953 found 0 maxdepth 5 cpu 0
+CASE 4 c 1 1 5 6 0 par 0 accepted 340 tested 4433 found 0 maxdepth 4 cpu 0
+CASE 5 c 1 1 12 12 0 par 0 accepted 853 tested 11102 found 0 maxdepth 5 cpu 0
+CASE 6 c 1 2 3 7 0 par 0 accepted 353 tested 4602 found 0 maxdepth 5 cpu 0
+CASE 7 c 1 2 11 12 0 par 0 accepted 563 tested 7332 found 0 maxdepth 5 cpu 0
+CASE 8 c 1 3 4 5 0 par 0 accepted 360 tested 4693 found 0 maxdepth 4 cpu 0
+CASE 9 c 1 3 10 12 0 par 0 accepted 536 tested 6981 found 0 maxdepth 4 cpu 0
+CASE 10 c 1 5 8 12 0 par 0 accepted 610 tested 7943 found 0 maxdepth 5 cpu 0
+ACCEPTED_BY_DEPTH 143 837 2028 1996 7
+DONE p 13 type 1 n 4 cases [0,11) totalfound 0 cpu 0 wall 0

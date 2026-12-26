@@ -1,0 +1,21 @@
+supp5 no pair: zeros of G 24 predicted 24
+supp5 one pair {12}: zeros of G 20 predicted 20
+  deg of t=x1-x2 on E (Lemma T(1)) 4 predicted 4
+  deg of y3=x3-x5 on E (Lemma T(1)) 4 predicted 4
+  deg of s on E 6 predicted 6
+  deg of t*s on E (bounded at 1_12) 8 predicted 8
+  deg of s*(c1 t s + 4 A12) on E (Lemma T(2)) 12 predicted 12
+  deg of s*(c1 t s + 4 A12 + 1) on E (control) 14 predicted 14
+  deg of G - A12 s^2/24 on E (Lemma T(3)) 18 predicted 18
+supp5 one pair, A12=0: zeros of G 18 predicted 18
+supp5 pairs {12},{13}: zeros of G 16 predicted 16
+supp5 pairs {12},{13}, A12=A13=0 12 predicted 12
+supp5 (1,-1,-1,-1,2): zeros of G 12 predicted 12
+  deg of t2=x1-x2 on E 4 predicted 4
+  deg of sigma2=2(x5-x2) on E 2 predicted 2
+supp5 (1,-1,-1,-1,2), A1j=0 6 predicted 6
+supp4 e!=0 no pair: zeros of G 18 predicted 18
+supp4 e!=0 (1,-1,lam,-lam): zeros of G 13 predicted <=15
+supp4 e!=0 (1,-1,-1,1): zeros of G 8 predicted (no bound used)
+supp4 e=0: zeros of G 12 predicted 12
+supp3 b4 b5 (b4+b5)!=0: zeros of G 12 predicted 12

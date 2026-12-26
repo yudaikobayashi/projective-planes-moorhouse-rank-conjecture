@@ -1,0 +1,9 @@
+DONE p 11 kmax 11 north 3441 range 0 3441 sec 9
+ k 4 matrices 2016 violations 0
+ k 5 matrices 788 violations 0
+ k 6 matrices 126 violations 0
+ k 7 matrices 126 violations 0
+ k 8 matrices 84 violations 0
+ k 9 matrices 36 violations 0
+ k 10 matrices 9 violations 0
+ k 11 matrices 1 violations 0

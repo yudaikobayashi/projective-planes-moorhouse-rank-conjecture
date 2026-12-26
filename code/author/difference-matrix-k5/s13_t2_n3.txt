@@ -1,0 +1,127 @@
+START p 13 type 2 n 3 ncases 84 nonsquare 2
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 1 10 8 5 3 12 7 9 11 | 0 10 7 4 8 11 12 1 2 5 9 6 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 7 4 1 10 8 5 3 12 9 6 11 | 0 10 4 6 8 11 12 1 2 5 7 9 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 7 4 8 10 12 1 3 5 9 6 11 | 0 10 4 6 1 11 8 5 2 12 7 9 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 1 8 2 7 3 10 6 11 5 12 9 | 0 5 3 11 6 12 9 4 1 7 2 10 8 | 0 2 7 4 1 10 8 5 3 12 9 6 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 1 8 3 7 11 2 6 10 5 12 9 | 0 5 3 11 7 12 4 9 1 6 2 10 8 | 0 2 7 4 8 10 12 1 3 5 9 6 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 2 7 3 10 6 11 1 5 9 | 0 5 10 2 6 12 9 4 1 7 11 3 8 | 0 2 4 6 1 10 8 5 3 12 7 9 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 2 4 6 8 10 12 1 3 5 7 9 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 3 11 6 12 9 4 1 7 2 10 8 | 0 4 1 8 2 7 3 10 6 11 5 12 9 | 0 2 7 4 1 10 8 5 3 12 9 6 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 3 11 7 12 4 9 1 6 2 10 8 | 0 4 1 8 3 7 11 2 6 10 5 12 9 | 0 2 7 4 8 10 12 1 3 5 9 6 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 6 12 9 4 1 7 11 3 8 | 0 4 8 12 2 7 3 10 6 11 1 5 9 | 0 2 4 6 1 10 8 5 3 12 7 9 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 2 4 6 8 10 12 1 3 5 7 9 11 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 10 7 4 1 11 8 5 2 12 9 6 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 3 9 11 2 4 10 5 12 6 | 0 8 3 11 7 1 4 9 12 6 2 10 5 | 0 10 7 4 8 11 12 1 2 5 9 6 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 8 12 2 9 3 10 4 11 1 5 6 | 0 8 10 2 6 1 9 4 12 7 11 3 5 | 0 10 4 6 1 11 8 5 2 12 7 9 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 8 12 3 9 11 2 4 10 1 5 6 | 0 8 10 2 7 1 4 9 12 6 11 3 5 | 0 10 4 6 8 11 12 1 2 5 7 9 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 10 7 4 1 11 8 5 2 12 9 6 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 7 1 4 9 12 6 2 10 5 | 0 7 1 8 3 9 11 2 4 10 5 12 6 | 0 10 7 4 8 11 12 1 2 5 9 6 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 10 2 6 1 9 4 12 7 11 3 5 | 0 7 8 12 2 9 3 10 4 11 1 5 6 | 0 10 4 6 1 11 8 5 2 12 7 9 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 10 2 7 1 4 9 12 6 11 3 5 | 0 7 8 12 3 9 11 2 4 10 1 5 6 | 0 10 4 6 8 11 12 1 2 5 7 9 3 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 4 6 1 11 8 5 2 12 7 9 3 | 0 2 7 4 8 10 12 1 3 5 9 6 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 4 6 8 11 12 1 2 5 7 9 3 | 0 2 7 4 1 10 8 5 3 12 9 6 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 8 11 12 1 2 5 9 6 3 | 0 2 4 6 1 10 8 5 3 12 7 9 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+CASE 0 nodes 3347 found 24 maxdepth 13 c 1 1 1 1 9 kappa 0 sec 1
+CASE 1 nodes 7770 found 0 maxdepth 5 c 1 1 1 1 9 kappa 1 sec 1
+CASE 2 nodes 318 found 0 maxdepth 2 c 1 1 1 1 9 kappa 2 sec 1
+CASE 3 nodes 2843 found 0 maxdepth 5 c 1 1 1 2 8 kappa 0 sec 1
+CASE 4 nodes 8610 found 0 maxdepth 5 c 1 1 1 2 8 kappa 1 sec 1
+CASE 5 nodes 602 found 0 maxdepth 4 c 1 1 1 2 8 kappa 2 sec 1
+CASE 6 nodes 7957 found 0 maxdepth 6 c 1 1 1 3 7 kappa 0 sec 1
+CASE 7 nodes 4092 found 0 maxdepth 4 c 1 1 1 3 7 kappa 1 sec 1
+CASE 8 nodes 9348 found 0 maxdepth 5 c 1 1 1 3 7 kappa 2 sec 1
+CASE 9 nodes 9253 found 0 maxdepth 6 c 1 1 1 4 6 kappa 0 sec 1
+CASE 10 nodes 6564 found 0 maxdepth 5 c 1 1 1 4 6 kappa 1 sec 1
+CASE 11 nodes 9218 found 0 maxdepth 5 c 1 1 1 4 6 kappa 2 sec 1
+CASE 12 nodes 15 found 0 maxdepth 1 c 1 1 1 5 5 kappa 0 sec 1
+CASE 13 nodes 7098 found 0 maxdepth 4 c 1 1 1 5 5 kappa 1 sec 1
+CASE 14 nodes 314 found 0 maxdepth 2 c 1 1 1 5 5 kappa 2 sec 1
+CASE 15 nodes 7765 found 0 maxdepth 5 c 1 1 1 11 12 kappa 0 sec 1
+CASE 16 nodes 2748 found 0 maxdepth 4 c 1 1 1 11 12 kappa 1 sec 1
+CASE 17 nodes 8506 found 0 maxdepth 5 c 1 1 1 11 12 kappa 2 sec 1
+CASE 18 nodes 10453 found 0 maxdepth 4 c 1 1 2 2 7 kappa 0 sec 1
+CASE 19 nodes 3900 found 0 maxdepth 5 c 1 1 2 2 7 kappa 1 sec 1
+CASE 20 nodes 8288 found 0 maxdepth 5 c 1 1 2 2 7 kappa 2 sec 1
+FOUND p 13 type 2 n 3 c 1 1 2 3 6 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+FOUND p 13 type 2 n 3 c 1 1 2 3 6 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 3 6 9 12 2 5 8 11 1 4 7 10 |
+CASE 21 nodes 463 found 2 maxdepth 13 c 1 1 2 3 6 kappa 0 sec 1
+CASE 22 nodes 8890 found 0 maxdepth 5 c 1 1 2 3 6 kappa 1 sec 1
+CASE 23 nodes 1172 found 0 maxdepth 6 c 1 1 2 3 6 kappa 2 sec 3
+CASE 24 nodes 1107 found 0 maxdepth 4 c 1 1 2 4 5 kappa 0 sec 3
+CASE 25 nodes 9534 found 0 maxdepth 5 c 1 1 2 4 5 kappa 1 sec 3
+CASE 26 nodes 682 found 0 maxdepth 4 c 1 1 2 4 5 kappa 2 sec 3
+CASE 27 nodes 8533 found 0 maxdepth 5 c 1 1 2 10 12 kappa 0 sec 3
+CASE 28 nodes 4620 found 0 maxdepth 5 c 1 1 2 10 12 kappa 1 sec 3
+CASE 29 nodes 6886 found 0 maxdepth 5 c 1 1 2 10 12 kappa 2 sec 3
+CASE 30 nodes 10021 found 0 maxdepth 5 c 1 1 2 11 11 kappa 0 sec 3
+CASE 31 nodes 4284 found 0 maxdepth 5 c 1 1 2 11 11 kappa 1 sec 3
+CASE 32 nodes 8084 found 0 maxdepth 5 c 1 1 2 11 11 kappa 2 sec 3
+FOUND p 13 type 2 n 3 c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 1 2 7 9 3 10 4 6 11 12 8 | 0 7 10 8 2 12 4 9 1 11 5 3 6 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND p 13 type 2 n 3 c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 10 8 2 12 4 9 1 11 5 3 6 | 0 5 1 2 7 9 3 10 4 6 11 12 8 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+CASE 33 nodes 12349 found 4 maxdepth 13 c 1 1 3 3 5 kappa 0 sec 3
+CASE 34 nodes 4812 found 0 maxdepth 5 c 1 1 3 3 5 kappa 1 sec 3
+CASE 35 nodes 11856 found 0 maxdepth 5 c 1 1 3 3 5 kappa 2 sec 3
+FOUND p 13 type 2 n 3 c 1 1 3 4 4 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 6 12 5 11 4 10 3 9 2 8 1 7 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 8 3 11 6 1 9 4 12 7 2 10 5 |
+FOUND p 13 type 2 n 3 c 1 1 3 4 4 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 6 12 5 11 4 10 3 9 2 8 1 7 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 4 8 12 3 7 11 2 6 10 1 5 9 |
+CASE 36 nodes 2199 found 2 maxdepth 13 c 1 1 3 4 4 kappa 0 sec 3
+CASE 37 nodes 7938 found 0 maxdepth 5 c 1 1 3 4 4 kappa 1 sec 3
+CASE 38 nodes 568 found 0 maxdepth 4 c 1 1 3 4 4 kappa 2 sec 3
+CASE 39 nodes 715 found 0 maxdepth 5 c 1 1 3 9 12 kappa 0 sec 3
+CASE 40 nodes 7602 found 0 maxdepth 5 c 1 1 3 9 12 kappa 1 sec 3
+CASE 41 nodes 526 found 0 maxdepth 4 c 1 1 3 9 12 kappa 2 sec 3
+CASE 42 nodes 8293 found 0 maxdepth 5 c 1 1 3 10 11 kappa 0 sec 3
+CASE 43 nodes 5604 found 0 maxdepth 5 c 1 1 3 10 11 kappa 1 sec 3
+CASE 44 nodes 7872 found 0 maxdepth 5 c 1 1 3 10 11 kappa 2 sec 3
+FOUND p 13 type 2 n 3 c 1 1 4 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 5 10 2 7 12 4 9 1 6 11 3 8 |
+FOUND p 13 type 2 n 3 c 1 1 4 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 7 1 8 2 9 3 10 4 11 5 12 6 |
+CASE 45 nodes 7885 found 2 maxdepth 13 c 1 1 4 8 12 kappa 0 sec 3
+CASE 46 nodes 4044 found 0 maxdepth 5 c 1 1 4 8 12 kappa 1 sec 4
+CASE 47 nodes 8212 found 0 maxdepth 5 c 1 1 4 8 12 kappa 2 sec 4
+CASE 48 nodes 10285 found 0 maxdepth 5 c 1 1 4 9 11 kappa 0 sec 4
+CASE 49 nodes 3684 found 0 maxdepth 4 c 1 1 4 9 11 kappa 1 sec 4
+CASE 50 nodes 7998 found 0 maxdepth 5 c 1 1 4 9 11 kappa 2 sec 4
+FOUND p 13 type 2 n 3 c 1 1 5 7 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 3 6 9 12 2 5 8 11 1 4 7 10 | 0 1 2 3 4 5 6 7 8 9 10 11 12 |
+FOUND p 13 type 2 n 3 c 1 1 5 7 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 9 5 1 10 6 2 11 7 3 12 8 4 | 0 11 9 7 5 3 1 12 10 8 6 4 2 |
+CASE 51 nodes 1079 found 2 maxdepth 13 c 1 1 5 7 12 kappa 0 sec 4
+CASE 52 nodes 6538 found 0 maxdepth 5 c 1 1 5 7 12 kappa 1 sec 4
+CASE 53 nodes 1028 found 0 maxdepth 4 c 1 1 5 7 12 kappa 2 sec 4
+CASE 54 nodes 7957 found 0 maxdepth 5 c 1 1 5 8 11 kappa 0 sec 4
+CASE 55 nodes 4284 found 0 maxdepth 5 c 1 1 5 8 11 kappa 1 sec 4
+CASE 56 nodes 9412 found 0 maxdepth 5 c 1 1 5 8 11 kappa 2 sec 4
+CASE 57 nodes 8269 found 0 maxdepth 5 c 1 1 5 9 10 kappa 0 sec 4
+CASE 58 nodes 5988 found 0 maxdepth 5 c 1 1 5 9 10 kappa 1 sec 4
+CASE 59 nodes 8686 found 0 maxdepth 5 c 1 1 5 9 10 kappa 2 sec 4
+FOUND p 13 type 2 n 3 c 1 1 6 7 11 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+FOUND p 13 type 2 n 3 c 1 1 6 7 11 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 3 6 9 12 2 5 8 11 1 4 7 10 |
+CASE 60 nodes 9421 found 2 maxdepth 13 c 1 1 6 7 11 kappa 0 sec 4
+CASE 61 nodes 3564 found 0 maxdepth 5 c 1 1 6 7 11 kappa 1 sec 4
+CASE 62 nodes 8878 found 0 maxdepth 5 c 1 1 6 7 11 kappa 2 sec 4
+CASE 63 nodes 547 found 0 maxdepth 4 c 1 1 6 8 10 kappa 0 sec 4
+CASE 64 nodes 9730 found 0 maxdepth 6 c 1 1 6 8 10 kappa 1 sec 4
+CASE 65 nodes 946 found 0 maxdepth 4 c 1 1 6 8 10 kappa 2 sec 4
+CASE 66 nodes 603 found 0 maxdepth 4 c 1 1 7 8 9 kappa 0 sec 4
+CASE 67 nodes 8526 found 0 maxdepth 5 c 1 1 7 8 9 kappa 1 sec 4
+CASE 68 nodes 1194 found 0 maxdepth 5 c 1 1 7 8 9 kappa 2 sec 4
+FOUND p 13 type 2 n 3 c 1 2 3 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+CASE 69 nodes 645 found 1 maxdepth 13 c 1 2 3 8 12 kappa 0 sec 4
+CASE 70 nodes 7126 found 0 maxdepth 5 c 1 2 3 8 12 kappa 1 sec 4
+CASE 71 nodes 4444 found 0 maxdepth 5 c 1 2 3 8 12 kappa 2 sec 5
+CASE 72 nodes 141 found 0 maxdepth 4 c 1 2 3 9 11 kappa 0 sec 5
+CASE 73 nodes 7126 found 0 maxdepth 5 c 1 2 3 9 11 kappa 1 sec 5
+CASE 74 nodes 5378 found 0 maxdepth 5 c 1 2 3 9 11 kappa 2 sec 5
+CASE 75 nodes 155 found 0 maxdepth 4 c 1 2 4 7 12 kappa 0 sec 5
+CASE 76 nodes 7854 found 0 maxdepth 5 c 1 2 4 7 12 kappa 1 sec 5
+CASE 77 nodes 5563 found 0 maxdepth 5 c 1 2 4 7 12 kappa 2 sec 5
+FOUND p 13 type 2 n 3 c 1 2 4 9 10 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 5 10 2 7 12 4 9 1 6 11 3 8 |
+CASE 78 nodes 8257 found 1 maxdepth 13 c 1 2 4 9 10 kappa 0 sec 5
+CASE 79 nodes 4104 found 0 maxdepth 5 c 1 2 4 9 10 kappa 1 sec 5
+CASE 80 nodes 5743 found 0 maxdepth 5 c 1 2 4 9 10 kappa 2 sec 5
+FOUND p 13 type 2 n 3 c 1 2 6 8 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+CASE 81 nodes 8725 found 1 maxdepth 13 c 1 2 6 8 9 kappa 0 sec 5
+CASE 82 nodes 4188 found 0 maxdepth 5 c 1 2 6 8 9 kappa 1 sec 5
+CASE 83 nodes 5986 found 0 maxdepth 5 c 1 2 6 8 9 kappa 2 sec 5
+DONE p 13 type 2 n 3 ncases 84 totalnodes 467812 totalfound 41

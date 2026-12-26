@@ -1,0 +1,19 @@
+START p 17 type 1 n 4 ncases 17 nonsquare 3
+CASE 0 nodes 39185 found 0 maxdepth 5 c 1 1 1 14 0 kappa 0 sec 0
+CASE 1 nodes 40511 found 0 maxdepth 5 c 1 1 2 13 0 kappa 0 sec 0
+CASE 2 nodes 43962 found 0 maxdepth 5 c 1 1 3 12 0 kappa 0 sec 0
+CASE 3 nodes 43095 found 0 maxdepth 5 c 1 1 4 11 0 kappa 0 sec 0
+CASE 4 nodes 39695 found 0 maxdepth 5 c 1 1 5 10 0 kappa 0 sec 0
+CASE 5 nodes 43656 found 0 maxdepth 5 c 1 1 6 9 0 kappa 0 sec 1
+CASE 6 nodes 43486 found 0 maxdepth 5 c 1 1 7 8 0 kappa 0 sec 1
+CASE 7 nodes 96832 found 0 maxdepth 5 c 1 1 16 16 0 kappa 0 sec 1
+CASE 8 nodes 40630 found 0 maxdepth 5 c 1 2 3 11 0 kappa 0 sec 1
+CASE 9 nodes 43911 found 0 maxdepth 5 c 1 2 4 10 0 kappa 0 sec 2
+CASE 10 nodes 45781 found 0 maxdepth 5 c 1 2 6 8 0 kappa 0 sec 2
+CASE 11 nodes 67065 found 0 maxdepth 5 c 1 2 15 16 0 kappa 0 sec 2
+CASE 12 nodes 45645 found 0 maxdepth 5 c 1 3 5 8 0 kappa 0 sec 2
+CASE 13 nodes 64974 found 0 maxdepth 5 c 1 3 14 16 0 kappa 0 sec 2
+CASE 14 nodes 66419 found 0 maxdepth 5 c 1 4 13 16 0 kappa 0 sec 2
+CASE 15 nodes 44353 found 0 maxdepth 5 c 1 4 14 15 0 kappa 0 sec 2
+CASE 16 nodes 66997 found 0 maxdepth 5 c 1 5 12 16 0 kappa 0 sec 2
+DONE p 17 type 1 n 4 ncases 17 totalnodes 876197 totalfound 0

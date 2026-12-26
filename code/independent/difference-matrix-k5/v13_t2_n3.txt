@@ -1,0 +1,128 @@
+START p 13 type 2 n 3 classes 28 ncases 84 nonsq 2
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 1 10 8 5 3 12 7 9 11 | 0 10 7 4 8 11 12 1 2 5 9 6 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 7 4 1 10 8 5 3 12 9 6 11 | 0 10 4 6 8 11 12 1 2 5 7 9 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 7 4 8 10 12 1 3 5 9 6 11 | 0 10 4 6 1 11 8 5 2 12 7 9 3 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 1 8 2 7 3 10 6 11 5 12 9 | 0 5 3 11 6 12 9 4 1 7 2 10 8 | 0 2 7 4 1 10 8 5 3 12 9 6 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 1 8 3 7 11 2 6 10 5 12 9 | 0 5 3 11 7 12 4 9 1 6 2 10 8 | 0 2 7 4 8 10 12 1 3 5 9 6 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 2 7 3 10 6 11 1 5 9 | 0 5 10 2 6 12 9 4 1 7 11 3 8 | 0 2 4 6 1 10 8 5 3 12 7 9 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 2 4 6 8 10 12 1 3 5 7 9 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 3 11 6 12 9 4 1 7 2 10 8 | 0 4 1 8 2 7 3 10 6 11 5 12 9 | 0 2 7 4 1 10 8 5 3 12 9 6 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 3 11 7 12 4 9 1 6 2 10 8 | 0 4 1 8 3 7 11 2 6 10 5 12 9 | 0 2 7 4 8 10 12 1 3 5 9 6 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 6 12 9 4 1 7 11 3 8 | 0 4 8 12 2 7 3 10 6 11 1 5 9 | 0 2 4 6 1 10 8 5 3 12 7 9 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 2 4 6 8 10 12 1 3 5 7 9 11 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 10 7 4 1 11 8 5 2 12 9 6 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 3 9 11 2 4 10 5 12 6 | 0 8 3 11 7 1 4 9 12 6 2 10 5 | 0 10 7 4 8 11 12 1 2 5 9 6 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 8 12 2 9 3 10 4 11 1 5 6 | 0 8 10 2 6 1 9 4 12 7 11 3 5 | 0 10 4 6 1 11 8 5 2 12 7 9 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 8 12 3 9 11 2 4 10 1 5 6 | 0 8 10 2 7 1 4 9 12 6 11 3 5 | 0 10 4 6 8 11 12 1 2 5 7 9 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 10 7 4 1 11 8 5 2 12 9 6 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 7 1 4 9 12 6 2 10 5 | 0 7 1 8 3 9 11 2 4 10 5 12 6 | 0 10 7 4 8 11 12 1 2 5 9 6 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 10 2 6 1 9 4 12 7 11 3 5 | 0 7 8 12 2 9 3 10 4 11 1 5 6 | 0 10 4 6 1 11 8 5 2 12 7 9 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 10 2 7 1 4 9 12 6 11 3 5 | 0 7 8 12 3 9 11 2 4 10 1 5 6 | 0 10 4 6 8 11 12 1 2 5 7 9 3 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 4 6 1 11 8 5 2 12 7 9 3 | 0 2 7 4 8 10 12 1 3 5 9 6 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 4 6 8 11 12 1 2 5 7 9 3 | 0 2 7 4 1 10 8 5 3 12 9 6 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 1 1 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 8 11 12 1 2 5 9 6 3 | 0 2 4 6 1 10 8 5 3 12 7 9 11 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+CASE 0 c 1 1 1 1 9 par 0 accepted 263 tested 3347 found 24 maxdepth 13 cpu 0
+CASE 1 c 1 1 1 1 9 par 1 accepted 554 tested 7770 found 0 maxdepth 5 cpu 0
+CASE 2 c 1 1 1 1 9 par 2 accepted 122 tested 318 found 0 maxdepth 2 cpu 0
+CASE 3 c 1 1 1 2 8 par 0 accepted 203 tested 2843 found 0 maxdepth 5 cpu 0
+CASE 4 c 1 1 1 2 8 par 1 accepted 614 tested 8610 found 0 maxdepth 5 cpu 0
+CASE 5 c 1 1 1 2 8 par 2 accepted 120 tested 602 found 0 maxdepth 4 cpu 0
+CASE 6 c 1 1 1 3 7 par 0 accepted 661 tested 7957 found 0 maxdepth 6 cpu 0
+CASE 7 c 1 1 1 3 7 par 1 accepted 340 tested 4092 found 0 maxdepth 4 cpu 0
+CASE 8 c 1 1 1 3 7 par 2 accepted 700 tested 9348 found 0 maxdepth 5 cpu 0
+CASE 9 c 1 1 1 4 6 par 0 accepted 769 tested 9253 found 0 maxdepth 6 cpu 0
+CASE 10 c 1 1 1 4 6 par 1 accepted 546 tested 6564 found 0 maxdepth 5 cpu 0
+CASE 11 c 1 1 1 4 6 par 2 accepted 700 tested 9218 found 0 maxdepth 5 cpu 0
+CASE 12 c 1 1 1 5 5 par 0 accepted 1 tested 15 found 0 maxdepth 1 cpu 0
+CASE 13 c 1 1 1 5 5 par 1 accepted 506 tested 7098 found 0 maxdepth 4 cpu 0
+CASE 14 c 1 1 1 5 5 par 2 accepted 118 tested 314 found 0 maxdepth 2 cpu 0
+CASE 15 c 1 1 1 11 12 par 0 accepted 645 tested 7765 found 0 maxdepth 5 cpu 0
+CASE 16 c 1 1 1 11 12 par 1 accepted 228 tested 2748 found 0 maxdepth 4 cpu 0
+CASE 17 c 1 1 1 11 12 par 2 accepted 632 tested 8506 found 0 maxdepth 5 cpu 0
+CASE 18 c 1 1 2 2 7 par 0 accepted 869 tested 10453 found 0 maxdepth 4 cpu 0
+CASE 19 c 1 1 2 2 7 par 1 accepted 324 tested 3900 found 0 maxdepth 5 cpu 0
+CASE 20 c 1 1 2 2 7 par 2 accepted 616 tested 8288 found 0 maxdepth 5 cpu 0
+FOUND c 1 1 2 3 6 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+FOUND c 1 1 2 3 6 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 3 6 9 12 2 5 8 11 1 4 7 10 |
+CASE 21 c 1 1 2 3 6 par 0 accepted 35 tested 463 found 2 maxdepth 13 cpu 0
+CASE 22 c 1 1 2 3 6 par 1 accepted 634 tested 8890 found 0 maxdepth 5 cpu 1
+CASE 23 c 1 1 2 3 6 par 2 accepted 170 tested 1172 found 0 maxdepth 6 cpu 1
+CASE 24 c 1 1 2 4 5 par 0 accepted 79 tested 1107 found 0 maxdepth 4 cpu 1
+CASE 25 c 1 1 2 4 5 par 1 accepted 680 tested 9534 found 0 maxdepth 5 cpu 1
+CASE 26 c 1 1 2 4 5 par 2 accepted 122 tested 682 found 0 maxdepth 4 cpu 1
+CASE 27 c 1 1 2 10 12 par 0 accepted 709 tested 8533 found 0 maxdepth 5 cpu 1
+CASE 28 c 1 1 2 10 12 par 1 accepted 384 tested 4620 found 0 maxdepth 5 cpu 1
+CASE 29 c 1 1 2 10 12 par 2 accepted 510 tested 6886 found 0 maxdepth 5 cpu 1
+CASE 30 c 1 1 2 11 11 par 0 accepted 833 tested 10021 found 0 maxdepth 5 cpu 1
+CASE 31 c 1 1 2 11 11 par 1 accepted 356 tested 4284 found 0 maxdepth 5 cpu 1
+CASE 32 c 1 1 2 11 11 par 2 accepted 612 tested 8084 found 0 maxdepth 5 cpu 1
+FOUND c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 1 2 7 9 3 10 4 6 11 12 8 | 0 7 10 8 2 12 4 9 1 11 5 3 6 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+FOUND c 1 1 3 3 5 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 7 10 8 2 12 4 9 1 11 5 3 6 | 0 5 1 2 7 9 3 10 4 6 11 12 8 | 0 6 12 5 11 4 10 3 9 2 8 1 7 |
+CASE 33 c 1 1 3 3 5 par 0 accepted 1031 tested 12349 found 4 maxdepth 13 cpu 1
+CASE 34 c 1 1 3 3 5 par 1 accepted 400 tested 4812 found 0 maxdepth 5 cpu 1
+CASE 35 c 1 1 3 3 5 par 2 accepted 896 tested 11856 found 0 maxdepth 5 cpu 1
+FOUND c 1 1 3 4 4 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 6 12 5 11 4 10 3 9 2 8 1 7 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 8 3 11 6 1 9 4 12 7 2 10 5 |
+FOUND c 1 1 3 4 4 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 6 12 5 11 4 10 3 9 2 8 1 7 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 4 8 12 3 7 11 2 6 10 1 5 9 |
+CASE 36 c 1 1 3 4 4 par 0 accepted 159 tested 2199 found 2 maxdepth 13 cpu 1
+CASE 37 c 1 1 3 4 4 par 1 accepted 566 tested 7938 found 0 maxdepth 5 cpu 1
+CASE 38 c 1 1 3 4 4 par 2 accepted 138 tested 568 found 0 maxdepth 4 cpu 1
+CASE 39 c 1 1 3 9 12 par 0 accepted 51 tested 715 found 0 maxdepth 5 cpu 1
+CASE 40 c 1 1 3 9 12 par 1 accepted 542 tested 7602 found 0 maxdepth 5 cpu 1
+CASE 41 c 1 1 3 9 12 par 2 accepted 122 tested 526 found 0 maxdepth 4 cpu 1
+CASE 42 c 1 1 3 10 11 par 0 accepted 689 tested 8293 found 0 maxdepth 5 cpu 1
+CASE 43 c 1 1 3 10 11 par 1 accepted 466 tested 5604 found 0 maxdepth 5 cpu 1
+CASE 44 c 1 1 3 10 11 par 2 accepted 590 tested 7872 found 0 maxdepth 5 cpu 1
+FOUND c 1 1 4 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 5 10 2 7 12 4 9 1 6 11 3 8 |
+FOUND c 1 1 4 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 7 1 8 2 9 3 10 4 11 5 12 6 |
+CASE 45 c 1 1 4 8 12 par 0 accepted 657 tested 7885 found 2 maxdepth 13 cpu 1
+CASE 46 c 1 1 4 8 12 par 1 accepted 336 tested 4044 found 0 maxdepth 5 cpu 1
+CASE 47 c 1 1 4 8 12 par 2 accepted 614 tested 8212 found 0 maxdepth 5 cpu 2
+CASE 48 c 1 1 4 9 11 par 0 accepted 855 tested 10285 found 0 maxdepth 5 cpu 2
+CASE 49 c 1 1 4 9 11 par 1 accepted 306 tested 3684 found 0 maxdepth 4 cpu 2
+CASE 50 c 1 1 4 9 11 par 2 accepted 594 tested 7998 found 0 maxdepth 5 cpu 2
+FOUND c 1 1 5 7 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 3 6 9 12 2 5 8 11 1 4 7 10 | 0 1 2 3 4 5 6 7 8 9 10 11 12 |
+FOUND c 1 1 5 7 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 9 5 1 10 6 2 11 7 3 12 8 4 | 0 11 9 7 5 3 1 12 10 8 6 4 2 |
+CASE 51 c 1 1 5 7 12 par 0 accepted 79 tested 1079 found 2 maxdepth 13 cpu 2
+CASE 52 c 1 1 5 7 12 par 1 accepted 466 tested 6538 found 0 maxdepth 5 cpu 2
+CASE 53 c 1 1 5 7 12 par 2 accepted 156 tested 1028 found 0 maxdepth 4 cpu 2
+CASE 54 c 1 1 5 8 11 par 0 accepted 661 tested 7957 found 0 maxdepth 5 cpu 2
+CASE 55 c 1 1 5 8 11 par 1 accepted 356 tested 4284 found 0 maxdepth 5 cpu 2
+CASE 56 c 1 1 5 8 11 par 2 accepted 714 tested 9412 found 0 maxdepth 5 cpu 2
+CASE 57 c 1 1 5 9 10 par 0 accepted 687 tested 8269 found 0 maxdepth 5 cpu 2
+CASE 58 c 1 1 5 9 10 par 1 accepted 498 tested 5988 found 0 maxdepth 5 cpu 2
+CASE 59 c 1 1 5 9 10 par 2 accepted 660 tested 8686 found 0 maxdepth 5 cpu 2
+FOUND c 1 1 6 7 11 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 2 4 6 8 10 12 1 3 5 7 9 11 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+FOUND c 1 1 6 7 11 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 10 7 4 1 11 8 5 2 12 9 6 3 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 3 6 9 12 2 5 8 11 1 4 7 10 |
+CASE 60 c 1 1 6 7 11 par 0 accepted 785 tested 9421 found 2 maxdepth 13 cpu 2
+CASE 61 c 1 1 6 7 11 par 1 accepted 296 tested 3564 found 0 maxdepth 5 cpu 2
+CASE 62 c 1 1 6 7 11 par 2 accepted 676 tested 8878 found 0 maxdepth 5 cpu 2
+CASE 63 c 1 1 6 8 10 par 0 accepted 39 tested 547 found 0 maxdepth 4 cpu 2
+CASE 64 c 1 1 6 8 10 par 1 accepted 694 tested 9730 found 0 maxdepth 6 cpu 2
+CASE 65 c 1 1 6 8 10 par 2 accepted 152 tested 946 found 0 maxdepth 4 cpu 2
+CASE 66 c 1 1 7 8 9 par 0 accepted 43 tested 603 found 0 maxdepth 4 cpu 2
+CASE 67 c 1 1 7 8 9 par 1 accepted 608 tested 8526 found 0 maxdepth 5 cpu 2
+CASE 68 c 1 1 7 8 9 par 2 accepted 166 tested 1194 found 0 maxdepth 5 cpu 2
+FOUND c 1 2 3 8 12 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 11 9 7 5 3 1 12 10 8 6 4 2 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+CASE 69 c 1 2 3 8 12 par 0 accepted 47 tested 645 found 1 maxdepth 13 cpu 2
+CASE 70 c 1 2 3 8 12 par 1 accepted 508 tested 7126 found 0 maxdepth 5 cpu 2
+CASE 71 c 1 2 3 8 12 par 2 accepted 491 tested 4444 found 0 maxdepth 5 cpu 2
+CASE 72 c 1 2 3 9 11 par 0 accepted 10 tested 141 found 0 maxdepth 4 cpu 2
+CASE 73 c 1 2 3 9 11 par 1 accepted 508 tested 7126 found 0 maxdepth 5 cpu 2
+CASE 74 c 1 2 3 9 11 par 2 accepted 645 tested 5378 found 0 maxdepth 5 cpu 2
+CASE 75 c 1 2 4 7 12 par 0 accepted 11 tested 155 found 0 maxdepth 4 cpu 2
+CASE 76 c 1 2 4 7 12 par 1 accepted 560 tested 7854 found 0 maxdepth 5 cpu 2
+CASE 77 c 1 2 4 7 12 par 2 accepted 648 tested 5563 found 0 maxdepth 5 cpu 2
+FOUND c 1 2 4 9 10 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 8 3 11 6 1 9 4 12 7 2 10 5 | 0 7 1 8 2 9 3 10 4 11 5 12 6 | 0 5 10 2 7 12 4 9 1 6 11 3 8 |
+CASE 78 c 1 2 4 9 10 par 0 accepted 687 tested 8257 found 1 maxdepth 13 cpu 2
+CASE 79 c 1 2 4 9 10 par 1 accepted 341 tested 4104 found 0 maxdepth 5 cpu 2
+CASE 80 c 1 2 4 9 10 par 2 accepted 340 tested 5743 found 0 maxdepth 5 cpu 2
+FOUND c 1 2 6 8 9 b5 0 A 0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 | 0 12 11 10 9 8 7 6 5 4 3 2 1 | 0 4 8 12 3 7 11 2 6 10 1 5 9 | 0 5 10 2 7 12 4 9 1 6 11 3 8 | 0 9 5 1 10 6 2 11 7 3 12 8 4 |
+CASE 81 c 1 2 6 8 9 par 0 accepted 726 tested 8725 found 1 maxdepth 13 cpu 2
+CASE 82 c 1 2 6 8 9 par 1 accepted 348 tested 4188 found 0 maxdepth 5 cpu 2
+CASE 83 c 1 2 6 8 9 par 2 accepted 370 tested 5986 found 0 maxdepth 5 cpu 2
+ACCEPTED_BY_DEPTH 1112 6435 15720 13391 599 75 63 43 41 41 41 41 41
+DONE p 13 type 2 n 3 cases [0,84) totalfound 41 cpu 2 wall 2
