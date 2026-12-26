@@ -1,0 +1,19 @@
+parabola p= 5: (I) holds for 1 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p= 7: (I) holds for 3 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=11: (I) holds for 5 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=13: (I) holds for 5 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=17: (I) holds for 7 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=19: (I) holds for 9 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=23: (I) holds for 11 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=29: (I) holds for 13 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+parabola p=31: (I) holds for 15 ordered pairs (incl. (-1,-1)), always c = 0; criterion mu+nu=-2 & chi(mu nu)=1: ok
+p=5 e=2: 3 Sidon sets through 0, e_1..e_e; 9 pairs; solutions of (I): 0 []
+p=5 e=3: 91 Sidon sets through 0, e_1..e_e; 9 pairs; solutions of (I): 0 []
+p=5 e=4: 1 Sidon sets through 0, e_1..e_e; 9 pairs; solutions of (I): 0 []
+p=7 e=2: 5 Sidon sets through 0, e_1..e_e; 20 pairs; solutions of (I): 5 [(1, 4, 'c=0')]
+p=7 e=3: 3462920 Sidon sets through 0, e_1..e_e; 20 pairs; solutions of (I): 0 []
+p=7 e=4: 2675700 Sidon sets through 0, e_1..e_e; 20 pairs; solutions of (I): 0 []
+p=7 e=5: 16696 Sidon sets through 0, e_1..e_e; 20 pairs; solutions of (I): 0 []
+p=7 e=6: 1 Sidon sets through 0, e_1..e_e; 20 pairs; solutions of (I): 0 []
+F_13^4 example: Sidon=True, 3A=A: True; (I) holds exactly for (mu, nu) in [(4, 4), (4, 10), (4, 12), (10, 4), (10, 10), (10, 12), (12, 4), (12, 10), (12, 12)]
+ALL OK

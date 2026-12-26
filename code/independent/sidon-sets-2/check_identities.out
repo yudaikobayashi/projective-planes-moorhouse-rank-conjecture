@@ -1,0 +1,91 @@
+p= 5 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 5 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p= 7 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=11 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=13 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=17 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=4 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=4 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=19 d=4 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=23 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=29 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=2 parabola               sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=2 parabola, affine image sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 moment curve           sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 moment curve, image    sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 parabola inside F_p^3  sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 random #0              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 random #1              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+p=31 d=3 random #2              sumX,sumY,sumT exact: ok  grid sum/p^(d+1) = 1.000000000
+ALL OK

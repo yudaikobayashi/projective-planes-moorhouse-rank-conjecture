@@ -1,0 +1,11 @@
+order 13: dim of relations = 5, modulo constants d = 2
+classes are p-point sets: [True, True, True, True]  Sidon: [True, True, True, True]
+base class 0: class i = lam*A + t with lam in [[1], [4], [4], [4]]
+  directions that are bijective on A: [(1, 7)]
+  A is the graph of f over that direction; second difference of f: {3}
+base class 1: class i = lam*A + t with lam in [[10], [1], [1], [1]]
+  classes (1,2,0,3) = (A, A+t2, 10A+t3, 1A+t4): mu+nu = -2 mod 13, sum of t = (0, 0), (I): True, chi(mu nu) = 1
+  classes (1,3,0,2) = (A, A+t2, 10A+t3, 1A+t4): mu+nu = -2 mod 13, sum of t = (0, 0), (I): True, chi(mu nu) = 1
+  directions that are bijective on A: [(1, 7)]
+  A is the graph of f over that direction; second difference of f: {4}
+ALL OK
