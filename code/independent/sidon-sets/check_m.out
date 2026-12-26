@@ -1,0 +1,51 @@
+primes p=1 mod 3, p<130, with ord_p(-3) = (p-1)/2: [7, 13, 19, 31, 43, 79, 97, 109, 127]
+primes p=1 mod 3, p<130, other: [(37, 9), (61, 5), (67, 11), (73, 12), (103, 17)]
+parabola p=5: Sidon True, sum zero True, identity (b) False, ord(-3)=4, first nonzero moment degree 2 {None: 20, 'bijective': 4}
+parabola p=7: Sidon True, sum zero True, identity (b) True, ord(-3)=3, first nonzero moment degree 3 {'imag': 42, 'bijective': 6}
+parabola p=11: Sidon True, sum zero True, identity (b) False, ord(-3)=10, first nonzero moment degree 5 {None: 110, 'bijective': 10}
+parabola p=13: Sidon True, sum zero True, identity (b) True, ord(-3)=6, first nonzero moment degree 6 {'real': 156, 'bijective': 12}
+parabola p=17: Sidon True, sum zero True, identity (b) False, ord(-3)=16, first nonzero moment degree 8 {None: 272, 'bijective': 16}
+parabola p=19: Sidon True, sum zero True, identity (b) True, ord(-3)=9, first nonzero moment degree 9 {'imag': 342, 'bijective': 18}
+parabola p=31: Sidon True, sum zero True, identity (b) True, ord(-3)=15, first nonzero moment degree 15 {'imag': 930, 'bijective': 30}
+parabola p=37: Sidon True, sum zero True, identity (b) True, ord(-3)=9, first nonzero moment degree 18 {'real': 1332, 'bijective': 36}
+--- parabola 3+1: p=7, d=2
+ |Z| = 91  2p^2-p = 91
+ all pairs covered: True  max fibre: 2
+ |U| = 7  (any-pair version: 7 )
+ Theta: 6-regular, components: 1  bipartite: True
+  net (d,s) = (3, 4)  partner (d,s) = (3, 4); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+--- parabola 3+1: p=13, d=2
+ |Z| = 325  2p^2-p = 325
+ all pairs covered: True  max fibre: 2
+ |U| = 13  (any-pair version: 13 )
+ Theta: 6-regular, components: 2  bipartite: True
+  net (d,s) = (2, 0)  partner (d,s) = (2, 0); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+  net (d,s) = (3, 4)  partner (d,s) = (3, 4); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+--- parabola 3+1: p=19, d=2
+ |Z| = 703  2p^2-p = 703
+ all pairs covered: True  max fibre: 2
+ |U| = 19  (any-pair version: 19 )
+ Theta: 6-regular, components: 3  bipartite: True
+  net (d,s) = (2, 0)  partner (d,s) = (2, 0); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+  net (d,s) = (2, 0)  partner (d,s) = (2, 0); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+  net (d,s) = (2, 0)  partner (d,s) = (2, 0); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+  net (d,s) = (3, 4)  partner (d,s) = (3, 4); orth+coincide-on-U: True  blocks: True  tau alternating: True  tau_124=-tau_123: True  tau zero: True
+--- parabola 3+1 (p=2 mod 3, expect failure): p=11, d=2
+ |Z| = 11  2p^2-p = 231
+ all pairs covered: False  max fibre: 1
+twoplane13: OA True  (d,s) = (2, 0)
+ independent relations mod constants: 2
+ injective/Sidon per class: [True, True, True, True]
+  A_1 = -3*A_2 + (0, 0)
+  A_3 = 1*A_2 + (0, 0)
+  A_4 = 1*A_2 + (0, 0)
+  A_1 = -3*A_3 + (0, 0)
+  A_2 = 1*A_3 + (0, 0)
+  A_4 = 1*A_3 + (0, 0)
+  A_1 = -3*A_4 + (0, 0)
+  A_2 = 1*A_4 + (0, 0)
+  A_3 = 1*A_4 + (0, 0)
+  class 1: identity (b) True, first nonzero moment degree (after centring not needed) 6, types {'real': 156, 'bijective': 12}
+  class 2: identity (b) True, first nonzero moment degree (after centring not needed) 6, types {'real': 156, 'bijective': 12}
+  class 3: identity (b) True, first nonzero moment degree (after centring not needed) 6, types {'real': 156, 'bijective': 12}
+  class 4: identity (b) True, first nonzero moment degree (after centring not needed) 6, types {'real': 156, 'bijective': 12}

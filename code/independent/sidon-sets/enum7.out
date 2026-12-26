@@ -1,0 +1,10 @@
+e=2: Sidon 7-sets with frame: 5; satisfying (b): 5 (of which sum zero: 5)
+    [(0, 0), (0, 1), (1, 0), (1, 2), (2, 5), (5, 1), (5, 5)] bijective directions (projectively): 1
+    [(0, 0), (0, 1), (1, 0), (1, 3), (3, 1), (3, 6), (6, 3)] bijective directions (projectively): 1
+    [(0, 0), (0, 1), (1, 0), (1, 4), (3, 4), (3, 6), (6, 6)] bijective directions (projectively): 1
+    [(0, 0), (0, 1), (1, 0), (1, 5), (2, 1), (5, 2), (5, 5)] bijective directions (projectively): 1
+    [(0, 0), (0, 1), (1, 0), (4, 1), (4, 3), (6, 3), (6, 6)] bijective directions (projectively): 1
+e=3: Sidon 7-sets with frame: 3462920; satisfying (b): 0 (of which sum zero: 0)
+e=4: Sidon 7-sets with frame: 2675700; satisfying (b): 0 (of which sum zero: 0)
+e=5: Sidon 7-sets with frame: 16696; satisfying (b): 0 (of which sum zero: 0)
+e=6: Sidon 7-sets with frame: 1; satisfying (b): 0 (of which sum zero: 0)
