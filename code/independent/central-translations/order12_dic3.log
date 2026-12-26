@@ -1,0 +1,12 @@
+group dic3: 0 normalised orthomorphisms
+cliques of orthomorphisms by size: 0:1
+difference matrices by number of rows: 2:1
+subnets examined (with repetitions): 7
+violations of d(S) - d(S minus i) <= |S| - 1: 0
+histogram  rows  centre  d : count
+  0 1  0 : 1
+  1 0  0 : 2
+  1 1  1 : 2
+  2 0  1 : 1
+  2 1  2 : 1
+4-nets (3-row matrices with centre): d, number of 3-subnets with d = 3 : count

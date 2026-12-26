@@ -1,0 +1,6 @@
+p = 3: 16 matrices; (kind, |K|, case, d(K), d(K + centre)) : number of row sets
+   ('R', 1, '', 0, 1) : 52
+   ('R', 2, '', 1, 3) : 60
+   ('R', 3, 's=0', 2, 5) : 28
+   ('R', 4, 'a', 3, 7) : 4
+mismatches: 0

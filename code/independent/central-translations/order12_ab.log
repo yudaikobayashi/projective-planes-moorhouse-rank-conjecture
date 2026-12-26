@@ -1,0 +1,25 @@
+group ab: 16512 normalised orthomorphisms
+cliques of orthomorphisms by size: 0:1 1:16512 2:32256 3:7680 4:1440
+difference matrices by number of rows: 2:1 3:16512 4:32256 5:7680 6:1440
+subnets examined (with repetitions): 1914343
+violations of d(S) - d(S minus i) <= |S| - 1: 0
+histogram  rows  centre  d : count
+  0 1  0 : 57889
+  1 0  0 : 225602
+  1 1  1 : 225602
+  2 0  1 : 341473
+  2 1  3 : 341473
+  3 0  2 : 251008
+  3 0  3 : 128
+  3 1  5 : 251008
+  3 1  6 : 128
+  4 0  3 : 92256
+  4 1  7 : 92256
+  5 0  4 : 16320
+  5 1  9 : 16320
+  6 0  5 : 1440
+  6 1 11 : 1440
+3-row sets: collinear 128, mismatches of d = 2 + collinear: 0
+4-nets (3-row matrices with centre): d, number of 3-subnets with d = 3 : count
+  5 3 : 16384
+  6 4 : 128

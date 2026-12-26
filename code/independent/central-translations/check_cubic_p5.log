@@ -1,0 +1,6 @@
+p = 5, m = 4: 40625 cases (c with c_1 = 1, all e, all kappa)
+(zero-sum pairs of c, distinct directions): vectors c, cases, uncovered line, searched, integer solutions, rational relaxation feasible (unique solution >= 0), relaxation undetermined
+  (0, 6): 4, 12500, 12500, 0, 0, 0, 0
+  (2, 5): 6, 18750, 18750, 0, 0, 0, 0
+  (4, 4): 3, 9375, 9360, 15, 0, 0, 0
+total: {'cases': 40625, 'uncovered': 40610, 'searched': 15, 'sol': 0, 'relax_feasible': 0, 'relax_many': 0}

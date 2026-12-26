@@ -1,0 +1,18 @@
+group a4: 3840 normalised orthomorphisms
+cliques of orthomorphisms by size: 0:1 1:3840
+difference matrices by number of rows: 2:1 3:3840
+subnets examined (with repetitions): 57607
+violations of d(S) - d(S minus i) <= |S| - 1: 0
+histogram  rows  centre  d : count
+  0 1  0 : 3841
+  1 0  0 : 11522
+  1 1  1 : 11522
+  2 0  1 : 11521
+  2 1  3 : 11521
+  3 0  2 : 3712
+  3 0  3 : 128
+  3 1  5 : 3712
+  3 1  6 : 128
+4-nets (3-row matrices with centre): d, number of 3-subnets with d = 3 : count
+  5 3 : 3712
+  6 4 : 128
