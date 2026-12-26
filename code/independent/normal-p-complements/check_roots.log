@@ -1,0 +1,15 @@
+signs (1, 1, 1, 1) agreeing pairs per column: [3] -> impossible: True
+signs (1, 1, 1, -1) agreeing pairs per column: [1] -> impossible: True
+signs (1, 1, -1, 1) agreeing pairs per column: [1] -> impossible: True
+signs (1, 1, -1, -1) agreeing pairs per column: [2, 6] -> impossible: True
+signs (1, -1, 1, 1) agreeing pairs per column: [1] -> impossible: True
+signs (1, -1, 1, -1) agreeing pairs per column: [2, 6] -> impossible: True
+signs (1, -1, -1, 1) agreeing pairs per column: [2, 6] -> impossible: True
+signs (1, -1, -1, -1) agreeing pairs per column: [1] -> impossible: True
+40 columns, 4 rows, all quotients balanced, sum of the rows = 0 mod 5 for the root [2]
+d=2: bound 16/8; odd primes < 300 not covered: []
+d=3: bound 256/27; odd primes < 300 not covered: [7]
+d=4: bound 256/8; odd primes < 300 not covered: [3, 5, 13, 17, 29]
+d=5: bound 65536/125; odd primes < 300 not covered: [3, 11, 19, 31, 41, 61, 71, 101, 131, 151, 181, 191, 211, 241, 251, 271, 281]
+d=8: bound 65536/8; odd primes < 300 not covered: [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 113, 137, 193, 233, 241, 257, 281]
+d=9: bound 16777216/27; odd primes < 300 not covered: [5, 7, 13, 17, 19, 31, 37, 43, 53, 61, 67, 71, 73, 79, 89, 107, 109, 127, 163, 179, 181, 197, 199, 233, 251, 269, 271]

@@ -1,0 +1,197 @@
+known matrices, abelian groups
+Z_12-type (12,6,1)                 n= 12 p= 3 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_21 (21,6,1)                      n= 21 p= 7 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_21 (21,6,1)                      n= 21 p= 3 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_3 x Z_2^3 (24,8,1)               n= 24 p= 3 rows=8 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 255/255 dims4=[3] 0s 
+Z_7 x Z_2^2 (28,6,1)               n= 28 p= 7 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_39 (39,6,1)                      n= 39 p=13 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_39 (39,6,1)                      n= 39 p= 3 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_5 x Z_3^2 (45,7,1)               n= 45 p= 5 rows=7 dim N= 14 max excess=0 violations=0 sets with N_K=Lambda_1: 127/127 dims4=[3, 4] 0s 
+Z_3 x Z_5^2 (75,8,1)               n= 75 p= 3 rows=8 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 255/255 dims4=[3] 1s 
+Z_3 x Z_2^4 (48,9,1)               n= 48 p= 3 rows=9 dim N= 17 max excess=0 violations=0 sets with N_K=Lambda_1: 511/511 dims4=[3] 1s 
+Z_7 x Z_2^3 (56,8,1)               n= 56 p= 7 rows=8 dim N= 25 max excess=0 violations=0 sets with N_K=Lambda_1: 255/255 dims4=[3, 4] 1s 
+Z_p x F_q, rows (lam_i(j) w + k_i(j), mu_i j)
+Z_3 x F_4 linear                   n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_4 same                     n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_4 two0                     n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_4 any                      n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x F_4 linear                   n= 20 p= 5 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_5 x F_4 same                     n= 20 p= 5 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_5 x F_4 two0                     n= 20 p= 5 rows=4 dim N=  8 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[4] 0s 
+Z_5 x F_4 any                      n= 20 p= 5 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_5 x F_4 two                      n= 20 p= 5 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_5 x F_4 linear                   n= 20 p= 5 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_5 x F_4 same                     n= 20 p= 5 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_5 x F_4 two0                     n= 20 p= 5 rows=4 dim N=  8 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[4] 0s 
+Z_5 x F_4 any                      n= 20 p= 5 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_3 x F_8 linear                   n= 24 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_8 same                     n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_8 two0                     n= 24 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x F_8 linear                   n= 40 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+Z_5 x F_8 same                     n= 40 p= 5 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_5 x F_8 two0                     n= 40 p= 5 rows=5 dim N= 13 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[4] 0s 
+Z_5 x F_8 any                      n= 40 p= 5 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_5 x F_8 two                      n= 40 p= 5 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_5 x F_8 linear                   n= 40 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+Z_7 x F_4 linear                   n= 28 p= 7 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_7 x F_4 same                     n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 two0                     n= 28 p= 7 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_7 x F_4 any                      n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 two                      n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 linear                   n= 28 p= 7 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_7 x F_4 same                     n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 two0                     n= 28 p= 7 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_7 x F_4 any                      n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 two                      n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_4 linear                   n= 28 p= 7 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_7 x F_4 same                     n= 28 p= 7 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_11 x F_4 linear                  n= 44 p=11 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_11 x F_4 same                    n= 44 p=11 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_11 x F_4 two0                    n= 44 p=11 rows=4 dim N=  8 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[4] 0s 
+Z_11 x F_4 any                     n= 44 p=11 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_11 x F_4 two                     n= 44 p=11 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_11 x F_4 linear                  n= 44 p=11 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_13 x F_4 linear                  n= 52 p=13 rows=4 dim N= 10 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[6] 0s 
+Z_13 x F_4 same                    n= 52 p=13 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_13 x F_4 two0                    n= 52 p=13 rows=4 dim N=  8 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[4] 0s 
+Z_13 x F_4 any                     n= 52 p=13 rows=4 dim N=  7 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[3] 0s 
+Z_7 x F_8 linear                   n= 56 p= 7 rows=6 dim N= 21 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[6] 0s 
+Z_7 x F_8 same                     n= 56 p= 7 rows=6 dim N= 11 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[3] 0s 
+Z_5 x F_3 linear                   n= 15 p= 5 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x F_3 same                     n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x F_3 two0                     n= 15 p= 5 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x F_3 any                      n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 x F_3 linear                   n= 21 p= 7 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 x F_3 same                     n= 21 p= 7 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 x F_3 two0                     n= 21 p= 7 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 x F_3 any                      n= 21 p= 7 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_13 x F_3 linear                  n= 39 p=13 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_13 x F_3 same                    n= 39 p=13 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 x F_5 linear                   n= 35 p= 7 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+Z_7 x F_5 same                     n= 35 p= 7 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_7 x F_5 two0                     n= 35 p= 7 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+Z_7 x F_5 any                      n= 35 p= 7 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_3 x F_5 linear                   n= 15 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_5 same                     n= 15 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_5 two0                     n= 15 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_11 x F_5 linear                  n= 55 p=11 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+Z_11 x F_5 same                    n= 55 p=11 rows=5 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[3] 0s 
+Z_3 x F_7 linear                   n= 21 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x F_7 same                     n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_2 x F_7 linear                   n= 14 p= 2 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_2 x F_7 same                     n= 14 p= 2 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_2 x F_5 linear                   n= 10 p= 2 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_2 x F_5 same                     n= 10 p= 2 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_7 x F_4 CT4.6(c)                 n= 28 p= 7 rows=4 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[5] 0s 
+Z_13 x F_4 CT4.6(c)                n= 52 p=13 rows=4 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[5] 0s 
+Z_7 x F_8 CT4.6(c)                 n= 56 p= 7 rows=4 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[5] 0s 
+Z_11 x F_5 CT4.6(c)                n= 55 p=11 rows=4 dim N=  9 max excess=0 violations=0 sets with N_K=Lambda_1: 15/15 dims4=[5] 0s 
+Z_4 and S_3: two rows only (cyclic Sylow 2-subgroup)
+Z_3 x Z_4                          n= 12 p= 3 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_5 x Z_4                          n= 20 p= 5 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+Z_5 x S_3                          n= 30 p= 5 rows=2 dim N=  3 max excess=0 violations=0 sets with N_K=Lambda_1: 3/3 dims4=[] 0s 
+random third row
+Z_15 random                        n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_15 random                        n= 15 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^2 random                 n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Z_2^2 random                 n= 20 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Z_2^2 random                 n= 20 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Z_2^2 random                 n= 20 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^3 random                 n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^3 random                 n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^3 random                 n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2^3 random                 n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2 x Z_4 random             n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2 x Z_4 random             n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2 x Z_4 random             n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Z_2 x Z_4 random             n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x D_4 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x D_4 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x D_4 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x D_4 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Q_8 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Q_8 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Q_8 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_3 x Q_8 random                   n= 24 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+A_4 = Z_2^2 : Z_3 random           n= 12 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_7 : Z_3 random                   n= 21 p= 3 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_p x Q, Q non-abelian
+Z_5 x D_4                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x D_4                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x D_4                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Q_8                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Q_8                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x Q_8                          n= 40 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x A_4                          n= 60 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x A_4                          n= 60 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+Z_5 x (Z_7 : Z_3)                  n=105 p= 5 rows=3 dim N=  5 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_q : Z_p (normal p-complement, not a direct product)
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_4 : Z_3                          n= 12 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_7 : Z_3                          n= 21 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_7 : Z_3                          n= 21 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_7 : Z_3                          n= 21 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_7 : Z_3                          n= 21 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_8 : Z_7                          n= 56 p= 7 rows=6 dim N= 21 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[6] 0s 
+F_8 : Z_7                          n= 56 p= 7 rows=6 dim N= 21 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[6] 0s 
+F_8 : Z_7                          n= 56 p= 7 rows=6 dim N= 21 max excess=0 violations=0 sets with N_K=Lambda_1: 63/63 dims4=[6] 0s 
+F_11 : Z_5                         n= 55 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+F_11 : Z_5                         n= 55 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+F_11 : Z_5                         n= 55 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+F_16 : Z_3                         n= 48 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_16 : Z_3                         n= 48 p= 3 rows=3 dim N=  6 max excess=0 violations=0 sets with N_K=Lambda_1: 7/7 dims4=[] 0s 
+F_16 : Z_5                         n= 80 p= 5 rows=5 dim N= 15 max excess=0 violations=0 sets with N_K=Lambda_1: 31/31 dims4=[6] 0s 
+control, dihedral group of order 20: row 4 has the increment 3 without and 5 with the centre class (bound 4)
+control, dihedral group of order 28: row 4 has the increment 3 without and 5 with the centre class (bound 4)
+pairs (K, row) checked: 11720  increment exactly +1: 11720  smaller: 0
+violations of a stage: 0
