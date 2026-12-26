@@ -1,0 +1,29 @@
+A  p=3: Redei's lemma holds for all 10 multisets
+A  p=5: Redei's lemma holds for all 126 multisets
+A  p=7: Redei's lemma holds for all 1716 multisets
+A  p=11: Redei's lemma holds for all 352716 multisets
+B  p=5: difference identity (formal form) on 30 random p-sets, all directions, j < 2p
+B  p=7: difference identity (formal form) on 30 random p-sets, all directions, j < 2p
+B  p=11: difference identity (formal form) on 30 random p-sets, all directions, j < 2p
+B  p=13: difference identity (formal form) on 30 random p-sets, all directions, j < 2p
+C  p=3: parabola and 20 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+C  p=5: parabola and 20 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+C  p=7: parabola and 20 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+C  p=11: parabola and 20 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+C  p=13: parabola and 20 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+C  p=17: parabola and 5 random affine images: Theorem 1, Prop. 3.1, Theorem 2 items all hold
+D1 p=7: S = {(t^3, t)} is not Sidon and kappa_S((1,0)) = 2 lies in the excluded range
+D1 p=13: S = {(t^3, t)} is not Sidon and kappa_S((1,0)) = 4 lies in the excluded range
+D1 p=11: a random p-set (not Sidon) with kappa_S((1,0)) = 3 in the excluded range
+D2 p=5: ellipse minus a point is a p-arc but not a Sidon set
+D2 p=7: ellipse minus a point is a p-arc but not a Sidon set
+D2 p=11: ellipse minus a point is a p-arc but not a Sidon set
+D2 p=13: ellipse minus a point is a p-arc but not a Sidon set
+D3 p=5: the Sidon graphs (x, f(x)), f(0) = 0, are exactly the 20 quadratics
+D3 p=7: the Sidon graphs (x, f(x)), f(0) = 0, are exactly the 42 quadratics
+D4 p=7: 257 of 300 random p-sets have some kappa outside the allowed set
+E  p=5: v_p(Norm) = kappa and the AM-GM bound on 126 multisets
+E  p=7: v_p(Norm) = kappa and the AM-GM bound on 1716 multisets
+E  p=11: v_p(Norm) = kappa and the AM-GM bound on 3000 multisets
+E  p=13: v_p(Norm) = kappa and the AM-GM bound on 3000 multisets
+ALL OK

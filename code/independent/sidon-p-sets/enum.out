@@ -1,0 +1,5 @@
+p=3  sets=1  T_not_a_line=0  sum_nonzero=1  with_3_collinear=0  nodes=1
+p=5  sets=3  T_not_a_line=0  sum_nonzero=0  with_3_collinear=0  nodes=13
+p=7  sets=5  T_not_a_line=0  sum_nonzero=0  with_3_collinear=0  nodes=783
+p=11  sets=9  T_not_a_line=0  sum_nonzero=0  with_3_collinear=0  nodes=3560985
+p=13  sets=11  T_not_a_line=0  sum_nonzero=0  with_3_collinear=0  nodes=273451686
