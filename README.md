@@ -139,6 +139,7 @@ Theorems A and C are machine-checked (Lean 4) for every odd prime p; the remaini
 - [`code/author/`](code/author/): the author's programs and logs.
 - [`code/independent/`](code/independent/): the independent re-implementations and checks.
 - [`lean-orders-4p/`](lean-orders-4p/): a Lean 4 / Mathlib proof of Theorems A and C for every order 4p, p an odd prime, with Lemma X and Theorem U for 4-nets inside a projective plane of order 4p, and Theorem V for such nets when p ≥ 7; all computer steps are checked inside the Lean kernel. The theorems are conditional on the hypothesis, as above: they do not prove that planes of these orders do not exist.
+- [`approaches-that-did-not-work/`](approaches-that-did-not-work/): what was tried towards the hypothesis and towards k = 4 for all primes without success, attempts through integral lattices and invariants, and why each stopped.
 
 ## Literature: what we read
 

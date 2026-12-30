@@ -1,0 +1,7 @@
+AG(2,5) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {0: 20}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 0 (max denominator 24, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 12, 0: 8}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 1 (max denominator 19, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 14, 0: 6}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 2 (max denominator 18, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 14, 0: 6}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 3 (max denominator 14, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 14, 0: 6}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 4 (max denominator 17, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 12, 0: 8}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True
+trial 5 (max denominator 24, 0/1 matrix: False) delta distribution by level: {1: {0: 6}, 2: {0: 15}, 3: {-1: 14, 0: 6}, 4: {0: 15}, 5: {0: 6}, 6: {0: 1}} duality True

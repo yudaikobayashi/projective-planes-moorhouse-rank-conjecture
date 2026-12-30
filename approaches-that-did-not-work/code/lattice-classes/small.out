@@ -1,0 +1,4 @@
+n=2: 4-dim subspaces containing 1: 1395  b-Lagrangian: 135  type I (q_w): 30
+  (typeI, #weight-3 words, #weight-2 words) -> count: {(False, 3, 3): 105, (True, 7, 0): 30}
+  unit-vector pairs = w3 + w2 must be 7 (M = Z^7 always)
+n=3: N=13, 6000 random Lagrangians; #unit-vector pairs -> count: {1: 3337, 5: 2524, 13: 139}

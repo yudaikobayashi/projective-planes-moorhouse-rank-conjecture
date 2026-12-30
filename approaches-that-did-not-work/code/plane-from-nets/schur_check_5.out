@@ -1,0 +1,4 @@
+trial 0 (dim C_i, dim(C_i + C_i*C_i)) per class: [(5, 10), (5, 10), (5, 10), (5, 10), (5, 10), (5, 10)]
+trial 1 (dim C_i, dim(C_i + C_i*C_i)) per class: [(5, 10), (5, 10), (5, 9), (5, 9), (5, 10), (5, 10)]
+trial 2 (dim C_i, dim(C_i + C_i*C_i)) per class: [(5, 10), (5, 10), (5, 10), (5, 10), (5, 10), (5, 10)]
+trial 3 (dim C_i, dim(C_i + C_i*C_i)) per class: [(5, 9), (5, 9), (5, 9), (5, 10), (5, 10), (5, 10)]

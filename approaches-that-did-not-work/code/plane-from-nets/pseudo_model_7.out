@@ -1,0 +1,5 @@
+AG(2,7) delta distribution by level: {1: {0: 8}, 2: {0: 28}, 3: {0: 56}, 4: {0: 70}, 5: {0: 56}, 6: {0: 28}, 7: {0: 8}, 8: {0: 1}} duality True
+trial 0 (max denominator 64, 0/1 matrix: False) delta distribution by level: {1: {0: 8}, 2: {0: 28}, 3: {-1: 48, 0: 8}, 4: {-1: 70}, 5: {-1: 48, 0: 8}, 6: {0: 28}, 7: {0: 8}, 8: {0: 1}} duality True
+trial 1 (max denominator 59, 0/1 matrix: False) delta distribution by level: {1: {0: 8}, 2: {0: 28}, 3: {-1: 48, 0: 8}, 4: {-1: 70}, 5: {-1: 48, 0: 8}, 6: {0: 28}, 7: {0: 8}, 8: {0: 1}} duality True
+trial 2 (max denominator 48, 0/1 matrix: False) delta distribution by level: {1: {0: 8}, 2: {0: 28}, 3: {-1: 50, 0: 6}, 4: {-1: 70}, 5: {-1: 50, 0: 6}, 6: {0: 28}, 7: {0: 8}, 8: {0: 1}} duality True
+trial 3 (max denominator 62, 0/1 matrix: False) delta distribution by level: {1: {0: 8}, 2: {0: 28}, 3: {-1: 50, 0: 6}, 4: {-1: 70}, 5: {-1: 50, 0: 6}, 6: {0: 28}, 7: {0: 8}, 8: {0: 1}} duality True
